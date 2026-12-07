@@ -2,188 +2,137 @@
 
 ## Objetivo
 
-Permitir que el usuario autenticado consulte y gestione aspectos generales de su propia cuenta, sin modificar directamente sus roles ni las reglas de seguridad que controlan el estado de la cuenta.
+Permitir que el usuario autenticado gestione el acceso a su cuenta mediante la administración de sus sesiones y la consulta de actividad de acceso, sin modificar directamente el estado de la cuenta, los roles, los permisos ni la información personal o comercial.
 
-## Funciones incluidas
+## Alcance
 
-La gestión de cuenta comprende:
+Esta funcionalidad comprende:
 
-* Consultar estado de cuenta.
-* Consultar roles asignados.
-* Consultar información general de la cuenta.
-* Gestionar la sesión actual.
-* Consultar información de sesiones recientes, cuando corresponda.
+* Consultar información de la sesión actual.
+* Cerrar la sesión actual.
+* Consultar información de sesiones recientes, con fines de seguridad.
+* Aplicar las reglas funcionales de sustitución e invalidación de sesiones.
+* Invalidar las sesiones existentes después de un cambio exitoso de contraseña.
 
-Las acciones de desactivación y eliminación de cuenta se encuentran definidas en **02.5 — Desactivar / eliminar cuenta**.
-
-## Información general de la cuenta
-
-El usuario podrá consultar información como:
-
-* Estado actual de la cuenta.
-* Rol o roles asignados.
-* Fecha de registro.
-* Estado de verificación del correo electrónico.
-* Información relacionada con la sesión actual.
+La consulta de datos personales y del resumen general de la cuenta corresponde a **02.1 — Consultar información personal**. La modificación de datos personales corresponde a **02.2 — Modificar información personal**. La desactivación y eliminación de cuenta corresponden a **02.5 — Desactivar / eliminar cuenta**.
 
 ## Reglas funcionales
 
-### RF-CTA-01 — Consulta de cuenta propia
+### RF-CTA-01 — Acceso a la gestión de sesiones
 
-El usuario autenticado puede consultar la información general asociada exclusivamente a su propia cuenta.
+El usuario autenticado podrá acceder a la sección de gestión de sesiones de su propia cuenta.
 
-### RF-CTA-02 — Consulta del estado
+### RF-CTA-02 — Consulta de sesión actual
 
-El usuario puede consultar el estado actual de su cuenta.
+El usuario podrá consultar información general de la sesión que está utilizando, sin acceder a datos técnicos sensibles.
 
-El estado no puede ser modificado directamente mediante esta función.
+### RF-CTA-03 — Una sesión activa por cuenta
 
-### RF-CTA-03 — Consulta de roles
+Para el MVP, una cuenta podrá mantener únicamente una sesión activa a la vez.
 
-El usuario puede consultar los roles que tiene asignados.
+### RF-CTA-04 — Nuevo inicio de sesión
 
-Los roles no pueden ser modificados directamente mediante esta función.
+Cuando una cuenta que ya posee una sesión activa complete correctamente un nuevo inicio de sesión desde otro dispositivo o navegador, el sistema deberá invalidar la sesión anterior y establecer la nueva como la única sesión activa.
 
-### RF-CTA-04 — Independencia entre estado y roles
+La sustitución ocurrirá únicamente después de que las credenciales hayan sido autenticadas correctamente.
 
-El estado de la cuenta y los roles son conceptos independientes.
-
-Un cambio en el estado de la cuenta no implica modificar los roles asignados.
-
-### RF-CTA-05 — Acceso según estado
-
-Las funciones disponibles para el usuario estarán determinadas por el estado de su cuenta y los roles que tenga asignados.
-
-### RF-CTA-06 — Gestión de sesión
-
-El usuario autenticado puede cerrar su sesión actual mediante la función de cierre de sesión.
-
-El cierre de sesión no modifica el estado, los roles ni la información almacenada de la cuenta.
-
-### RF-CTA-07 — Una sesión activa
-
-Para el MVP, una cuenta podrá mantener únicamente una sesión activa simultáneamente.
-
-### RF-CTA-08 — Nuevo inicio de sesión
-
-Cuando una cuenta que ya posee una sesión activa inicia sesión correctamente desde otro dispositivo, el sistema debe invalidar la sesión anterior y establecer la nueva sesión como sesión activa.
-
-```text id="u8k4n2"
+```text
 DISPOSITIVO A
      ↓
-INICIO DE SESIÓN
-     ↓
 SESIÓN A ACTIVA
-     
-DISPOSITIVO B
      ↓
-INICIO DE SESIÓN CORRECTO
+INICIO DE SESIÓN CORRECTO DESDE B
      ↓
 INVALIDAR SESIÓN A
      ↓
-CREAR SESIÓN B
+ESTABLECER SESIÓN B
      ↓
 SESIÓN B ACTIVA
 ```
 
-### RF-CTA-09 — Notificación de nuevo inicio de sesión
+### RF-CTA-05 — Efecto de la invalidación
 
-Cuando una nueva sesión sustituya a una sesión anterior, ROSLYNDER podrá informar al usuario sobre el evento mediante los mecanismos de notificación disponibles.
+Una sesión cerrada, expirada o invalidada no podrá continuar realizando acciones autenticadas ni acceder a funcionalidades privadas.
 
-La seguridad de la sesión no dependerá de que el usuario reciba o consulte dicha notificación.
+### RF-CTA-06 — Notificación de nuevo inicio de sesión
 
-### RF-CTA-10 — Invalidación de sesión anterior
+Cuando una nueva sesión sustituya a una anterior, ROSLYNDER podrá notificar al usuario sobre el nuevo inicio de sesión mediante los mecanismos disponibles.
 
-Una sesión invalidada no podrá continuar realizando acciones autenticadas dentro de ROSLYNDER.
+La validez de la sesión no dependerá de que el usuario reciba o consulte dicha notificación.
 
-### RF-CTA-11 — Cambio de contraseña
+### RF-CTA-07 — Cambio de contraseña
 
-El cambio exitoso de contraseña invalida las sesiones existentes de la cuenta.
+Después de un cambio exitoso de contraseña, el sistema deberá invalidar las sesiones existentes de la cuenta. El usuario deberá autenticarse nuevamente.
 
-El usuario deberá autenticarse nuevamente.
+El procedimiento para cambiar la contraseña se define en la funcionalidad de seguridad correspondiente; esta regla establece únicamente el efecto sobre las sesiones.
 
-### RF-CTA-12 — Sesión y estado de cuenta
+### RF-CTA-08 — Consulta de sesiones recientes
+
+El usuario podrá consultar información de sesiones recientes de su propia cuenta, cuando esté disponible, con fines de seguimiento y seguridad.
+
+La consulta del historial no implica que varias sesiones puedan permanecer activas simultáneamente.
+
+### RF-CTA-09 — Separación entre sesión y cuenta
 
 Cerrar, expirar o invalidar una sesión no modifica el estado de la cuenta.
 
-### RF-CTA-13 — Sesión y roles
+### RF-CTA-10 — Separación entre sesión y roles
 
-Cerrar, expirar o invalidar una sesión no modifica los roles asignados al usuario.
+Cerrar, expirar o invalidar una sesión no modifica los roles ni los permisos asociados a la cuenta.
 
-### RF-CTA-14 — Sesión y datos
+### RF-CTA-11 — Conservación de información
 
-Cerrar, expirar o invalidar una sesión no elimina ni modifica la información personal, comercial, publicaciones, productos u otros datos asociados a la cuenta.
+Cerrar, expirar o invalidar una sesión no elimina ni modifica los datos personales, comerciales, publicaciones, productos, pedidos u otra información asociada a la cuenta.
 
-### RF-CTA-15 — Sesiones recientes
+### RF-CTA-12 — Restricción de consulta
 
-ROSLYNDER podrá mostrar información de sesiones recientes con fines de consulta y seguridad.
+El usuario solo podrá consultar información de sesiones asociadas a su propia cuenta.
 
-La consulta de sesiones recientes no implica que varias sesiones permanezcan activas simultáneamente.
+### RF-CTA-13 — Detalles técnicos
 
-### RF-CTA-16 — Información técnica de sesión
-
-Los detalles técnicos relacionados con identificación de dispositivos, tokens, direcciones IP, tiempos de expiración y mecanismos de invalidación serán definidos durante el diseño técnico y de seguridad.
-
-## Flujo de consulta de cuenta
-
-```text id="c2m7p1"
-Usuario inicia sesión
-        ↓
-Accede a "Mi cuenta"
-        ↓
-Sistema valida sesión
-        ↓
-Muestra información general
-        ↓
-Usuario puede consultar:
-        ├── Estado de cuenta
-        ├── Roles
-        ├── Información de cuenta
-        └── Sesión actual / sesiones recientes
-```
+Los mecanismos de identificación de sesiones, dispositivos, tokens, direcciones IP, almacenamiento, expiración y revocación se definirán durante el diseño técnico y de seguridad. La información técnica sensible no deberá exponerse en la interfaz.
 
 ## Flujo de sustitución de sesión
 
-```text id="a6r9x3"
+```text
 Cuenta con sesión activa
         ↓
-Nuevo inicio de sesión correcto
+Usuario inicia sesión desde otro dispositivo
         ↓
-Sistema identifica sesión anterior
+Sistema valida las credenciales
         ↓
-Invalida sesión anterior
-        ↓
-Crea nueva sesión
-        ↓
-Nueva sesión queda activa
-        ↓
-Sistema puede generar una notificación de seguridad
+¿Autenticación correcta?
+   ┌────┴────┐
+  NO         SÍ
+  ↓           ↓
+No alterar   Identificar sesión activa
+la sesión         ↓
+anterior      Invalidar sesión anterior
+                  ↓
+             Crear nueva sesión
+                  ↓
+             Nueva sesión activa
+                  ↓
+             Notificación opcional
 ```
 
 ## Casos especiales
 
-* Sesión no válida → solicitar nuevo inicio de sesión.
-* Sesión anterior ya invalidada → no puede utilizarse para acceder a funciones privadas.
-* Inicio de sesión desde otro dispositivo → invalidar la sesión anterior después de una autenticación correcta.
-* Cambio de contraseña → invalidar las sesiones existentes.
-* Cuenta bloqueada o suspendida → impedir nuevas sesiones según las reglas de autenticación.
-* Error al consultar información → informar al usuario sin revelar información técnica sensible.
+* Credenciales incorrectas desde otro dispositivo → no sustituir la sesión activa existente.
+* Sesión anterior invalidada → no puede utilizarse para acceder a funciones privadas.
+* Cambio exitoso de contraseña → invalidar las sesiones existentes.
+* Cuenta bloqueada o suspendida → impedir nuevos accesos según las reglas de autenticación.
+* Error al consultar el historial → informar al usuario sin revelar información técnica sensible.
 
-## Consideraciones
+## Consideraciones y límites
 
-La gestión de cuenta no permite al usuario cambiar directamente:
+* El estado de la cuenta se consulta en **02.1 — Consultar información personal**; no se modifica aquí.
+* Los roles se asignan y gestionan mediante las reglas de **03 — Roles y permisos**.
+* El cierre voluntario de la sesión actual se detalla en **Autenticación / Cierre de sesión**.
+* La desactivación y eliminación de cuenta se detallan en **02.5 — Desactivar / eliminar cuenta**.
+* La duración máxima de una sesión, el tiempo de inactividad y los criterios de expiración automática continúan pendientes de definición. No se establece aquí un tiempo de 30 minutos ni otro valor.
+* El comportamiento al cerrar el navegador y los mecanismos técnicos de recuperación de sesión quedan para el diseño técnico y de seguridad.
 
-* Estado de cuenta.
-* Roles.
-* Permisos.
-* Configuraciones administrativas.
+## Resultado esperado
 
-El estado puede cambiar como consecuencia de procesos específicos, como verificación de correo, bloqueo de seguridad, suspensión administrativa o desbloqueo.
-
-Los roles se gestionan mediante las reglas correspondientes a **03 — Roles y permisos**.
-
-El cierre de sesión se encuentra documentado como una función específica de autenticación.
-
-La desactivación y eliminación de cuenta se encuentran documentadas en **02.5 — Desactivar / eliminar cuenta**.
-
-Los detalles técnicos de sesiones serán definidos posteriormente y no forman parte del análisis funcional.
+La gestión de sesiones permite al usuario revisar la actividad de acceso de su cuenta y mantener el control sobre su sesión, aplicando la regla del MVP de una sola sesión activa por cuenta, sin confundir la sesión con el estado, los roles o los datos de la cuenta.
