@@ -20,13 +20,13 @@ La gestión de preferencias comprende:
 
 ## Objetivo
 
-Permitir que el usuario configure las notificaciones relacionadas con actividades de ROSLYNDER y determine los canales disponibles mediante los cuales desea recibirlas.
+Permitir que el usuario configure las notificaciones de actividad y sus canales disponibles. Las notificaciones críticas de seguridad y cuenta se mantienen habilitadas en los canales que ROSLYNDER determine para cada evento.
 
 ## Tipos de notificaciones
 
 Las notificaciones se clasifican inicialmente en:
 
-### Notificaciones de seguridad y cuenta
+### Notificaciones críticas de seguridad y cuenta
 
 Corresponden a eventos importantes relacionados con la seguridad o el funcionamiento de la cuenta.
 
@@ -39,24 +39,24 @@ Ejemplos:
 * Suspensión de cuenta.
 * Solicitud de eliminación de cuenta.
 * Reactivación de cuenta.
-* Otros eventos relevantes de seguridad.
+* Otros eventos críticos de seguridad o cuenta.
 
-Estas notificaciones no podrán deshabilitarse completamente.
+Estas notificaciones no podrán deshabilitarse por el usuario. ROSLYNDER determinará los canales obligatorios para cada evento. Por ejemplo, determinados eventos podrán requerir notificación dentro de ROSLYNDER y correo electrónico. La selección de canales será una regla del sistema y no una preferencia configurable por el usuario.
 
 ### Notificaciones de actividad
 
 Corresponden a eventos relacionados con la interacción del usuario con las funcionalidades de ROSLYNDER.
 
-Ejemplos:
+Ejemplos posibles, sujetos a que las funcionalidades correspondientes estén definidas e implementadas:
 
 * Comentarios en una publicación.
 * Nuevos "Me gusta".
 * Nuevos favoritos o guardados.
 * Publicación próxima a vencer.
 * Cambio de estado de una publicación.
-* Novedades relacionadas con actividades del usuario.
+* Otras novedades relacionadas con actividades del usuario.
 
-Estas notificaciones podrán configurarse según las opciones disponibles.
+El usuario podrá activar o desactivar los tipos de notificaciones de actividad que ROSLYNDER habilite y configurar los canales disponibles para cada una.
 
 ## Canales iniciales
 
@@ -73,47 +73,39 @@ La incorporación de nuevos canales podrá realizarse posteriormente.
 
 El usuario autenticado puede configurar las preferencias de notificaciones asociadas a su propia cuenta.
 
-### RN-PREF-02 — Notificaciones de actividad
+### RN-PREF-02 — Configuración de notificaciones de actividad
 
-El usuario puede activar o desactivar las notificaciones de actividad que ROSLYNDER permita configurar.
+El usuario puede activar o desactivar los tipos de notificaciones de actividad que ROSLYNDER permita configurar.
 
-### RN-PREF-03 — Canales de notificación
+### RN-PREF-03 — Configuración de canales de actividad
 
-El usuario puede configurar los canales disponibles para recibir las notificaciones configurables.
+El usuario puede seleccionar, para las notificaciones de actividad configurables, los canales que ROSLYNDER tenga disponibles.
 
-### RN-PREF-04 — Notificaciones de seguridad
+### RN-PREF-04 — Notificaciones críticas de seguridad y cuenta
 
-Las notificaciones relacionadas con eventos críticos de seguridad o estado de la cuenta no pueden deshabilitarse completamente.
+Las notificaciones críticas de seguridad y cuenta no pueden deshabilitarse por el usuario. ROSLYNDER determina los canales obligatorios para cada evento y mantiene habilitados dichos canales.
 
 ### RN-PREF-05 — Preferencias no alteran eventos
 
-Modificar una preferencia de notificación no impide que el evento ocurra ni modifica la información registrada por el sistema.
-
-La preferencia únicamente determina cómo se informa al usuario.
+Modificar una preferencia de notificación no impide que el evento ocurra ni modifica la información registrada por el sistema. La preferencia únicamente determina la entrega de las notificaciones de actividad configurables.
 
 ### RN-PREF-06 — Notificaciones según funcionalidad
 
-Las notificaciones disponibles dependerán de los eventos generados por las funcionalidades utilizadas por el usuario.
+Los tipos de notificaciones disponibles dependerán de los eventos generados por las funcionalidades utilizadas por el usuario y habilitadas por ROSLYNDER.
 
 ### RN-PREF-07 — Independencia de roles
 
 Las preferencias de notificaciones son independientes de los roles asignados al usuario.
 
-### RN-PREF-08 — Estado de lectura
+### RN-PREF-08 — Aplicación de cambios
 
-Las notificaciones disponibles dentro de ROSLYNDER podrán mantenerse como leídas o no leídas.
+Los cambios realizados en las preferencias se aplicarán a las nuevas notificaciones generadas después de la modificación.
 
-### RN-PREF-09 — Consulta de notificaciones
-
-El usuario autenticado puede consultar las notificaciones asociadas a su cuenta.
-
-### RN-PREF-10 — Actualización de preferencias
-
-Los cambios realizados en las preferencias se aplican a las nuevas notificaciones generadas después de la modificación.
-
-### RN-PREF-11 — Conservación de información
+### RN-PREF-09 — Conservación de información
 
 Las preferencias de notificación no modifican ni eliminan los datos personales, roles, publicaciones, productos u otra información asociada a la cuenta.
+
+La consulta de notificaciones, su historial y el cambio de estado leído/no leído no forman parte de esta funcionalidad de configuración de preferencias.
 
 ---
 
@@ -121,9 +113,9 @@ Las preferencias de notificación no modifican ni eliminan los datos personales,
 
 ## Objetivo
 
-Permitir que el usuario configure sus preferencias respecto de las comunicaciones informativas u opcionales enviadas por ROSLYNDER.
+Permitir que el usuario configure sus preferencias respecto de las comunicaciones informativas y promocionales opcionales enviadas por ROSLYNDER.
 
-Las comunicaciones relacionadas con la seguridad, verificación y funcionamiento de la cuenta se consideran necesarias y no podrán deshabilitarse completamente.
+Las comunicaciones necesarias para la seguridad, verificación, recuperación y funcionamiento de la cuenta son obligatorias y no dependen de las preferencias opcionales del usuario.
 
 ## Comunicaciones obligatorias
 
@@ -138,9 +130,11 @@ ROSLYNDER podrá enviar comunicaciones necesarias para:
 * Solicitud de eliminación de cuenta.
 * Información necesaria para el funcionamiento del servicio.
 
+Estas comunicaciones no podrán deshabilitarse mediante las preferencias opcionales.
+
 ## Comunicaciones opcionales
 
-El usuario podrá configurar, cuando ROSLYNDER las habilite:
+El usuario podrá aceptar o rechazar las comunicaciones opcionales que ROSLYNDER habilite, tales como:
 
 * Novedades de ROSLYNDER.
 * Nuevas funcionalidades.
@@ -150,11 +144,13 @@ El usuario podrá configurar, cuando ROSLYNDER las habilite:
 
 Las comunicaciones promocionales y comerciales no forman parte de una obligación del MVP y podrán incorporarse posteriormente.
 
+La aceptación de comunicaciones opcionales no será un requisito para registrarse ni para utilizar las funcionalidades de ROSLYNDER. El usuario podrá modificar su preferencia posteriormente.
+
 ## Reglas de negocio
 
 ### RN-COM-01 — Configuración personal
 
-El usuario autenticado puede configurar las preferencias de comunicación asociadas a su cuenta.
+El usuario autenticado puede configurar las preferencias de comunicación opcional asociadas a su cuenta.
 
 ### RN-COM-02 — Comunicaciones obligatorias
 
@@ -162,25 +158,29 @@ ROSLYNDER podrá enviar comunicaciones necesarias para la seguridad, verificaci�
 
 ### RN-COM-03 — Comunicaciones opcionales
 
-El usuario puede activar o desactivar las comunicaciones informativas o promocionales que ROSLYNDER habilite.
+El usuario puede aceptar o rechazar las comunicaciones informativas o promocionales que ROSLYNDER habilite.
 
-### RN-COM-04 — Separación de comunicaciones y notificaciones
+### RN-COM-04 — No condicionamiento del servicio
 
-Las preferencias de comunicación no modifican las preferencias de notificaciones de actividad.
+Rechazar las comunicaciones opcionales no impedirá el registro ni limitará el uso de las funcionalidades de ROSLYNDER.
 
-### RN-COM-05 — Canales disponibles
+### RN-COM-05 — Separación de comunicaciones y notificaciones
+
+Las preferencias de comunicación no modifican las preferencias de notificaciones de actividad ni las reglas de notificaciones críticas de seguridad.
+
+### RN-COM-06 — Canales disponibles
 
 Las comunicaciones se enviarán únicamente mediante los canales que ROSLYNDER tenga habilitados para cada tipo de comunicación.
 
-### RN-COM-06 — Cambios de preferencias
+### RN-COM-07 — Cambios de preferencias
 
 Los cambios realizados por el usuario se aplicarán a las nuevas comunicaciones generadas después de la modificación.
 
-### RN-COM-07 — Independencia de roles
+### RN-COM-08 — Independencia de roles
 
 Las preferencias de comunicación son independientes de los roles asignados al usuario.
 
-### RN-COM-08 — Conservación de información
+### RN-COM-09 — Conservación de información
 
 Modificar las preferencias de comunicación no modifica los datos personales, roles, publicaciones, productos ni demás información de la cuenta.
 
@@ -190,9 +190,9 @@ Modificar las preferencias de comunicación no modifica los datos personales, ro
 
 ## Objetivo
 
-Permitir que el usuario establezca una ubicación preferida que ROSLYNDER pueda utilizar como referencia para personalizar determinadas funcionalidades relacionadas con ubicación.
+Permitir que el usuario establezca, de manera opcional, una ubicación preferida que ROSLYNDER pueda utilizar como referencia para búsquedas y otras funcionalidades que dependan de ubicación.
 
-La ubicación preferida no representa necesariamente la ubicación física actual del usuario.
+La ubicación preferida no representa necesariamente la ubicación física actual del usuario y es independiente de sus datos personales.
 
 ## Diferencia entre ubicación personal y ubicación preferida
 
@@ -216,20 +216,22 @@ La ubicación preferida puede ser diferente de la ubicación registrada como dat
 
 ## Selección de ubicación
 
-Para el MVP, el usuario podrá seleccionar:
+Para el MVP, si el usuario decide configurar esta preferencia, podrá seleccionar:
 
 * Provincia.
 * Ciudad.
 
 La ciudad seleccionada debe corresponder a la provincia seleccionada.
 
+La configuración de ubicación preferida es opcional. Si el usuario no establece una ubicación, ROSLYNDER realizará las búsquedas sin aplicar una ubicación preferida asociada a esa cuenta.
+
 La utilización de geolocalización automática podrá incorporarse posteriormente como una funcionalidad independiente.
 
 ## Reglas de negocio
 
-### RN-UBI-01 — Configuración de ubicación
+### RN-UBI-01 — Configuración opcional
 
-El usuario autenticado puede establecer una ubicación preferida para personalizar determinadas funcionalidades.
+El usuario autenticado puede establecer, modificar o dejar sin configurar una ubicación preferida.
 
 ### RN-UBI-02 — Independencia de datos personales
 
@@ -237,25 +239,29 @@ La ubicación preferida se gestiona independientemente de la dirección, provinc
 
 ### RN-UBI-03 — Relación provincia-ciudad
 
-La ciudad seleccionada debe pertenecer a la provincia seleccionada según las opciones válidas disponibles en ROSLYNDER.
+Cuando se configure una ubicación, la ciudad seleccionada debe pertenecer a la provincia seleccionada según las opciones válidas disponibles en ROSLYNDER.
 
 ### RN-UBI-04 — Modificación
 
-El usuario puede modificar su ubicación preferida cuando lo considere necesario.
+El usuario puede modificar o dejar sin configurar su ubicación preferida cuando lo considere necesario.
 
 ### RN-UBI-05 — No modificación de datos personales
 
-Cambiar la ubicación preferida no modifica la dirección, provincia ni ciudad registradas como datos personales.
+Configurar, modificar o dejar sin configurar la ubicación preferida no modifica la dirección, provincia ni ciudad registradas como datos personales.
 
 ### RN-UBI-06 — Uso como referencia
 
-ROSLYNDER podrá utilizar la ubicación preferida como referencia para funcionalidades que dependan de ubicación, como búsqueda o priorización de resultados.
+Cuando exista una ubicación preferida configurada, ROSLYNDER podrá utilizarla como referencia para funcionalidades que dependan de ubicación, como búsqueda o priorización de resultados.
 
-### RN-UBI-07 — No implica geolocalización
+### RN-UBI-07 — Ausencia de ubicación preferida
+
+Si el usuario no configura una ubicación preferida, ROSLYNDER no aplicará una ubicación preferida asociada a esa cuenta en las búsquedas. Esto no impide que otras reglas funcionales de búsqueda, definidas independientemente, puedan aplicarse.
+
+### RN-UBI-08 — No implica geolocalización
 
 Establecer una ubicación preferida no implica que ROSLYNDER conozca la ubicación física actual del usuario.
 
-### RN-UBI-08 — Geolocalización futura
+### RN-UBI-09 — Geolocalización futura
 
 La geolocalización automática podrá incorporarse posteriormente como una funcionalidad independiente y estará sujeta a sus propias reglas de privacidad y permisos.
 
@@ -274,15 +280,16 @@ Usuario selecciona una categoría
         │
         ├── Notificaciones
         │       ↓
-        │   Configura avisos y canales
+        │   Configura tipos de actividad y canales disponibles
+        │   (las notificaciones críticas siguen las reglas de ROSLYNDER)
         │
         ├── Comunicación
         │       ↓
-        │   Configura comunicaciones opcionales
+        │   Acepta o rechaza comunicaciones opcionales
         │
         └── Ubicación
                 ↓
-            Selecciona provincia y ciudad
+            Opcionalmente selecciona provincia y ciudad
         ↓
 Sistema valida los cambios
         ↓
@@ -294,8 +301,11 @@ Guarda las preferencias
 * Sesión no válida → solicitar nuevo inicio de sesión.
 * Preferencia inválida → impedir el almacenamiento.
 * Provincia y ciudad incompatibles → impedir el almacenamiento.
-* Usuario intenta desactivar una comunicación obligatoria → mantenerla habilitada.
-* Usuario modifica una preferencia → aplicar el cambio a nuevas notificaciones o comunicaciones.
+* Usuario intenta deshabilitar una notificación crítica → mantener habilitados los canales obligatorios definidos por ROSLYNDER.
+* Usuario intenta deshabilitar una comunicación obligatoria → mantenerla habilitada.
+* Usuario rechaza comunicaciones opcionales → conservar la decisión sin limitar el registro ni el uso del servicio.
+* Usuario deja sin configurar o elimina su ubicación preferida → realizar búsquedas sin aplicar una ubicación preferida asociada a esa cuenta.
+* Usuario modifica una preferencia → aplicar el cambio a las nuevas notificaciones de actividad o comunicaciones opcionales que correspondan.
 * Error al guardar preferencias → informar al usuario sin revelar información técnica sensible.
 
 ## Consideraciones
@@ -317,10 +327,14 @@ USUARIO
 │
 └── Preferencias
        ├── Notificaciones
+       │      ├── Actividad (configurable)
+       │      └── Seguridad y cuenta (reglas de ROSLYNDER)
        ├── Comunicación
-       └── Ubicación preferida
+       │      ├── Obligatoria (no configurable)
+       │      └── Opcional (configurable)
+       └── Ubicación preferida (opcional)
 ```
 
 La estructura física de almacenamiento de estas preferencias se determinará posteriormente durante el **análisis de datos y diseño de la base de datos**.
 
-La política de conservación de notificaciones y comunicaciones se definirá posteriormente.
+La consulta de notificaciones, su estado de lectura, el historial y la política de conservación de notificaciones y comunicaciones se definirán en las funcionalidades o análisis correspondientes, sin incluirlos como configuración de preferencias.
