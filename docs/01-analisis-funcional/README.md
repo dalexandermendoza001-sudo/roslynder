@@ -5,11 +5,22 @@
 Esta fase define las funcionalidades, reglas de negocio, actores,
 roles, permisos y comportamientos que debe cumplir el sistema.
 
-## Contenido
+## Módulos y contenidos
 
-- Autenticación
-- Usuarios
+- [Autenticación](./Autenticacion/)
+- [Usuarios](../02-usuario/)
 - Roles y permisos
+- Perfil comercial
+- Productos y publicaciones
+- Interacciones
+- [Gestión de pedidos de restaurante](../08-pedidos/gestion-pedidos-restaurante.md)
+
+## Temas transversales
+
 - Reglas de negocio
 - Flujos funcionales
 - Casos especiales
+
+Los módulos y documentos se incorporan conforme se completa y aprueba
+su análisis funcional. Los puntos pendientes se identifican expresamente
+y no se consideran reglas aprobadas.
