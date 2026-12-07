@@ -9,7 +9,7 @@ roles, permisos y comportamientos que debe cumplir el sistema.
 
 - [Autenticación](./Autenticacion/)
 - [Usuarios](../02-usuario/)
-- Roles y permisos
+- [Roles y permisos](../03-roles-permisos/)
 - Perfil comercial
 - Productos y publicaciones
 - Interacciones
