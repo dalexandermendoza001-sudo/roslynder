@@ -2,9 +2,7 @@
 
 ## 1. Objetivo
 
-Permitir que un usuario autenticado finalice de forma segura su sesión en ROSLYNDER, invalidando el acceso autenticado actual sin modificar su cuenta, estado, roles ni información almacenada.
-
----
+Permitir que un usuario autenticado finalice de forma segura su sesión actual en ROSLYNDER, invalidando el acceso autenticado sin modificar su cuenta, estado, roles ni información almacenada.
 
 ## 2. Datos involucrados
 
@@ -14,7 +12,7 @@ Permitir que un usuario autenticado finalice de forma segura su sesión en ROSLY
 * Usuario asociado.
 * Estado de la sesión.
 * Fecha y hora de inicio.
-* Fecha y hora de cierre.
+* Fecha y hora de cierre o invalidación.
 
 ### 2.2 Datos de seguridad y auditoría
 
@@ -23,8 +21,6 @@ Permitir que un usuario autenticado finalice de forma segura su sesión en ROSLY
 * Información necesaria para seguridad y trazabilidad.
 
 El usuario no necesita proporcionar datos adicionales para cerrar su sesión.
-
----
 
 ## 3. Validaciones
 
@@ -35,11 +31,9 @@ La sesión puede encontrarse:
 * Activa.
 * Ya cerrada.
 * Expirada.
-* Invalidada por una condición de seguridad.
+* Invalidada por una condición de seguridad o por la sustitución desde un nuevo inicio de sesión.
 
 Una sesión que ya no sea válida no deberá utilizarse para conceder acceso a funcionalidades privadas.
-
----
 
 ## 4. Reglas de negocio
 
@@ -63,8 +57,6 @@ Después de cerrar sesión, el usuario podrá continuar utilizando las funcional
 
 Cerrar sesión no modifica el estado de la cuenta.
 
-Por ejemplo:
-
 ```text
 ACTIVA + SESIÓN ACTIVA
         ↓
@@ -85,15 +77,19 @@ Cerrar sesión no elimina ni modifica los datos personales, comerciales, publica
 
 El sistema deberá registrar el cierre de sesión cuando corresponda, incluyendo la fecha y hora y la información necesaria para seguridad y auditoría.
 
-### RN-LOGOUT-09 — Sesión inexistente o ya cerrada
+### RN-LOGOUT-09 — Sesión inexistente o ya no válida
 
 Si se solicita cerrar una sesión que ya no existe, expiró o fue invalidada, el sistema no deberá crear una nueva sesión ni conceder acceso.
 
-### RN-LOGOUT-10 — Expiración automática
+### RN-LOGOUT-10 — Relación con la gestión de sesiones
 
-La expiración automática, el tiempo máximo de sesión y el cierre por inactividad serán tratados en las reglas de **gestión de sesiones**.
+Para el MVP, una cuenta podrá mantener únicamente una sesión activa a la vez. Si el usuario completa correctamente un nuevo inicio de sesión desde otro dispositivo o navegador, la sesión anterior será invalidada y la nueva pasará a ser la sesión activa.
 
----
+La regla de sustitución y la consulta de sesiones recientes se desarrollan en **02.3 — Gestionar cuenta (gestión de sesiones)**.
+
+### RN-LOGOUT-11 — Expiración automática
+
+La duración máxima de una sesión, el tiempo de inactividad y la expiración automática serán definidos posteriormente en la gestión de sesiones. Este documento no establece un plazo concreto.
 
 ## 5. Flujo principal
 
@@ -108,16 +104,14 @@ Identificar sesión actual
    ┌────┴────┐
   NO         SÍ
   ↓           ↓
-Sesión ya    Invalidar sesión
-inactiva          ↓
+No conceder  Invalidar sesión
+acceso            ↓
               Registrar cierre
                    ↓
           Finalizar autenticación
                    ↓
              Acceso público
 ```
-
----
 
 ## 6. Resultado del cierre
 
@@ -141,8 +135,6 @@ USUARIO
 
 El cierre de sesión únicamente modifica el estado de la **sesión**.
 
----
-
 ## 7. Casos especiales
 
 ### 7.1 Sesión activa
@@ -156,7 +148,7 @@ El usuario selecciona "Cerrar sesión".
 * El usuario deja de estar autenticado.
 * Puede continuar utilizando las funciones públicas.
 
-### 7.2 Sesión ya cerrada
+### 7.2 Sesión ya cerrada o invalidada
 
 El usuario intenta cerrar una sesión que ya no está activa.
 
@@ -179,9 +171,7 @@ La sesión dejó de ser válida por una condición de expiración.
 
 Si existe una interrupción durante la solicitud de cierre, el sistema deberá manejar la situación sin conceder acceso autenticado a una sesión que no pueda considerarse válida.
 
-Las condiciones técnicas específicas serán definidas posteriormente en la gestión de sesiones.
-
----
+Las condiciones técnicas específicas serán definidas posteriormente en el diseño de gestión de sesiones.
 
 ## 8. Relación con otros procesos
 
@@ -202,45 +192,37 @@ NUEVO INICIO DE SESIÓN
 El cierre de sesión se relaciona principalmente con:
 
 * Inicio de sesión.
-* Gestión de sesiones.
+* **02.3 — Gestionar cuenta (gestión de sesiones)**.
 * Estado de cuenta.
 * Roles y permisos.
 * Seguridad y auditoría.
-
----
 
 ## 9. Separación de responsabilidades
 
 El cierre de sesión afecta únicamente a la **sesión actual**.
 
-No debe confundirse con:
-
-| Elemento          | ¿Se modifica al cerrar sesión? |
-| ----------------- | ------------------------------ |
-| Sesión            | Sí                             |
-| Estado de cuenta  | No                             |
-| Roles             | No                             |
-| Permisos          | No                             |
-| Datos personales  | No                             |
-| Datos comerciales | No                             |
-| Publicaciones     | No                             |
-
----
+| Elemento | ¿Se modifica al cerrar sesión? |
+| --- | --- |
+| Sesión | Sí |
+| Estado de cuenta | No |
+| Roles | No |
+| Permisos | No |
+| Datos personales | No |
+| Datos comerciales | No |
+| Publicaciones | No |
 
 ## 10. Pendientes
 
-Los siguientes aspectos serán definidos en **Gestión de sesiones**:
+Los siguientes aspectos continúan pendientes para el diseño funcional/técnico de gestión de sesiones:
 
 * Duración máxima de una sesión.
 * Tiempo de inactividad.
 * Expiración automática.
 * Comportamiento al cerrar el navegador.
-* Sesiones simultáneas desde diferentes dispositivos.
-* Invalidación de sesiones anteriores.
-* Reglas de seguridad relacionadas con sesiones.
-* Recuperación cuando una sesión expira durante el uso del sistema.
+* Criterios y mecanismos técnicos de invalidación y recuperación de sesión.
+* Tratamiento de errores cuando la sesión expira durante el uso del sistema.
 
----
+La cantidad de sesiones activas simultáneas y la sustitución de la sesión anterior ya están definidas para el MVP en **02.3 — Gestionar cuenta**: una sola sesión activa por cuenta.
 
 ## 11. Resultado esperado
 
