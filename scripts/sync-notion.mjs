@@ -3,7 +3,7 @@ import { createHash } from "node:crypto";
 
 const REPO = "dalexandermendoza001-sudo/roslynder";
 const BRANCH = "main";
-const API_VERSION = "2026-03-11";
+const API_VERSION = "2026-12-01";
 const MAP_URL = new URL("./notion-sync-map.json", import.meta.url);
 
 function fail(message) {
@@ -72,7 +72,8 @@ async function syncOne(filePath) {
     method: "PATCH",
     body: JSON.stringify({
       type: "replace_content",
-      replace_content: { new_str: pageContent }
+      replace_content: { new_str: pageContent },
+      markdown_version: "v2"
     })
   });
 
@@ -81,11 +82,11 @@ async function syncOne(filePath) {
     { method: "GET" }
   );
 
-  if (!verified.markdown || !verified.markdown.includes(source.trim().split("\n")[0])) {
-    throw new Error(`La actualización de ${filePath} no pudo verificarse mediante lectura posterior.`);
+  if (!verified.markdown || !verified.markdown.includes(sourceHash)) {
+    throw new Error(`La actualización de ${filePath} no pudo verificarse: no se encontró la huella SHA-256 esperada.`);
   }
 
-  console.log(`[notion-sync] OK: ${filePath} → ${entry.page_id}`);
+  console.log(`[notion-sync] OK: ${filePath} → ${entry.page_id} (SHA-256 verificado)`);
 }
 
 for (const filePath of [...new Set(paths)]) {
