@@ -1,0 +1,79 @@
+name: Sync ROSLYNDER docs to Notion
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "docs/01-analisis-funcional/Autenticacion/registro.md"
+  workflow_dispatch:
+    inputs:
+      file:
+        description: "Ruta del documento Markdown que se probará"
+        required: true
+        default: "docs/01-analisis-funcional/Autenticacion/registro.md"
+      check_only:
+        description: "Solo validar acceso y fuente, sin modificar Notion"
+        type: boolean
+        required: true
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: roslynder-notion-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          # El evento push necesita también el commit anterior para ejecutar git diff.
+          fetch-depth: 0
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Determine changed document
+        id: changed
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          MANUAL_FILE: ${{ inputs.file }}
+          BEFORE_SHA: ${{ github.event.before }}
+          AFTER_SHA: ${{ github.sha }}
+        shell: bash
+        run: |
+          if [[ "$EVENT_NAME" == "workflow_dispatch" ]]; then
+            printf 'files=%s\\n' "$MANUAL_FILE" >> "$GITHUB_OUTPUT"
+          else
+            files="$(git diff --name-only "$BEFORE_SHA" "$AFTER_SHA" -- 'docs/01-analisis-funcional/Autenticacion/registro.md')"
+            echo "files<<EOF" >> "$GITHUB_OUTPUT"
+            printf '%s\\n' "$files" >> "$GITHUB_OUTPUT"
+            echo "EOF" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Validate and synchronize document with Notion
+        if: steps.changed.outputs.files != ''
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+          CHANGED_FILES: ${{ steps.changed.outputs.files }}
+          SOURCE_REF: ${{ github.sha }}
+          EVENT_NAME: ${{ github.event_name }}
+          CHECK_ONLY: ${{ inputs.check_only }}
+        shell: bash
+        run: |
+          args=()
+          if [[ "$EVENT_NAME" == "workflow_dispatch" && "$CHECK_ONLY" == "true" ]]; then
+            args+=(--check-only)
+          fi
+          while IFS= read -r file; do
+            [[ -z "$file" ]] && continue
+            node scripts/sync-notion.mjs "${args[@]}" "$file"
+          done <<< "$CHANGED_FILES"
