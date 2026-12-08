@@ -2,9 +2,10 @@ import { readFile } from "node:fs/promises";
 import { createHash } from "node:crypto";
 
 const REPO = "dalexandermendoza001-sudo/roslynder";
-const BRANCH = "main";
 const API_VERSION = "2026-12-01";
 const MAP_URL = new URL("./notion-sync-map.json", import.meta.url);
+const CHECK_ONLY = process.argv.includes("--check-only");
+const paths = process.argv.slice(2).filter((arg) => arg !== "--check-only");
 
 function fail(message) {
   console.error(`[notion-sync] ERROR: ${message}`);
@@ -14,8 +15,11 @@ function fail(message) {
 const token = process.env.NOTION_TOKEN;
 if (!token) fail("Falta el secreto NOTION_TOKEN en GitHub Actions.");
 
-const paths = process.argv.slice(2).filter(Boolean);
-if (paths.length === 0) fail("No se recibieron rutas Markdown para sincronizar.");
+const sourceRef = process.env.SOURCE_REF;
+if (!sourceRef || !/^[0-9a-f]{40}$/i.test(sourceRef)) {
+  fail("SOURCE_REF debe ser el SHA de 40 caracteres del commit que disparó el workflow.");
+}
+if (paths.length === 0) fail("No se recibieron rutas Markdown para procesar.");
 
 const mapping = JSON.parse(await readFile(MAP_URL, "utf8"));
 
@@ -38,15 +42,20 @@ async function notionRequest(path, options = {}) {
 }
 
 async function getGitHubMarkdown(filePath) {
-  const url = `https://raw.githubusercontent.com/${REPO}/${BRANCH}/${encodeURI(filePath)}`;
+  const url = `https://raw.githubusercontent.com/${REPO}/${sourceRef}/${encodeURI(filePath)}`;
   const response = await fetch(url);
   if (!response.ok) {
-    throw new Error(`No se pudo leer ${filePath} desde GitHub (HTTP ${response.status}).`);
+    throw new Error(`No se pudo leer ${filePath} en el commit ${sourceRef} (HTTP ${response.status}).`);
   }
   return response.text();
 }
 
-async function syncOne(filePath) {
+async function processOne(filePath) {
+  if (!filePath.startsWith("docs/") || !filePath.endsWith(".md")) {
+    console.log(`[notion-sync] OMITIDO (fuera del alcance): ${filePath}`);
+    return;
+  }
+
   const entry = mapping.pages[filePath];
   if (!entry) {
     console.log(`[notion-sync] OMITIDO (sin correspondencia): ${filePath}`);
@@ -58,15 +67,31 @@ async function syncOne(filePath) {
   }
 
   const source = await getGitHubMarkdown(filePath);
+  if (!source.trim()) throw new Error(`El documento fuente está vacío: ${filePath}`);
+
   const sourceHash = createHash("sha256").update(source).digest("hex");
+  const sourceUrl = `https://github.com/${REPO}/blob/${sourceRef}/${filePath}`;
   const pageContent = [
-    `> Fuente: [${filePath}](https://github.com/${REPO}/blob/${BRANCH}/${filePath})  `,
-    `> Rama: ${BRANCH} · Sincronización administrada por GitHub Actions  `,
-    `> SHA-256 del archivo fuente: ${sourceHash}`,
+    `> Fuente: [${filePath}](${sourceUrl})  `,
+    `> Commit fuente: ${sourceRef}`,
     "",
     source.trimEnd(),
+    "",
+    `<!-- ROSLYNDER-SOURCE-SHA256: ${sourceHash} -->`,
     ""
   ].join("\n");
+
+  // Preflight de solo lectura: valida que la integración pueda leer la página destino.
+  const current = await notionRequest(
+    `pages/${entry.page_id}/markdown?markdown_version=v2`,
+    { method: "GET" }
+  );
+  if (typeof current.markdown !== "string") {
+    throw new Error(`Notion no devolvió Markdown legible para la página ${entry.page_id}.`);
+  }
+
+  console.log(`[notion-sync] PRECHECK OK: ${filePath}; página accesible; commit ${sourceRef}; SHA-256 ${sourceHash}`);
+  if (CHECK_ONLY) return;
 
   await notionRequest(`pages/${entry.page_id}/markdown`, {
     method: "PATCH",
@@ -82,17 +107,18 @@ async function syncOne(filePath) {
     { method: "GET" }
   );
 
-  if (!verified.markdown || !verified.markdown.includes(sourceHash)) {
-    throw new Error(`La actualización de ${filePath} no pudo verificarse: no se encontró la huella SHA-256 esperada.`);
+  const hashMarker = `<!-- ROSLYNDER-SOURCE-SHA256: ${sourceHash} -->`;
+  if (typeof verified.markdown !== "string" || !verified.markdown.includes(hashMarker)) {
+    throw new Error(`La actualización de ${filePath} no pudo verificarse: falta el marcador SHA-256 al final del contenido.`);
   }
 
-  console.log(`[notion-sync] OK: ${filePath} → ${entry.page_id} (SHA-256 verificado)`);
+  console.log(`[notion-sync] OK: ${filePath} → ${entry.page_id}; commit ${sourceRef}; SHA-256 verificado`);
 }
 
 for (const filePath of [...new Set(paths)]) {
-  if (!filePath.startsWith("docs/") || !filePath.endsWith(".md")) {
-    console.log(`[notion-sync] OMITIDO (fuera del alcance): ${filePath}`);
-    continue;
+  try {
+    await processOne(filePath);
+  } catch (error) {
+    fail(error instanceof Error ? error.message : String(error));
   }
-  await syncOne(filePath);
 }
