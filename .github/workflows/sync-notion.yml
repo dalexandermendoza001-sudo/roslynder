@@ -1,0 +1,55 @@
+name: Sync ROSLYNDER docs to Notion
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "docs/01-analisis-funcional/Autenticacion/registro.md"
+  workflow_dispatch:
+    inputs:
+      file:
+        description: "Ruta del documento Markdown que se probará"
+        required: true
+        default: "docs/01-analisis-funcional/Autenticacion/registro.md"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: roslynder-notion-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Determine changed document
+        id: changed
+        shell: bash
+        run: |
+          if [[ "${{ github.event_name }}" == "workflow_dispatch" ]]; then
+            echo "files=${{ inputs.file }}" >> "$GITHUB_OUTPUT"
+          else
+            files="$(git diff --name-only "${{ github.event.before }}" "${{ github.sha }}" -- 'docs/01-analisis-funcional/Autenticacion/registro.md')"
+            echo "files<<EOF" >> "$GITHUB_OUTPUT"
+            echo "$files" >> "$GITHUB_OUTPUT"
+            echo "EOF" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Synchronize document with Notion
+        if: steps.changed.outputs.files != ''
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+        run: |
+          node scripts/sync-notion.mjs ${{ steps.changed.outputs.files }}
