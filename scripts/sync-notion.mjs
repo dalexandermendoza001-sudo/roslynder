@@ -41,6 +41,25 @@ async function notionRequest(path, options = {}) {
   return body;
 }
 
+function assertNoWarnings(result, stage, filePath) {
+  if (Array.isArray(result.warnings) && result.warnings.length > 0) {
+    throw new Error(`${stage} de ${filePath} devolvió advertencias de Notion: ${JSON.stringify(result.warnings)}`);
+  }
+}
+
+function assertCompleteMarkdown(result, stage, filePath) {
+  if (typeof result.markdown !== "string") {
+    throw new Error(`${stage} de ${filePath}: Notion no devolvió el campo markdown.`);
+  }
+  if (result.truncated === true) {
+    throw new Error(`${stage} de ${filePath}: Notion indicó que el contenido está truncado; se cancela para evitar una actualización incompleta.`);
+  }
+  if (Array.isArray(result.unknown_block_ids) && result.unknown_block_ids.length > 0) {
+    throw new Error(`${stage} de ${filePath}: hay bloques que Notion no pudo representar: ${result.unknown_block_ids.join(", ")}`);
+  }
+  assertNoWarnings(result, stage, filePath);
+}
+
 async function getGitHubMarkdown(filePath) {
   const url = `https://raw.githubusercontent.com/${REPO}/${sourceRef}/${encodeURI(filePath)}`;
   const response = await fetch(url);
@@ -71,29 +90,29 @@ async function processOne(filePath) {
 
   const sourceHash = createHash("sha256").update(source).digest("hex");
   const sourceUrl = `https://github.com/${REPO}/blob/${sourceRef}/${filePath}`;
+  const hashMarker = `> SHA-256 fuente: \`${sourceHash}\``;
   const pageContent = [
     `> Fuente: [${filePath}](${sourceUrl})  `,
     `> Commit fuente: ${sourceRef}`,
     "",
     source.trimEnd(),
     "",
-    `<!-- ROSLYNDER-SOURCE-SHA256: ${sourceHash} -->`,
+    hashMarker,
     ""
   ].join("\n");
 
-  // Preflight de solo lectura: valida que la integración pueda leer la página destino.
+  // Preflight: inspecciona la página completa antes de reemplazar su cuerpo.
   const current = await notionRequest(
     `pages/${entry.page_id}/markdown?markdown_version=v2`,
     { method: "GET" }
   );
-  if (typeof current.markdown !== "string") {
-    throw new Error(`Notion no devolvió Markdown legible para la página ${entry.page_id}.`);
-  }
+  assertCompleteMarkdown(current, "Lectura previa", filePath);
 
-  console.log(`[notion-sync] PRECHECK OK: ${filePath}; página accesible; commit ${sourceRef}; SHA-256 ${sourceHash}`);
+  console.log(`[notion-sync] PRECHECK OK: ${filePath}; página legible; commit ${sourceRef}; SHA-256 ${sourceHash}`);
   if (CHECK_ONLY) return;
 
-  await notionRequest(`pages/${entry.page_id}/markdown`, {
+  // replace_content reemplaza el cuerpo completo. No se habilita allow_deleting_content.
+  const updated = await notionRequest(`pages/${entry.page_id}/markdown`, {
     method: "PATCH",
     body: JSON.stringify({
       type: "replace_content",
@@ -101,15 +120,16 @@ async function processOne(filePath) {
       markdown_version: "v2"
     })
   });
+  assertNoWarnings(updated, "Actualización", filePath);
 
+  // Verificación independiente posterior a la escritura.
   const verified = await notionRequest(
     `pages/${entry.page_id}/markdown?markdown_version=v2`,
     { method: "GET" }
   );
-
-  const hashMarker = `<!-- ROSLYNDER-SOURCE-SHA256: ${sourceHash} -->`;
-  if (typeof verified.markdown !== "string" || !verified.markdown.includes(hashMarker)) {
-    throw new Error(`La actualización de ${filePath} no pudo verificarse: falta el marcador SHA-256 al final del contenido.`);
+  assertCompleteMarkdown(verified, "Verificación posterior", filePath);
+  if (!verified.markdown.includes(hashMarker)) {
+    throw new Error(`La actualización de ${filePath} no pudo verificarse: no se encontró la huella SHA-256 esperada.`);
   }
 
   console.log(`[notion-sync] OK: ${filePath} → ${entry.page_id}; commit ${sourceRef}; SHA-256 verificado`);
