@@ -50,11 +50,11 @@ jobs:
         shell: bash
         run: |
           if [[ "$EVENT_NAME" == "workflow_dispatch" ]]; then
-            printf 'files=%s\\n' "$MANUAL_FILE" >> "$GITHUB_OUTPUT"
+            printf 'files=%s\n' "$MANUAL_FILE" >> "$GITHUB_OUTPUT"
           else
             files="$(git diff --name-only "$BEFORE_SHA" "$AFTER_SHA" -- 'docs/01-analisis-funcional/Autenticacion/registro.md')"
             echo "files<<EOF" >> "$GITHUB_OUTPUT"
-            printf '%s\\n' "$files" >> "$GITHUB_OUTPUT"
+            printf '%s\n' "$files" >> "$GITHUB_OUTPUT"
             echo "EOF" >> "$GITHUB_OUTPUT"
           fi
 
