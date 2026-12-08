@@ -3,7 +3,7 @@ import { createHash } from "node:crypto";
 
 const REPO = "dalexandermendoza001-sudo/roslynder";
 const BRANCH = "main";
-const API_VERSION = "2026-12-01";
+const API_VERSION = "2026-03-11";
 const MAP_URL = new URL("./notion-sync-map.json", import.meta.url);
 
 function fail(message) {
@@ -72,7 +72,7 @@ async function syncOne(filePath) {
     method: "PATCH",
     body: JSON.stringify({
       type: "replace_content",
-      replace_content: { content: pageContent }
+      replace_content: { new_str: pageContent }
     })
   });
 
