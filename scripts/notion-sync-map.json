@@ -1,0 +1,14 @@
+{
+  "description": "Correspondencia entre documentos Markdown de GitHub y páginas existentes de Notion. GitHub es la fuente principal.",
+  "branch": "main",
+  "pages": {
+    "docs/01-analisis-funcional/Autenticacion/registro.md": {
+      "page_id": "430390f1-31eb-8151-a522-e83b27c66200",
+      "status": "pilot"
+    }
+  },
+  "excluded": {
+    "docs/01-analisis-funcional/Autenticacionver ificacion-correo.md": "Archivo histórico con ruta anómala; requiere reconciliación antes de sincronizar.",
+    "docs/02-usuarios": "Archivo sin extensión Markdown y sin contenido documental útil."
+  }
+}
