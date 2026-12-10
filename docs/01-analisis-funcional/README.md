@@ -10,7 +10,7 @@ roles, permisos y comportamientos que debe cumplir el sistema.
 - [Autenticación](./Autenticacion/)
 - [Usuarios](../02-usuario/)
 - [Roles y permisos](../03-roles-permisos/)
-- Perfil comercial
+- [04 — Perfil comercial](./04-perfil-comercial.md)
 - Productos y publicaciones
 - Interacciones
 - [Gestión de pedidos de restaurante](../08-pedidos/gestion-pedidos-restaurante.md)
