@@ -34,12 +34,12 @@ Los roles deben mostrarse de forma que el usuario pueda identificar todos los qu
 
 ### Información del perfil comercial
 
-La consulta podrá indicar si el usuario tiene un perfil comercial:
+La consulta podrá indicar si el usuario tiene uno o más perfiles comerciales:
 
-* Si tiene uno o más perfiles comerciales, se podrá mostrar la información de identificación correspondiente, incluida la categoría comercial de cada perfil.
-* Si todavía no tiene un perfil comercial, se podrá mostrar una sugerencia o acceso para iniciar su creación.
+* Si tiene uno o más perfiles comerciales, se podrá mostrar la información de identificación de cada perfil y un resumen de sus actividades económicas.
+* Si todavía no tiene perfiles comerciales, se podrá mostrar una sugerencia o acceso para iniciar la creación de uno.
 
-Esta información es complementaria. La creación y administración de perfiles comerciales no forman parte de esta función y se definirán en **04 — Perfil comercial**.
+Esta información es complementaria. La creación y administración de perfiles comerciales no forman parte de esta función y se definen en **04 — Perfil comercial**.
 
 ## Distinción entre cuenta, roles y perfil comercial
 
@@ -47,10 +47,11 @@ Para evitar confusiones entre conceptos:
 
 * **Cuenta:** representa la cuenta del usuario en ROSLYNDER e incluye información como su estado y fecha de registro.
 * **Rol:** determina las capacidades generales que tiene el usuario en la plataforma. Puede tener más de un rol, por ejemplo, comprador y vendedor.
-* **Perfil comercial:** contiene la información de una actividad comercial asociada al usuario.
-* **Categoría comercial:** clasifica la actividad del perfil comercial y se selecciona de las opciones habilitadas por ROSLYNDER. El usuario no crea libremente nuevas categorías desde esta función.
+* **Perfil comercial:** representa la identidad de un negocio u operación comercial administrada en ROSLYNDER. Una cuenta puede tener varios perfiles comerciales independientes y cada perfil puede comprender varias actividades económicas.
+* **Actividad económica:** representa una línea de operación del perfil, como tienda, restaurante o venta de vestimenta.
+* **Categoría de actividad:** clasifica una actividad y se selecciona de las opciones habilitadas por ROSLYNDER. El usuario no crea libremente nuevas categorías desde esta función.
 
-El tipo o categoría de negocio pertenece al perfil comercial, no a los datos generales de la cuenta.
+El tipo o categoría de actividad pertenece a la actividad económica, no a los datos generales de la cuenta ni debe confundirse con la identidad del perfil comercial.
 
 ## Reglas funcionales
 
@@ -90,13 +91,13 @@ La consulta requiere una sesión autenticada y válida.
 
 La información personal y general de una cuenta no debe quedar disponible para otros usuarios mediante esta función.
 
-### RF-USU-08 — Consulta del perfil comercial
+### RF-USU-08 — Consulta de perfiles comerciales
 
-La función puede mostrar si el usuario dispone de un perfil comercial y, cuando corresponda, información de identificación y su categoría comercial. Esta consulta no habilita la creación ni modificación del perfil.
+La función puede mostrar si el usuario dispone de uno o más perfiles comerciales y, cuando corresponda, información de identificación y un resumen de las actividades de cada perfil. Esta consulta no habilita la creación ni modificación del perfil.
 
-### RF-USU-09 — Acceso a la creación del perfil comercial
+### RF-USU-09 — Acceso a la creación de perfiles comerciales
 
-Si el usuario no dispone de un perfil comercial, el sistema puede mostrar una sugerencia o acceso para iniciar su creación. La creación se realizará mediante la funcionalidad correspondiente a **04 — Perfil comercial**.
+Si el usuario no dispone de perfiles comerciales, el sistema puede mostrar una sugerencia o acceso para iniciar la creación de uno. La creación se realizará mediante la funcionalidad correspondiente a **04 — Perfil comercial**.
 
 ## Flujo principal
 
@@ -115,17 +116,17 @@ Muestra información personal
         ↓
 Muestra estado, roles y fecha de registro
         ↓
-Comprueba si existe perfil comercial
+Consulta perfiles comerciales asociados
         ↓
-Muestra sus datos de identificación
-o una sugerencia para crearlo
+Muestra sus datos de identificación y actividades
+o una sugerencia para crear el primero
 ```
 
 ## Casos especiales
 
 * Sesión no válida → solicitar nuevo inicio de sesión.
 * Cuenta sin información opcional → mostrar únicamente los datos disponibles.
-* Usuario sin perfil comercial → mostrar la opción para iniciar su creación.
+* Usuario sin perfiles comerciales → mostrar la opción para iniciar su creación.
 * Error al consultar información → informar al usuario sin revelar información técnica sensible.
 * Usuario intenta consultar información de otra cuenta → denegar el acceso.
 
@@ -137,4 +138,4 @@ Esta función permite consultar la información actual, pero no modificarla.
 * La gestión general de la cuenta corresponde a **02.3 — Gestionar cuenta**.
 * La creación y administración de perfiles comerciales corresponde a **04 — Perfil comercial**.
 
-La consulta de roles, estado de cuenta y datos de identificación del perfil comercial es únicamente informativa; no transfiere a esta función la responsabilidad de administrarlos.
+La consulta de roles, estado de cuenta y datos de identificación de perfiles comerciales es únicamente informativa; no transfiere a esta función la responsabilidad de administrarlos.
