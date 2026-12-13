@@ -1,0 +1,234 @@
+# SaaS, suscripciones, costos, integraciones y proveedores externos
+
+## Estado y alcance
+
+- **Fase:** análisis funcional.
+- **Estado:** decisiones aprobadas progresivamente por el usuario; especificación transversal en desarrollo.
+- **Fecha de consolidación:** 2026-12-13.
+- **Fuente:** conversaciones de análisis funcional de ROSLYNDER, puntos de decisión 1–162.
+- **Alcance:** registra reglas de negocio, responsabilidades, controles y criterios operativos. No define todavía tablas, relaciones físicas, contratos de API, proveedor concreto, precios finales ni implementación.
+- **Criterio:** una propuesta aprobada se registra como decisión; las cantidades, umbrales, plazos o mecanismos expresamente aplazados siguen pendientes.
+
+Este documento complementa 04 — Perfil comercial. La suscripción se vincula al perfil comercial, mientras que la cuenta de usuario y el perfil comercial siguen siendo entidades independientes.
+
+## 1. Suscripciones y planes SaaS
+
+### 1.1 Titularidad y contratación
+
+1. Cada perfil comercial mantiene su propia suscripción y plan, independientemente de los demás perfiles administrados por una misma cuenta.
+2. El titular del perfil controla la suscripción, salvo delegación expresa.
+3. Se distinguen permisos de consulta y de modificación.
+4. Transferir la titularidad del perfil no cancela automáticamente la suscripción.
+5. ROSLYNDER contempla un plan gratuito y planes de pago.
+6. La contratación, deuda, historial y estado de suscripción se mantienen separados por perfil, aunque exista una vista centralizada de pagos para facilitar la gestión.
+7. Una misma tarjeta o medio de pago puede utilizarse en varios perfiles únicamente si cada perfil autoriza expresamente su uso. La autorización queda registrada y puede revocarse.
+8. Retirar un medio de pago no cancela por sí solo la suscripción.
+9. El titular del perfil y el pagador pueden ser personas distintas.
+10. El pagador tiene facultades financieras, no administrativas sobre el negocio, salvo que reciba permisos adicionales. Puede consultar importes, pagar o renovar, ver comprobantes e historial y gestionar medios de pago autorizados.
+11. El destinatario del comprobante puede ser distinto del titular y del pagador.
+12. Cada perfil puede tener datos de facturación propios o reutilizar datos compartidos de una empresa con autorización.
+
+### 1.2 Ciclo de vida del plan
+
+1. La mejora de plan (upgrade) se aplica inmediatamente.
+2. La reducción de plan (downgrade) se programa para la siguiente renovación.
+3. Un pago fallido dispone de un período de gracia de siete días calendario.
+4. Se permiten renovaciones manuales o automáticas previamente autorizadas.
+5. Se pueden realizar reintentos de cobro. Si termina el período de gracia sin pago confirmado, el perfil regresa al plan gratuito.
+6. Los datos del negocio se conservan al vencer o cambiar el plan.
+7. El período de suscripción pagada comienza cuando ROSLYNDER confirma el pago.
+8. Un pago pendiente no activa el plan; la contratación permanece pendiente.
+9. El hecho de que el usuario haya enviado un pago no equivale a confirmación. Debe verificarse con el proveedor.
+10. La cancelación de una suscripción detiene la renovación futura, pero no elimina inmediatamente los beneficios ya pagados ni implica un reembolso automático. El plan continúa hasta el fin del período pagado y luego pasa al gratuito.
+11. El titular puede reactivar la renovación antes del vencimiento sin un cobro inmediato; conserva el identificador de suscripción y la fecha de renovación. Si la suscripción ya venció y pasó al plan gratuito, se requiere una nueva contratación.
+12. Un upgrade antes del vencimiento aplica de inmediato y contempla un cobro proporcional por el tiempo restante; conserva la fecha habitual de renovación. El ejemplo conceptual aprobado fue pasar de USD 20 a USD 40 con 15 de 30 días restantes y cobrar USD 10 de diferencia.
+13. El cálculo exacto de prorrateo —días, redondeos, impuestos y reglas de la pasarela— queda pendiente de definición.
+
+### 1.3 Límites y cambios de plan
+
+1. Los límites se definen por funcionalidad y por perfil comercial.
+2. Las publicaciones activas comparten un límite por perfil. Una publicación cuenta una sola vez aunque se relacione con varias sucursales o zonas.
+3. Publicaciones pausadas, archivadas o finalizadas no consumen espacio activo. Reactivar exige espacio disponible.
+4. Productos, promociones y novedades comparten el límite de publicaciones activas.
+5. Las campañas patrocinadas son independientes del límite de publicaciones y tienen presupuesto publicitario separado.
+6. Cada perfil puede contratar un plan diferente.
+7. Si un downgrade deja más publicaciones activas que el nuevo límite, se conservan todas y el titular elige cuáles siguen activas; las excedentes se pausan. Si no elige, se conservan automáticamente las más antiguas; el identificador desempata.
+8. Al regresar al plan gratuito por vencimiento, se conserva el contenido, pero solo el número permitido de publicaciones permanece visible y activo. El resto se pausa según selección del titular o antigüedad.
+9. Si el plan limita sucursales, se conservan sus datos; el titular elige cuáles quedan habilitadas. Las excedentes quedan inactivas por límite. Si no elige, se conservan las más antiguas.
+10. Si el plan limita colaboradores, se conservan las cuentas, relaciones e historial. Los colaboradores excedentes se suspenden únicamente para ese perfil; sus cuentas personales continúan funcionando. Al ampliar el plan pueden habilitarse de nuevo sin reinvitación.
+11. Las operaciones iniciadas por colaboradores suspendidos no se cancelan automáticamente. Otro usuario autorizado puede continuarlas; se conserva quién inició y quién finalizó. El colaborador suspendido pierde la capacidad de realizar cambios.
+12. Las funciones exclusivas de planes superiores quedan inaccesibles cuando el perfil baja de plan, pero sus datos, configuraciones e históricos se conservan según las políticas aplicables. Al subir de plan se recupera el acceso.
+13. Las promociones que dejan de estar incluidas se desactivan al entrar en vigor el downgrade; sus datos, historial y estadísticas se conservan.
+14. Las campañas patrocinadas no se cancelan automáticamente por un downgrade. Si dependen de una función no incluida, se notifica al titular. No se generan nuevos cobros sin autorización.
+
+### 1.4 Campañas y saldo publicitario
+
+1. Al agotarse el presupuesto, la campaña se pausa automáticamente; no genera gastos adicionales, conserva estadísticas y notifica al titular.
+2. Aumentar el presupuesto de una campaña activa no crea otra campaña. Se registra el valor anterior y el nuevo; el nuevo límite se aplica después de confirmar la autorización. Se cobra el consumo real, no el presupuesto completo por adelantado.
+3. Reducir el presupuesto no puede dejarlo por debajo del gasto consumido. Si el gasto ya alcanzó el límite, la campaña se pausa. Se conserva el historial.
+4. Al cancelar una campaña, deja de mostrarse y se detienen los gastos. Se calcula el consumo real; el saldo no utilizado queda como saldo publicitario del perfil. Cancelar no equivale a reembolso automático.
+5. El titular puede solicitar el reembolso del saldo publicitario no utilizado. ROSLYNDER revisa la solicitud y aplica las condiciones correspondientes; se prioriza el medio de pago original. No se reembolsa lo ya consumido.
+6. Mientras un reembolso publicitario está pendiente, el importe solicitado queda retenido y no puede reutilizarse; el saldo restante sí sigue disponible. Si se rechaza, el importe vuelve a estar disponible.
+7. Estados de reembolso publicitario: aprobado (ROSLYNDER autorizó), en proceso (el proveedor procesa), completado (el proveedor confirmó la devolución) y rechazado (el proveedor no pudo completarla y ROSLYNDER revisa el caso).
+8. Si el proveedor confirma una devolución pero el dinero no llega, se abre una incidencia, se consulta al proveedor y no se inicia un segundo reembolso mientras se investiga. Se conserva la referencia original.
+9. El titular consulta todos los movimientos financieros de campaña. El responsable financiero autorizado consulta presupuestos, gastos, saldos y reembolsos. Los colaboradores operativos solo acceden a lo permitido por sus permisos.
+10. El titular puede crear, modificar y autorizar campañas. El responsable financiero puede autorizar presupuestos si tiene permiso. El colaborador operativo puede preparar campañas y dejarlas pendientes; nadie compromete dinero sin autorización financiera.
+11. Flujo de autorización: preparación, pendiente de autorización, notificación al responsable financiero, aprobación o rechazo. El rechazo registra motivo y permite corregir. La aprobación autoriza la activación, pero no publica por sí misma la campaña: antes se verifican presupuesto y condiciones.
+12. Si el responsable financiero no responde, la solicitud permanece pendiente; se envían recordatorios, no se activa ni se genera gasto. El titular puede autorizar y se registra el historial de notificaciones.
+13. Si el responsable financiero deja el negocio, el titular revoca sus permisos y designa otro. Las solicitudes pendientes pasan al nuevo responsable; el anterior pierde acceso financiero inmediatamente y se conserva el historial de sus acciones.
+
+### 1.5 Reembolsos y trazabilidad financiera
+
+1. Se contemplan reembolsos totales y parciales.
+2. Cada reembolso conserva identificador, transacción original, importe, motivo, fecha, responsable, estado y referencia del proveedor.
+3. Solicitar un reembolso no significa que se haya devuelto el dinero; debe esperarse la confirmación del proveedor.
+4. El reembolso requiere revisión y autorización de ROSLYNDER conforme a políticas. El titular puede solicitarlo; un responsable financiero puede tramitarlo si tiene permiso; la administración de ROSLYNDER autoriza según las políticas. Un pagador solo solicita si está autorizado y no aprueba su propia devolución.
+5. Se mantienen identificadores únicos e inmutables separados para contratación, suscripción y transacción. Una suscripción puede tener muchas transacciones y se conserva la referencia del proveedor de pagos.
+6. Las notificaciones repetidas del proveedor deben procesarse de forma idempotente: no duplicar pagos, reembolsos, activaciones ni confirmaciones.
+
+## 2. Suspensión, cierre y protección de perfiles comerciales
+
+1. La titularidad del perfil, la cuenta personal y la suscripción son conceptos separados.
+2. Si el titular no está disponible, un segundo responsable con permisos administrativos previamente autorizados puede mantener operaciones dentro de su alcance, pero no adquiere titularidad.
+3. Ante fallecimiento o incapacidad definitiva, un representante puede solicitar transferencia y aportar documentación; ROSLYNDER verifica. No se pierden contenido, suscripciones ni historial durante la revisión.
+4. Si existen varios herederos o representantes en disputa, no se transfiere la titularidad mientras exista un conflicto documentado. Las operaciones esenciales pueden continuar temporalmente; se bloquean cambios sensibles de titularidad y control financiero hasta acreditar autoridad legal. ROSLYNDER no determina quién es propietario.
+5. El cierre definitivo de un perfil exige solicitud y verificación del titular, desactivación de publicaciones, detención de campañas, revisión de pedidos, reservas y obligaciones, conservación de registros exigibles y cancelación de renovaciones sin borrar deudas. No elimina la cuenta personal.
+6. La suspensión temporal es un estado comercial independiente de la suscripción: publicaciones dejan de ser visibles, campañas se pausan, datos y configuraciones se conservan y la fecha estimada de regreso puede modificarse.
+7. Durante una suspensión, la suscripción puede mantenerse activa y pagarse para conservar beneficios, o puede cancelarse su renovación y mantenerse el plan hasta el fin del período pagado, pasando luego al gratuito. No se detienen cobros sin autorización.
+8. La reactivación requiere solicitud del titular y revisión de cuenta/perfil, suscripción, límites de publicaciones y sucursales. Los colaboradores recuperan permisos anteriores solo si siguen autorizados. Las campañas no se reactivan automáticamente y requieren autorización.
+9. Las deudas de suscripción, publicidad, reembolsos pendientes y pedidos pendientes se gestionan por separado. Suspender o reactivar no elimina obligaciones.
+10. La eliminación definitiva del perfil requiere verificar titularidad, revisar operaciones y obligaciones, detener publicaciones y campañas, cancelar renovaciones y conservar registros legalmente exigidos; los datos no necesarios podrán eliminarse o anonimizarse conforme a la política aplicable.
+11. Una cuenta personal con perfiles propios no se elimina inmediatamente: primero debe transferir o cerrar esos perfiles, resolver obligaciones y verificar las transferencias. La cuenta personal y los perfiles comerciales son entidades independientes.
+12. Si una cuenta administra perfiles de terceros, esos perfiles pueden continuar activos. Se transfiere la administración a usuarios autorizados, se revocan los permisos de la cuenta que se elimina y se conserva el historial; la titularidad original no cambia automáticamente.
+
+## 3. Seguridad, continuidad y operación de la plataforma
+
+### 3.1 Incidentes, reclamaciones y continuidad
+
+1. Ante robo o compromiso de cuenta, el usuario puede reportarlo; ROSLYNDER protege el acceso y los perfiles asociados, suspende temporalmente operaciones sensibles, verifica identidad y recupera acceso sin cancelar automáticamente las suscripciones.
+2. La actividad sospechosa puede activar verificación adicional y retención temporal de operaciones de alto riesgo. Un cambio de dispositivo o ubicación por sí solo no implica bloqueo.
+3. Si una operación sospechosa ya se ejecutó, se conserva evidencia, se notifica al titular, se investiga quién/cuándo/origen y se revierten cambios no autorizados cuando sea verificable, preservando el historial.
+4. Los reclamos por operaciones no autorizadas reciben ID único y reúnen operación, evidencias de acceso, permisos, autorizaciones y transacciones. Se revisan por seguridad, se comunica la resolución y se permite seguimiento.
+5. Una apelación requiere segunda revisión por una persona responsable distinta, con justificación e historial.
+6. Los casos sin resolución interna permanecen abiertos mientras haya investigación pendiente; se informan limitaciones, se conserva evidencia y se coopera con autoridades ante requerimiento válido.
+7. Las reclamaciones se clasifican por prioridad crítica, alta o normal. Se registran recepción, objetivo de respuesta, responsable, estado y comunicaciones; los tiempos exactos quedan pendientes.
+8. El incumplimiento del tiempo objetivo genera alertas y escalamiento; los casos críticos se escalan a seguridad.
+9. Las reclamaciones repetidas se vinculan a un caso principal para evitar duplicación y facilitar seguimiento.
+10. Una falla general que afecta a varios negocios recibe un ID de incidente general; las reclamaciones individuales se vinculan, se notifica a afectados y se publican actualizaciones.
+11. Los incidentes técnicos se clasifican por impacto: nivel 1 crítico (pagos, seguridad u operación general), nivel 2 alto (pedidos, inventario o publicaciones), nivel 3 moderado (funciones secundarias con alternativa) y nivel 4 bajo (visual o sin interrupción).
+12. Las copias de seguridad son periódicas, cifradas, independientes del servidor principal y sujetas a pruebas de restauración. Se contemplan copias completas diarias, incrementales frecuentes y copias previas a cambios importantes; intervalos exactos pendientes.
+13. La restauración identifica datos afectados, selecciona copia confiable, usa un entorno controlado, verifica integridad y concilia operaciones posteriores para evitar pérdida o duplicación de pedidos, pagos, inventario, publicaciones y usuarios.
+14. La continuidad contempla servidor alternativo, detección de caída, activación controlada, verificación de integridad, prevención de doble procesamiento y retorno coordinado al servidor principal.
+15. Si falla también el servidor alternativo, se contempla un tercer nivel en infraestructura distinta, con prioridad para acceso, pedidos, pagos y administración; las funciones no esenciales pueden deshabilitarse temporalmente.
+16. El mantenimiento programado se anuncia anticipadamente, se realiza preferentemente en baja actividad, con copia previa, pruebas y verificación posterior. El mantenimiento urgente puede ejecutarse sin aviso previo ante vulnerabilidad o falla grave, notificando cuando sea posible.
+17. Durante mantenimiento, se permite finalizar operaciones seguras cuando sea viable; se impiden nuevas operaciones cuando sea necesario, se conserva el estado interrumpido y se retoma sin duplicar. Los pagos se verifican con el proveedor antes de volver a confirmarlos.
+18. Si una actualización causa una falla, se revierte a una versión estable, preservando datos y operaciones posteriores; se corrige en entorno controlado y se publica tras pruebas.
+19. Desarrollo, pruebas y producción son entornos independientes. No se actualiza producción sin pruebas; cambios importantes requieren autorización, versionado y capacidad de reversión.
+20. La publicación en producción requiere preparación por desarrollo, revisión/autorización técnica y, en cambios críticos o excepcionales, autorización administrativa. Se registra quién preparó, revisó, autorizó y publicó.
+21. El logging central registra ID de incidente, fecha/hora, función, gravedad, usuario o proceso sin datos sensibles, descripción técnica, estado y responsable. Los errores críticos generan alertas.
+22. Los logs se almacenan separados, cifrados, protegidos contra alteración y borrado, con copias independientes, detección de cambios y auditoría de consultas/exportaciones. Acceso según mínimo privilegio; tiempos de conservación por categoría quedan pendientes.
+23. El monitoreo cubre disponibilidad, velocidad, base de datos, servidores, operaciones comerciales y pagos. Las alertas se clasifican por gravedad y se agrupan para evitar ruido.
+24. Los KPI de calidad incluyen disponibilidad, rendimiento, confiabilidad, recuperación, atención, experiencia y operaciones exitosas; las metas numéricas quedan pendientes.
+25. El dashboard administrativo ofrece estado, gráficos, comparaciones de períodos, incidentes, rendimiento y exportación, con permisos diferenciados para personal técnico y administración.
+26. Métricas críticas se actualizan en tiempo real o casi real; recursos, rendimiento y actividad se actualizan periódicamente y conservan históricos diarios, semanales y mensuales.
+
+### 3.2 Escalabilidad, costos y seguridad
+
+1. La escalabilidad podrá incorporar crecimiento vertical u horizontal, optimización de base de datos, almacenamiento especializado, CDN, balanceador de carga y monitoreo progresivo.
+2. El control de costos cloud registra gasto por servicio, consumo, presupuestos, alertas, infraestructura infrautilizada, comparación de proveedores y costo por usuario, perfil y actividad.
+3. Ante capacidad insuficiente, se detecta saturación, se identifica la causa, se optimiza o amplía, se prueba y se incorpora progresivamente, verificando operaciones y costos.
+4. Se contemplan pruebas de carga, estrés, concurrencia, resistencia, recuperación y simulaciones comerciales sin dinero real.
+5. La protección DDoS utiliza servicios especializados, limitación de solicitudes, detección de tráfico anormal, filtrado perimetral y CDN, preservando funciones esenciales.
+6. La protección de cuentas incluye límites de intentos, MFA, detección de actividad sospechosa, protección contra bots, alertas, administración de sesiones y revocación de dispositivos.
+7. MFA puede usar correo, aplicación autenticadora TOTP, llaves de seguridad y códigos de recuperación. Se contempla como opcional para compradores, recomendada para vendedores y obligatoria para administradores y operaciones sensibles.
+8. Si se pierden todos los métodos MFA, se aplica verificación alternativa de identidad, revisión de riesgo/titularidad, revocación de métodos anteriores, registro y notificación.
+9. Cambiar correo o teléfono exige verificar identidad con el método vigente, confirmar el nuevo contacto, notificar al contacto anterior y al nuevo y conservar historial; ante riesgo puede aplicarse espera o verificación reforzada.
+10. Privacy by Design: minimización de datos, cifrado, acceso restringido, separación de datos personales/comerciales/financieros, consentimiento cuando corresponda, derechos de las personas y auditoría, considerando la LOPDP de Ecuador.
+11. Ante filtración de datos: detectar, contener, evaluar, investigar, notificar a afectados y autoridades según plazos legales, corregir, recuperar y documentar. Se designa un responsable coordinador.
+12. El control de acceso RBAC se organiza por rol, responsabilidad, perfil, sucursal y función, con mínimo privilegio y auditoría.
+13. La sección de privacidad permite consultar, actualizar, rectificar, gestionar consentimientos, retirar consentimientos, exportar y solicitar eliminación o anonimización, con verificación cuando haya pedidos, finanzas u obligaciones legales.
+14. La eliminación de datos clasifica lo eliminable y lo sujeto a conservación legal; registra ID, verificación, justificación, comunicación y resultado.
+15. La confidencialidad comercial impide que un negocio vea inventario, costos, ventas internas o estadísticas privadas de otro. Los datos agregados para reportes deben anonimizarse; el acceso administrativo queda auditado.
+16. La seguridad de aplicaciones contempla validación de datos, prevención de inyección SQL, XSS y CSRF, autorización en servidor, seguridad de API, revisión de dependencias y controles previos a producción.
+17. Las contraseñas nunca se almacenan en texto plano; se utiliza un algoritmo especializado de hash, preferentemente Argon2id, con sal individual. No se incluyen en logs; se aplican límites de acceso, recuperación segura e invalidación de sesiones cuando corresponda.
+18. Las comunicaciones usan HTTPS/TLS; se protegen conexiones entre React, Laravel, MySQL y servicios, se autentican servicios, se protegen tokens y se renuevan certificados. React se comunica con Laravel mediante API y no consulta MySQL directamente.
+19. Los secretos de integraciones se guardan en un gestor de secretos o mecanismo seguro del backend, nunca en React ni en código público. Los permisos son limitados, las credenciales se rotan/revocan y los logs no exponen datos sensibles.
+
+## 4. Gestión de proveedores e integraciones externas
+
+### 4.1 Autenticidad, fallos y desacoplamiento
+
+1. La identidad de servicios externos se verifica según el caso mediante API Keys, OAuth 2.0, firmas digitales, webhooks firmados, certificados TLS y permisos específicos.
+2. Las notificaciones de pago no se consideran auténticas solo por haber llegado: se valida su origen e integridad y se comprueba la transacción antes de activar una suscripción o confirmar un pedido.
+3. Si un proveedor deja de responder, ROSLYNDER detecta y registra el incidente, evita reintentos descontrolados, mantiene operaciones pendientes en estado seguro, informa al usuario, reintenta cuando corresponda y verifica el resultado antes de confirmar.
+4. Se contempla Circuit Breaker: ante fallos repetidos, se detienen temporalmente las solicitudes al servicio para evitar propagar la falla.
+5. Las integraciones se desacoplan del proveedor concreto mediante adaptadores. ROSLYNDER conserva referencias propias de pagos y transacciones, evalúa alternativas y migra mediante pruebas controladas.
+6. Un cambio de proveedor no debe duplicar cobros, pagos ni confirmaciones.
+
+### 4.2 Costos, aumentos y salida de proveedor
+
+1. Se registra consumo por proveedor y, cuando sea posible, por perfil comercial o servicio: correos, almacenamiento, transferencia, consultas y transacciones.
+2. Se establecen presupuestos y límites de gasto, alertas, detección de consumos anormales, comparación de proveedores y costo por usuario/perfil/actividad.
+3. Los aumentos de tarifas se registran con fecha de vigencia, se comparan con las anteriores y se evalúa su impacto en costos, planes y rentabilidad. No producen automáticamente un aumento del precio de los planes contratados.
+4. Si un proveedor anuncia cierre o discontinuidad, se identifican servicios y datos afectados, se elige alternativa, se prepara migración, se verifica integridad y disponibilidad, se prueba el nuevo servicio y se conserva una copia recuperable antes de eliminar datos anteriores.
+5. Se controlan versiones de API: se registra versión, cambios, fecha de fin de soporte y pruebas. No se actualiza automáticamente producción; se prueba compatibilidad y se mantiene reversión a versión estable.
+
+### 4.3 Datos, permisos y privacidad
+
+1. Los datos recibidos se validan por formato, autenticidad e integridad; se conserva origen, fecha y operación relacionada; se almacena solo lo necesario y no se exponen datos sensibles en logs o respuestas públicas.
+2. Cada proveedor recibe mínimo privilegio, credenciales independientes y acceso limitado a la función contratada. No se comparten credenciales administrativas; los permisos se revisan, registran y revocan cuando corresponda.
+3. Se informa a los usuarios qué servicios externos intervienen, con qué finalidad y qué datos se comparten. Se solicita consentimiento cuando sea legalmente necesario, se diferencia lo indispensable de lo opcional y se registra y permite retirar el consentimiento cuando corresponda.
+4. Al finalizar una integración se revocan credenciales y permisos, se identifica qué datos conserva el proveedor, se solicita devolución o eliminación cuando proceda, se verifica el respaldo propio y se conserva lo exigido legalmente. Se documenta el cierre y se comprueba que ya no exista acceso.
+5. La propiedad y el control de datos y decisiones comerciales/financieras permanecen en ROSLYNDER. El proveedor ejecuta solo funciones contratadas y no obtiene autoridad general sobre la plataforma.
+
+### 4.4 Evaluación y gobierno de proveedores
+
+1. Antes de contratar, se evalúan seguridad, disponibilidad, reputación, cumplimiento legal, soporte, continuidad, costos y facilidad de sustitución. Se clasifica el riesgo como bajo, medio, alto o crítico.
+2. La supervisión es continua: disponibilidad real, tiempos de respuesta, errores, seguridad, cambios de privacidad, costos, incidentes, reclamaciones y reevaluación de riesgo.
+3. Se mantiene un registro central de proveedores con identificación, contactos, servicios, integraciones, contratos, costos, consumo, permisos (sin revelar secretos), evaluaciones, rendimiento, incidentes, versiones de API, cambios y estado de relación.
+4. Ningún proveedor recibe control administrativo general. ROSLYNDER conserva credenciales, autorizaciones, capacidad de revocar accesos y posibilidad de recuperar o migrar datos.
+5. Los cambios importantes en integraciones requieren solicitud registrada, análisis de impacto y riesgos, plan, pruebas en entorno separado, autorización, despliegue controlado, verificación, reversión y documentación.
+6. Las integraciones se clasifican por criticidad: crítica (pagos, autenticación y funciones indispensables), alta (almacenamiento y procesos esenciales), media (correo, notificaciones y análisis) y baja (herramientas complementarias). La clasificación determina supervisión, respaldo, tolerancia a interrupciones y prioridad de recuperación.
+7. Cada integración tendrá objetivos RTO (tiempo objetivo de recuperación) y RPO (pérdida máxima de datos tolerable, medida en tiempo). Los valores concretos se definirán según criticidad, costos y necesidades reales.
+8. Los planes de contingencia se prueban periódicamente en entornos controlados: caída de pagos o almacenamiento, proveedor alternativo, integridad, no duplicación y tiempos de recuperación.
+9. Cada prueba conserva ID, servicio, fecha, responsable, escenario, resultado esperado y obtenido, tiempo real, datos afectados/recuperados, problemas, acciones correctivas y próxima prueba.
+10. La sustitución de un proveedor puede iniciarse por fallos recurrentes, problemas de seguridad, costos desproporcionados, soporte deficiente, condiciones contractuales desfavorables, límites de crecimiento, incumplimiento legal o alternativas mejores. Requiere análisis, autorización y plan de migración.
+11. Un Indicador de Calidad de Integraciones consolida disponibilidad, respuesta, errores, seguridad, cumplimiento, soporte, costos y recuperación. Los objetivos numéricos se definirán con datos operativos.
+12. Las responsabilidades internas se separan en técnica, financiera, seguridad, administrativa y dirección general. Una persona puede asumir varios roles al inicio, pero las acciones y autorizaciones importantes mantienen trazabilidad.
+13. Los conflictos de interés se declaran y registran. Una persona con interés personal o económico no decide por sí sola la contratación; se utiliza revisión independiente y se documenta la selección.
+14. Las contrataciones se autorizan según impacto económico y operativo: pequeñas dentro de presupuesto por responsable del área; importantes con revisión técnica y financiera; críticas por administración general; renovaciones después de revisar costo y desempeño; excepciones con justificación. Los límites monetarios quedan pendientes.
+15. Los gastos recurrentes se registran por frecuencia, contrato y proveedor; se comparan con presupuesto y beneficio; se alertan renovaciones y se detectan servicios duplicados o infrautilizados.
+16. Se mantienen presupuestos mensuales y anuales por categoría (infraestructura, almacenamiento, pagos, correo, seguridad, análisis, respaldos), con responsables, gasto real, alertas y autorización de ampliaciones. Como ejemplo inicial de umbrales se aprobaron alertas al 70 %, 85 % y 100 %; los importes quedan pendientes.
+17. Los costos se asignan por perfil comercial cuando el consumo directo es medible. Los costos compartidos se distribuyen con criterios documentados de uso; la infraestructura general se conserva como costo común.
+18. La rentabilidad por plan compara ingresos de suscripciones con costos variables y operativos; distingue margen bruto de ganancia neta.
+19. Si un perfil genera costos superiores a sus ingresos, se analiza el origen, normalidad y posible abuso, se revisan límites y optimización y se evalúan planes adecuados. No se penaliza automáticamente el uso legítimo incluido ni se generan cobros adicionales sin autorización.
+20. Los planes tendrán límites claros por recurso: almacenamiento, transferencia, publicaciones, sucursales, colaboradores, operaciones/solicitudes y capacidad de procesamiento, además de funcionalidades disponibles. Se informan antes de contratar y se muestran indicadores de consumo.
+21. Al aproximarse al límite se notifica al titular. Al alcanzar el límite, el comportamiento depende del recurso: se conserva la información existente, no se elimina automáticamente y se restringen solo nuevas operaciones que excedan la capacidad. Se puede liberar espacio o ampliar plan/capacidad con autorización; no todos los límites tienen el mismo efecto.
+
+## 5. Decisiones pendientes de cuantificación o especificación
+
+No se consideran definidas por el solo hecho de aprobar los criterios generales:
+
+- Precios finales, catálogo definitivo de planes y límites numéricos de cada plan.
+- Cálculo exacto de prorrateos, redondeos, impuestos y condiciones de pasarela.
+- Tiempos exactos de reclamaciones, conservación de logs y frecuencia/intervalos de copias incrementales.
+- Metas de disponibilidad, rendimiento, recuperación, RTO y RPO por servicio.
+- Proveedores concretos, contratos, tarifas, umbrales monetarios de autorización y presupuestos reales.
+- Método de medición y reparto para cada costo compartido.
+- Política detallada de reembolsos y plazos del proveedor.
+- Reglas legales específicas de conservación, eliminación, anonimización y notificación de incidentes, sujetas a revisión normativa.
+- Mecanismos técnicos y versiones de cada integración, que se definirán en diseño técnico.
+- Umbrales cuantitativos del Indicador de Calidad de Integraciones.
+
+## 6. Relación con otros documentos
+
+- [04 — Perfil comercial](./04-perfil-comercial.md): titularidad, administración y ciclo de vida del perfil.
+- [03 — Roles y permisos](../03-roles-permisos/README.md): autorización por rol, responsabilidad y alcance.
+- [08 — Gestión de pedidos de restaurante](../08-pedidos/gestion-pedidos-restaurante.md): pedidos, reservas y conciliación de operaciones.
+- [README de análisis funcional](./README.md): ubicación de esta especificación transversal.
+
+## 7. Trazabilidad
+
+Consolidación de las decisiones aprobadas por el usuario durante las conversaciones de análisis funcional de ROSLYNDER, puntos 1–162, hasta el 2026-12-13. Los puntos 128–162 corresponden al desarrollo de autenticidad, fallos, desacoplamiento, costos, privacidad, gobierno, criticidad, recuperación y límites de consumo de proveedores e integraciones externas.
+
+Este documento registra decisiones funcionales y criterios aprobados; no sustituye la revisión técnica, legal ni financiera que corresponda antes de implementar.
