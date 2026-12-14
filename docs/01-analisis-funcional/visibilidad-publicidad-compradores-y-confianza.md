@@ -1,0 +1,160 @@
+# Visibilidad comercial, publicidad, compradores y confianza
+
+## Estado y alcance
+
+- **Fase:** análisis funcional.
+- **Estado:** decisiones aprobadas progresivamente por el usuario.
+- **Fecha de consolidación:** 2026-12-14.
+- **Fuente:** conversaciones de análisis funcional de ROSLYNDER, puntos de decisión 163–196.
+- **Alcance:** reglas funcionales de visibilidad del marketplace, publicidad, acceso e interacción de compradores, reputación, verificación y seguridad/confianza. No define todavía algoritmos, modelos de datos, contratos de API, umbrales cuantitativos ni implementación.
+- **Criterio:** las decisiones aprobadas se registran como reglas; los mecanismos técnicos, parámetros y políticas aún no definidos se mantienen pendientes.
+
+## 1. Visibilidad del marketplace y resultados de búsqueda
+
+1. Los perfiles comerciales gratuitos también pueden aparecer en las búsquedas generales de ROSLYNDER.
+2. La posición y relevancia de los resultados generales pueden considerar categoría, ubicación, calidad y actualidad de la publicación y otros criterios funcionales pertinentes.
+3. La contratación de un plan superior no garantiza la primera posición ni permite presentar un resultado orgánico como publicidad.
+4. Los resultados generales y los espacios patrocinados deben distinguirse visualmente; el contenido patrocinado debe identificarse claramente.
+5. Las visitas al escaparate público no consumen el límite de publicaciones del perfil. ROSLYNDER puede medir internamente el consumo de infraestructura generado por visitas, pero no debe cobrar por visitante por el solo hecho de recibir tráfico en el plan gratuito.
+6. El consumo técnico de infraestructura y el rendimiento comercial (visitas, consultas e interacciones) son indicadores diferentes y no deben confundirse.
+
+## 2. Publicidad y campañas patrocinadas
+
+### 2.1 Modalidades, selección y segmentación
+
+1. Las campañas patrocinadas son independientes del límite de publicaciones y del plan SaaS; disponen de presupuesto publicitario propio.
+2. Se contemplan modalidades de cobro por impresiones, clics o período, con presupuesto autorizado, estadísticas y control de gasto.
+3. El vendedor elige qué promocionar: un producto, su escaparate o una categoría, así como el espacio publicitario donde desea aparecer.
+4. La segmentación puede considerar todo Ecuador, provincia, ciudad, categoría, período y espacio publicitario.
+5. La segmentación no garantiza ventas, consultas ni resultados comerciales.
+6. El presupuesto y los gastos de campaña requieren autorización; no se generan cobros adicionales sin autorización.
+7. Al agotarse el presupuesto, la campaña se pausa automáticamente y no genera gastos adicionales; conserva estadísticas y notifica al titular.
+
+### 2.2 Revisión, supervisión y estados
+
+1. Antes de activarse, una campaña pasa por revisión previa.
+2. Estados contemplados: borrador, pendiente de revisión, aprobada, activa, pausada, rechazada y finalizada.
+3. Una campaña activa puede supervisarse posteriormente. Ante incumplimiento, ROSLYNDER puede pausarla, registrar motivo y evidencia, notificar al responsable y permitir corrección o apelación.
+4. La revisión puede concluir en reactivación o cancelación según el resultado.
+5. El saldo no consumido no se pierde automáticamente por una revisión o suspensión; su tratamiento depende del resultado y de las condiciones aplicables.
+6. El titular puede detener una campaña. Al cancelarla, deja de mostrarse y se detienen los gastos; el consumo real se calcula y el saldo no utilizado permanece como saldo publicitario del perfil, sin convertirse automáticamente en reembolso.
+
+### 2.3 Estadísticas y recomendaciones
+
+1. El panel de campaña puede mostrar impresiones, clics, CTR, consultas, gasto, saldo, períodos y productos de interés.
+2. Un clic no equivale necesariamente a una consulta ni a una venta; las métricas deben presentarse por separado.
+3. Se conserva el histórico para comparar campañas, ubicaciones y períodos. Las estadísticas detalladas son privadas por perfil comercial.
+4. En el futuro pueden incorporarse recomendaciones inteligentes basadas en resultados históricos. Ninguna recomendación aumenta presupuestos ni modifica campañas sin autorización del titular.
+5. ROSLYNDER debe detectar clics repetidos, automatizados o sospechosos; filtrar eventos inválidos y conservar registros para auditoría.
+6. Un clic sospechoso no debe cobrarse sin validación. Si se determina que fue inválido, no debe computarse como consumo publicitario facturable.
+7. Debe diferenciarse el clic de navegación normal (por ejemplo, abrir una publicación) del evento publicitario facturable. La visita al producto no se considera por sí sola un clic facturable.
+8. Los eventos facturables deben asociarse a una interacción identificable conforme a las reglas de privacidad, aplicando controles contra repetición y bots. Las estadísticas del vendedor no revelan datos personales de compradores.
+
+## 3. Acceso e interacción de compradores
+
+### 3.1 Niveles de acceso
+
+1. **Visitante sin cuenta:** puede explorar categorías, productos, escaparates y consultar precios.
+2. **Cuenta básica:** cuenta con correo verificado; puede realizar interacciones normales permitidas.
+3. **Cuenta verificada:** correo y teléfono verificados; puede acceder al carrito y a las funciones de compra definidas.
+4. **Cuenta reforzada:** incorpora controles adicionales para operaciones sensibles.
+5. Tener una cuenta no demuestra por sí solo que una persona sea real; pueden requerirse controles antifraude adicionales según la operación.
+
+### 3.2 Compra y comunicación
+
+1. El carrito, las solicitudes de compra y la mensajería/historial dentro de ROSLYNDER requieren una cuenta verificada.
+2. El vendedor puede identificar al comprador dentro de las operaciones e interacciones que le correspondan.
+3. El vendedor puede habilitar canales externos de contacto, como WhatsApp o llamada.
+4. Un comprador puede utilizar un canal externo sin cuenta cuando el vendedor lo permita.
+5. El contacto externo no equivale a una venta confirmada ni se registra automáticamente como una operación de ROSLYNDER.
+6. El teléfono del comprador no se expone por defecto; su comunicación depende de permisos, finalidad y consentimiento.
+
+### 3.3 Historial y privacidad del comprador
+
+1. El comprador puede consultar su historial de productos vistos, favoritos, escaparates visitados, consultas, solicitudes y pedidos, incluidos los cancelados y completados.
+2. Un vendedor solo puede consultar las interacciones relacionadas con su propio negocio; no accede al historial general ni a la actividad privada del comprador en otros negocios.
+3. El comprador dispone de un centro de preferencias y privacidad para gestionar datos, nombre o username mostrado, datos de contacto, notificaciones, favoritos y consentimiento para comunicaciones comerciales.
+4. El comprador puede solicitar exportación o eliminación de datos conforme a las obligaciones de conservación aplicables.
+5. Los datos de operaciones se conservan cuando exista una obligación legal o una necesidad legítima de trazabilidad.
+
+## 4. Reputación y verificación
+
+### 4.1 Reputación basada en operaciones verificables
+
+1. La reputación de compradores y vendedores se basa principalmente en operaciones reales y verificables.
+2. Puede considerar calificación, cumplimiento y confiabilidad, sin reducir la reputación a una simple cantidad de estrellas.
+3. El sistema debe evitar que unas pocas operaciones tengan un peso desproporcionado.
+4. No se exponen datos personales ni historiales privados para justificar una calificación.
+5. Solo se permite una valoración por comprador y vendedor por operación verificable.
+6. Se prohíbe comprar, intercambiar o manipular valoraciones. Las denuncias se revisan y las opiniones negativas legítimas no se eliminan arbitrariamente.
+7. Se conserva evidencia e historial de revisiones y apelaciones.
+
+### 4.2 Insignias y renovación de verificación
+
+1. Las insignias distinguen, al menos, cuenta registrada, identidad comprobada y negocio verificado mediante información comercial comprobada.
+2. La interfaz explica qué se verificó y cuándo; no revela documentos privados.
+3. Se distingue entre comerciante particular, negocio y sociedad, según corresponda.
+4. Cambios de titularidad, datos relevantes o documentos pueden exigir una nueva verificación.
+5. Se conserva el historial de verificaciones y la insignia puede pasar a estado pendiente o suspendido mientras se revisa.
+6. Perder temporalmente una insignia no elimina automáticamente el negocio, sus publicaciones ni su historial.
+7. Se notifica al titular, se permite corregir información o apelar y se restablece o retira la insignia según la resolución.
+
+## 5. Protección de compradores y gestión de vendedores
+
+1. Si un vendedor es suspendido, ROSLYNDER puede dejar de mostrar nuevos anuncios y bloquear nuevas solicitudes de compra, según la naturaleza y gravedad del caso.
+2. Los pedidos existentes se conservan; se informa a los compradores afectados y se revisan pagos, entregas y posibles reembolsos.
+3. Se distingue una suspensión por documentación pendiente de una suspensión relacionada con fraude u otra infracción grave.
+4. Se contemplan tres niveles de suspensión: preventiva, administrativa e infracción grave. Cada nivel define restricciones proporcionales, preservando pedidos y registros.
+5. El vendedor recibe información sobre el motivo y puede presentar correcciones o apelaciones conforme al procedimiento aplicable.
+6. El vendedor dispone de un centro de resolución de incidencias para consultar motivos, restricciones, documentos requeridos, investigación, apelaciones y respuestas solicitadas.
+7. Cada perfil comercial conserva un historial privado de incidencias y sanciones: identificador, fechas, motivo, restricción, responsable, evidencia, documentos, apelaciones, resolución y recuperación.
+8. Una incidencia resuelta favorablemente no afecta automáticamente la reputación del vendedor. El historial solo es visible para el titular del perfil y personal autorizado.
+9. Las señales preventivas pueden incluir publicaciones engañosas, duplicados sospechosos, cambios inusuales, reclamaciones y manipulación de reputación.
+10. Las señales se clasifican por nivel de riesgo (bajo, medio, alto o crítico). Una alerta automática no equivale a una infracción confirmada; las sanciones importantes requieren revisión.
+11. Los controles de publicaciones pueden incluir validación, detección de duplicados, revisión de cambios inusuales de precio, análisis de imágenes y descripciones, denuncias y revisión humana.
+12. Se permiten restricciones temporales cuando exista riesgo suficiente, notificando al responsable y permitiendo corrección o apelación. Un precio bajo, por sí solo, no demuestra fraude.
+
+## 6. Denuncias y centro de seguridad y confianza
+
+### 6.1 Denuncias
+
+1. Un comprador, incluso sin cuenta, puede reportar una publicación o vendedor. Para dar seguimiento al caso debe identificarse.
+2. El sistema ofrece categorías de denuncia y crea un identificador único; registra prioridad, revisión, solicitudes de información, resolución y comunicaciones.
+3. El vendedor puede responder a requerimientos, pero no recibe la identidad del denunciante, con el fin de reducir riesgos de represalias.
+4. Se protege la privacidad de ambas partes y se comunica la resolución dentro de los límites de información permitidos.
+5. Se detectan patrones repetitivos o coordinados de denuncias. Una denuncia no comprobada no constituye por sí sola prueba contra el vendedor.
+6. El abuso malintencionado del sistema solo se sanciona cuando existan evidencias suficientes; las decisiones pueden apelarse.
+
+### 6.2 Centro interno de seguridad y confianza
+
+1. ROSLYNDER tendrá un centro interno que centralice alertas, publicaciones denunciadas, vendedores con incidencias, compradores sospechosos, campañas cuestionadas, investigaciones, apelaciones, sanciones e indicadores.
+2. El acceso se divide por responsabilidades y mínimo privilegio; las consultas y acciones sensibles quedan auditadas.
+3. El tablero administrativo incluye denuncias recibidas, abiertas y resueltas; publicaciones revisadas, restringidas y rechazadas; vendedores verificados, suspendidos o en revisión; cuentas sospechosas; fraudes confirmados o prevenidos; apelaciones y tiempos de atención.
+4. Los indicadores son privados para administración. Cada vendedor solo puede consultar información correspondiente a sus propios perfiles.
+5. Se generan informes diarios, semanales y mensuales con alertas, denuncias, resoluciones, verificaciones, publicaciones fraudulentas, campañas suspendidas, apelaciones, sanciones e incidentes.
+6. Los informes pueden exportarse a PDF o Excel y conservan fecha, autor e historial; los datos sensibles se protegen según permisos.
+7. Se generan alertas automáticas para denuncias críticas, fraude, múltiples incidencias, publicaciones peligrosas, campañas sospechosas, apelaciones próximas a vencer e incidentes sin atención.
+8. Las alertas se clasifican en críticas (inmediatas), altas (prioritarias) y normales (resumen). Se envían al centro interno y a los canales autorizados; se registra envío, recepción y atención.
+9. Las incidencias se asignan a responsables. Si no se atienden, el sistema recuerda y escala al responsable superior; los casos críticos pueden escalarse inmediatamente a administración general.
+10. El historial conserva asignaciones, notificaciones, recordatorios y escalaciones. Se distinguen los tiempos de respuesta, investigación y resolución.
+
+## 7. Aspectos pendientes de definición
+
+- Algoritmos, ponderaciones y señales exactas para ordenar resultados orgánicos.
+- Tarifas, reglas de facturación, umbrales de validez y condiciones por impresión/clic/período.
+- Reglas cuantitativas antifraude y ventanas para detectar clics repetidos o inválidos.
+- Requisitos exactos de verificación reforzada por tipo de operación.
+- Criterios de puntuación, ponderación y vigencia de reputación.
+- Documentos, niveles de evidencia y plazos para verificar negocios, suspender, revisar y apelar.
+- Tiempos objetivo de respuesta, investigación y resolución, reglas de escalamiento y horarios de atención.
+- Plazos de conservación y anonimización sujetos a revisión legal y a la LOPDP de Ecuador.
+- Proveedores y mecanismos técnicos de análisis, notificaciones, moderación y exportación.
+
+## 8. Trazabilidad y relación con otros documentos
+
+Consolidación de las decisiones aprobadas por el usuario en los puntos 163–196, hasta el 2026-12-14. Los puntos 197–203 sobre ciclo de vida de incidencias, evaluación de cierre, base de conocimientos, análisis de patrones, causas raíz, problemas conocidos y gestión de cambios se documentan en el archivo transversal de SaaS, continuidad y operación.
+
+- [SaaS, suscripciones, costos, integraciones y proveedores externos](./saas-suscripciones-integraciones-y-proveedores.md): decisiones 1–162 y gestión de incidencias 197–203.
+- [README de análisis funcional](./README.md): índice de especificaciones funcionales.
+
+Este documento registra decisiones funcionales aprobadas; no sustituye la revisión técnica, legal ni financiera previa a la implementación.
