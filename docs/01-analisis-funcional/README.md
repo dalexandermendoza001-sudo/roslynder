@@ -12,6 +12,7 @@ roles, permisos y comportamientos que debe cumplir el sistema.
 - [Roles y permisos](../03-roles-permisos/)
 - [04 — Perfil comercial](./04-perfil-comercial.md)
 - [SaaS, suscripciones, integraciones y proveedores externos](./saas-suscripciones-integraciones-y-proveedores.md)
+- [Visibilidad, publicidad, compradores y confianza](./visibilidad-publicidad-compradores-y-confianza.md)
 - Productos y publicaciones
 - Interacciones
 - [Gestión de pedidos de restaurante](../08-pedidos/gestion-pedidos-restaurante.md)
