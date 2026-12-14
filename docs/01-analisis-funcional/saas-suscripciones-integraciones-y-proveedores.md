@@ -4,8 +4,8 @@
 
 - **Fase:** análisis funcional.
 - **Estado:** decisiones aprobadas progresivamente por el usuario; especificación transversal en desarrollo.
-- **Fecha de consolidación:** 2026-12-13.
-- **Fuente:** conversaciones de análisis funcional de ROSLYNDER, puntos de decisión 1–162.
+- **Fecha de consolidación:** 2026-12-14.
+- **Fuente:** conversaciones de análisis funcional de ROSLYNDER, puntos de decisión 1–162 y 197–203.
 - **Alcance:** registra reglas de negocio, responsabilidades, controles y criterios operativos. No define todavía tablas, relaciones físicas, contratos de API, proveedor concreto, precios finales ni implementación.
 - **Criterio:** una propuesta aprobada se registra como decisión; las cantidades, umbrales, plazos o mecanismos expresamente aplazados siguen pendientes.
 
@@ -229,6 +229,32 @@ No se consideran definidas por el solo hecho de aprobar los criterios generales:
 
 ## 7. Trazabilidad
 
-Consolidación de las decisiones aprobadas por el usuario durante las conversaciones de análisis funcional de ROSLYNDER, puntos 1–162, hasta el 2026-12-13. Los puntos 128–162 corresponden al desarrollo de autenticidad, fallos, desacoplamiento, costos, privacidad, gobierno, criticidad, recuperación y límites de consumo de proveedores e integraciones externas.
+Consolidación de las decisiones aprobadas por el usuario durante las conversaciones de análisis funcional de ROSLYNDER, puntos 1–162 y 197–203, hasta el 2026-12-14. Los puntos 163–196 se documentan en el archivo complementario de visibilidad, publicidad, compradores y confianza. Los puntos 128–162 corresponden al desarrollo de autenticidad, fallos, desacoplamiento, costos, privacidad, gobierno, criticidad, recuperación y límites de consumo de proveedores e integraciones externas.
 
 Este documento registra decisiones funcionales y criterios aprobados; no sustituye la revisión técnica, legal ni financiera que corresponda antes de implementar.
+
+## 8. Gestión de incidencias, conocimiento y mejora continua
+
+### 8.1 Atención, escalamiento y cierre (puntos 197–198)
+
+1. Las incidencias sin atención dentro del tiempo objetivo generan recordatorios al responsable y, si continúan sin atenderse, se escalan automáticamente a un responsable superior. Las incidencias críticas pueden escalarse inmediatamente.
+2. Se registran por separado tres tiempos: respuesta (hasta la primera atención), investigación (análisis del problema) y resolución (hasta su solución).
+3. Al cerrar una incidencia, el responsable documenta la solución aplicada y se evalúa si el problema quedó realmente resuelto, si se cumplieron los tiempos y si hacen falta medidas preventivas.
+4. Si la solución resulta insuficiente, la incidencia puede reabrirse. Se conserva el historial de evaluación, responsables, medidas correctivas y preventivas.
+
+### 8.2 Conocimiento y prevención (puntos 199–200, 202)
+
+1. ROSLYNDER mantendrá una base de conocimientos interna con problemas frecuentes, causas conocidas, soluciones comprobadas, módulo/servicio afectado, nivel de gravedad, fecha y responsable de actualización.
+2. La base de conocimientos es interna y no se expone a vendedores ni compradores. Un centro de ayuda público, si se decide posteriormente, será independiente.
+3. Las soluciones se revisan y actualizan cuando dejan de ser válidas; los equipos pueden consultar incidentes anteriores para evitar investigaciones repetidas.
+4. Se mantiene un registro de problemas conocidos aunque todavía no exista una solución definitiva. Incluye síntomas, impacto, causas conocidas o desconocidas, medidas temporales, estado de investigación, responsable y fecha de actualización.
+5. Los problemas conocidos se distinguen entre abiertos, en investigación, con solución temporal y resueltos definitivamente.
+6. El análisis de incidencias históricas puede detectar recurrencias, módulos con aumento de fallos y patrones relacionados con operaciones o cambios técnicos. Puede generar alertas preventivas, sin presentar una predicción como fallo confirmado.
+
+### 8.3 Causas raíz y relación con cambios técnicos (puntos 201 y 203)
+
+1. Para problemas relevantes se aplica análisis de causas raíz (RCA): definir el problema y sus efectos, recopilar registros y evidencias, reconstruir lo ocurrido, identificar causa principal y factores contribuyentes, definir acciones correctivas/preventivas y verificar su eficacia.
+2. La investigación distingue el síntoma visible de la causa real; por ejemplo, una reserva duplicada puede originarse en una falla de comunicación o concurrencia y no necesariamente en el módulo de pedidos.
+3. Las incidencias se relacionan con cambios técnicos, actualizaciones y despliegues recientes para facilitar la identificación de causas probables.
+4. Cuando un cambio haya provocado una falla, se podrá evaluar una reversión controlada a una versión estable, preservando los datos y operaciones posteriores y verificando la integridad antes de reanudar el servicio.
+5. Las relaciones entre cambio e incidencia son evidencia para investigar, no prueba automática de causalidad. Se documentan la evaluación y la decisión de revertir o corregir.
