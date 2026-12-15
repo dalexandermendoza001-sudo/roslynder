@@ -1,0 +1,89 @@
+# Gobernanza, auditoría, riesgos y continuidad operativa
+
+## Estado y alcance
+
+- **Fase:** análisis funcional.
+- **Estado:** decisiones aprobadas por el usuario.
+- **Fecha de consolidación:** 2026-12-14.
+- **Fuente:** conversaciones de análisis funcional de ROSLYNDER, puntos 204–252.
+- **Alcance:** reglas de gobierno, auditoría, riesgos, continuidad y niveles de servicio. No define todavía arquitectura técnica definitiva, herramientas, contratos, responsables nominales ni métricas cuantitativas.
+
+## 1. Auditoría y control administrativo (puntos 204–211)
+
+1. Registrar acciones administrativas relevantes: identidad, acción y elemento afectados, fecha/hora, motivo, resultado y valores anteriores/nuevos cuando aplique. Registrar también intentos fallidos relevantes.
+2. Proteger los registros contra alteración o eliminación por las personas auditadas. Las consultas y exportaciones de logs también quedan auditadas.
+3. Registrar accesos a información sensible: quién consultó, tipo de información, fecha/hora, acción, motivo y resultado. Separar permisos de lectura y modificación.
+4. Detectar patrones de acceso inusuales y activar alertas, autenticación adicional, limitación temporal o investigación según riesgo. Una anomalía no demuestra por sí sola una conducta maliciosa.
+5. Separar las funciones de ejecución, autorización y revisión. Una persona puede asumir varios roles inicialmente, pero las operaciones sensibles deben conservar trazabilidad y controles compensatorios.
+6. Las operaciones críticas podrán requerir doble autorización de dos responsables distintos. Nadie aprueba dos veces la misma operación; el alcance y los umbrales concretos quedan pendientes.
+7. Un modo de emergencia permite a responsables autorizados aplicar medidas urgentes de contención, limitadas a lo necesario, con justificación, duración, registro, notificación y revisión independiente posterior.
+8. La recuperación de acceso administrativo de emergencia exige verificar identidad y autoridad, recuperar credenciales, revocar sesiones comprometidas, registrar el proceso y revisarlo posteriormente. No se admite una cuenta secreta ni una puerta trasera.
+9. Evitar concentración de privilegios separando permisos administrativos, financieros y de seguridad; restringir combinaciones incompatibles, impedir autoautorizaciones y auditar excepciones.
+
+## 2. Gestión de permisos y evidencias (puntos 212–229)
+
+1. Revisar periódicamente los permisos para detectar accesos innecesarios o incompatibles, especialmente ante cambios de función o salida de personal; revocar lo que ya no corresponda y conservar evidencia de la revisión.
+2. Los accesos temporales tendrán alcance, inicio y vencimiento definidos, desactivación automática, posibilidad de revocación anticipada, notificación y auditoría. No se convierten en permanentes automáticamente.
+3. Las auditorías internas o externas podrán disponer de acceso de solo lectura, delimitado y temporal. Consultas y exportaciones quedarán registradas y el acceso será revocable.
+4. Los expedientes de auditoría conservarán informes, evidencias originales, hallazgos, recomendaciones, respuestas, acciones, fechas y versiones. Las correcciones no sobrescriben la evidencia original.
+5. Cada hallazgo podrá generar un plan de acción correctiva con descripción, responsable, prioridad, fecha objetivo, estado, evidencia y verificación de eficacia. Cerrar una tarea no demuestra por sí solo que el problema esté resuelto.
+6. Las acciones preventivas se registran por riesgo, medida, responsable, prioridad, fecha, estado, evidencia y eficacia; reducen el riesgo, pero no lo eliminan.
+7. Los indicadores de auditoría contemplan auditorías pendientes/realizadas, hallazgos, acciones vencidas, prevención implementada, tiempos, recurrencia y eficacia.
+8. Se mantendrá un programa anual de auditorías con áreas, objetivos, alcance, frecuencia, responsables, recursos y estado. Podrán realizarse auditorías extraordinarias ante incidentes o riesgos.
+9. La asignación de auditores debe preservar independencia: nadie audita exclusivamente su propio trabajo. Los conflictos de interés y excepciones se registran y requieren controles alternativos.
+10. Los hallazgos se clasifican como críticos, altos, medios o bajos; la gravedad puede cambiar con nuevas evidencias y debe justificarse.
+11. Los resultados se comunican a los responsables autorizados con hallazgos, evidencias, acciones y fechas. El área auditada puede responder y aportar pruebas; el auditor evalúa y justifica mantener, modificar o retirar el hallazgo.
+12. El cierre formal de una auditoría incluye informe final, conclusiones, respuestas, acciones pendientes, responsables, aprobación independiente y fecha. Cerrar la auditoría no cierra automáticamente las acciones pendientes.
+13. Conservar el historial y la trazabilidad de auditorías para comparar períodos y detectar recurrencias. Los expedientes se conservan según categoría, obligaciones legales e investigaciones; su eliminación o anonimización requiere autorización y registro.
+14. Proteger la integridad de expedientes mediante mecanismos como hashes, control de versiones, originales protegidos, alertas y almacenamiento seguro. Un hash por sí solo no sustituye los controles de acceso y respaldo.
+15. Mantener respaldos independientes, cifrados y de acceso restringido para evidencias críticas; probar su restauración e integridad.
+16. Supervisar el propio sistema de auditoría: disponibilidad de registros, almacenamiento, respaldos, integridad y alertas. Si falla un control esencial, se podrán restringir temporalmente operaciones críticas.
+17. Las auditorías externas serán independientes, con acceso limitado, temporal y auditado, y podrán abarcar seguridad, privacidad, finanzas, permisos, proveedores, continuidad y procedimientos.
+18. Las recomendaciones externas se registran con origen, riesgo, responsable, prioridad, fecha, estado, evidencia y eficacia; se evalúa su viabilidad y riesgo antes de implementarlas.
+
+## 3. Gestión institucional de riesgos (puntos 232–240)
+
+1. Mantener un registro central de riesgos tecnológicos/ciberseguridad, financieros, legales/regulatorios, operativos, de proveedores y reputación/confianza.
+2. Cada riesgo registra descripción, probabilidad, impacto, prioridad, responsable, controles, tratamiento y riesgo residual.
+3. La matriz combina probabilidad e impacto en niveles bajo, medio, alto o crítico. Un evento improbable con impacto catastrófico puede requerir prioridad alta o crítica.
+4. Los tratamientos posibles son evitar, reducir, transferir o aceptar. La aceptación debe justificarse y autorizarse; no equivale a ignorar el riesgo.
+5. Un responsable institucional coordina identificación, evaluación, seguimiento, comunicación e informes; cada área conserva la responsabilidad de gestionar sus propios riesgos. Se controlan conflictos si una persona acumula funciones.
+6. Revisar el registro periódicamente y también ante incidentes, cambios importantes o nueva información. Actualizar probabilidad, impacto, controles, responsables y planes.
+7. Los indicadores incluyen riesgos críticos/altos pendientes, sin responsable, planes atrasados, controles implementados, riesgos materializados, recurrencia, eficacia y exposición.
+8. Definir apetito y tolerancia de riesgo por ámbito (seguridad, privacidad, finanzas, continuidad, proveedores, operaciones y reputación). Valores y autoridades quedan pendientes.
+9. Los riesgos críticos generan alerta inmediata, notificación, responsable, contención autorizada, registro, seguimiento e informe.
+10. Realizar simulacros controlados de escenarios como caída de servicios, filtración, indisponibilidad del proveedor de pagos, compromiso de cuenta administrativa y restauración; documentar resultados, tiempos y mejoras.
+
+## 4. Continuidad del negocio y recuperación (puntos 241–250)
+
+1. Mantener un Plan de Continuidad del Negocio (BCP) con actividades críticas, prioridades, responsables y sustitutos, recursos alternativos, procedimientos de emergencia, comunicaciones, proveedores y retorno a la normalidad. Coordinarlo con el plan de recuperación tecnológica (DRP).
+2. Realizar un Análisis de Impacto al Negocio (BIA) para priorizar servicios según impacto en clientes, economía, seguridad, obligaciones legales y dependencias; determinar tiempos tolerables y recursos necesarios.
+3. Definir un RTO por servicio o módulo: tiempo objetivo para recuperar su funcionamiento. Los valores se fijarán según BIA y capacidad real y se medirán en pruebas.
+4. Definir un RPO por módulo o tipo de dato: pérdida máxima de información reciente tolerable, expresada en tiempo. Respaldos y replicación deben responder a ese objetivo; los valores quedan pendientes.
+5. Documentar dependencias y orden de recuperación para restablecer primero los servicios necesarios, evitar dobles procesamientos y comprobar integridad y comunicación.
+6. Si un componente falla, mantener operación degradada solo cuando sea segura. Restringir las funciones afectadas, evitar inconsistencias (por ejemplo, no confirmar reservas si inventario no responde), informar y reanudar progresivamente tras validar datos.
+7. Comunicar interrupciones a los afectados indicando servicios disponibles, limitaciones, medidas, próxima actualización, restablecimiento e historial, sin exponer detalles técnicos sensibles.
+8. Publicar una página de estado de ROSLYNDER con estado general y por componentes (acceso, publicaciones/escaparates, pedidos/reservas, pagos y mantenimiento). Estados: operativo, degradado, interrupción parcial o total.
+9. Usar monitoreo independiente desde ubicaciones externas para detectar caídas parciales o totales, generar alertas y actualizar la página de estado; verificar también la recuperación.
+10. Elaborar informes periódicos de disponibilidad y continuidad con uptime, interrupciones, incidentes, MTTR, RTO/RPO, mantenimientos, simulacros, problemas y acciones de mejora.
+
+## 5. Acuerdos de nivel de servicio (puntos 251–252)
+
+1. Los SLA podrán establecer compromisos de disponibilidad, atención según gravedad, prioridad, recuperación, responsabilidades de ROSLYNDER y proveedores, mantenimientos, excepciones, reclamaciones y posibles compensaciones.
+2. Los compromisos no deben superar la capacidad técnica, operativa ni económica real. Los tiempos y porcentajes concretos quedan pendientes de medición y validación.
+3. Los SLA podrán diferenciarse por plan: nivel de soporte, prioridad, tiempos de primera respuesta, canales y seguimiento, así como compromisos de disponibilidad técnica y económicamente viables.
+4. Los incidentes críticos de seguridad, privacidad o integridad reciben protección y atención prioritaria con independencia del plan contratado.
+
+## 6. Pendientes de definición
+
+- Operaciones exactas sujetas a doble autorización y umbrales.
+- Plazos de revisión de permisos, conservación de evidencias y auditorías.
+- Matriz cuantitativa de probabilidad/impacto, apetito y tolerancia.
+- Resultados del BIA y valores RTO/RPO por servicio.
+- Metas de disponibilidad, MTTR, tiempos de atención y recuperación.
+- Alcance, excepciones y compensaciones de cada SLA.
+- Responsables nominales, herramientas y procedimientos técnicos.
+
+## 7. Trazabilidad
+
+Decisiones aprobadas por el usuario en conversaciones de análisis funcional, puntos 204–252. Consolidación: 2026-12-14. Este documento expresa reglas funcionales; no constituye diseño técnico, dictamen legal ni compromiso contractual definitivo.
