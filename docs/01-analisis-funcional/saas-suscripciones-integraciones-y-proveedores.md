@@ -258,3 +258,8 @@ Este documento registra decisiones funcionales y criterios aprobados; no sustitu
 3. Las incidencias se relacionan con cambios técnicos, actualizaciones y despliegues recientes para facilitar la identificación de causas probables.
 4. Cuando un cambio haya provocado una falla, se podrá evaluar una reversión controlada a una versión estable, preservando los datos y operaciones posteriores y verificando la integridad antes de reanudar el servicio.
 5. Las relaciones entre cambio e incidencia son evidencia para investigar, no prueba automática de causalidad. Se documentan la evaluación y la decisión de revertir o corregir.
+
+
+## 9. Relación con asistentes y servicios de inteligencia artificial (puntos 261–269)
+
+ROSLYNDER contempla una capa propia de integración de IA para desacoplar los asistentes de proveedores concretos, permitir comparar modelos y controlar consumo, presupuestos y créditos por perfil. La misma cuenta podrá consultar un resumen consolidado de perfiles autorizados, sin mezclar saldos ni gastos. Los créditos incluidos y los paquetes comprados se gestionarán por separado; se controlarán duplicados, conciliación de consumos, privacidad y condiciones de los proveedores. La especificación funcional completa de soporte y asistentes de IA se encuentra en [soporte-atencion-y-asistentes-ia.md](./soporte-atencion-y-asistentes-ia.md). La aprobación de estas capacidades no implica seleccionar proveedor ni incorporarlas todas al MVP.
