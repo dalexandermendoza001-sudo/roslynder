@@ -34,7 +34,7 @@ Una cuenta puede crear y administrar varios perfiles comerciales independientes.
 6. Ser encargado o administrador operativo no convierte a una cuenta en titular.
 7. La titularidad puede transferirse mediante un proceso explícito: el titular actual inicia la transferencia, la nueva persona titular debe aceptarla y el sistema registra el cambio. Sin aceptación, la transferencia no se completa y se conserva la titularidad vigente.
 
-El procedimiento detallado de transferencia, sus validaciones, excepciones y notificaciones queda pendiente de especificación.
+El procedimiento ampliado de transferencia, permisos de colaboradores, recuperación de titularidad y controversias se desarrolla en [Titularidad, colaboradores y controversias de perfiles comerciales](./titularidad-colaboradores-y-disputas.md). Los aspectos expresamente pendientes en ese documento no se consideran definidos.
 
 ## 3. Creación del perfil comercial
 
