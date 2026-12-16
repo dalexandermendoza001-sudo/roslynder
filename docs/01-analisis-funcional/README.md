@@ -14,6 +14,8 @@ roles, permisos y comportamientos que debe cumplir el sistema.
 - [SaaS, suscripciones, integraciones y proveedores externos](./saas-suscripciones-integraciones-y-proveedores.md)
 - [Visibilidad, publicidad, compradores y confianza](./visibilidad-publicidad-compradores-y-confianza.md)
 - [Gobernanza, auditoría, riesgos y continuidad](./gobernanza-auditoria-riesgos-y-continuidad.md)
+- [Titularidad, colaboradores y controversias de perfiles comerciales](./titularidad-colaboradores-y-disputas.md)
+- [Denuncias, reclamaciones y medidas de confianza](./denuncias-reclamaciones-y-medidas-de-confianza.md)
 - [Soporte, atención y asistentes de IA](./soporte-atencion-y-asistentes-ia.md)
 - Productos y publicaciones
 - Interacciones
