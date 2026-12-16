@@ -88,3 +88,58 @@
 ## 9. Trazabilidad
 
 Decisiones aprobadas por el usuario en conversaciones de análisis funcional, puntos 253–270. Consolidación: 2026-12-14. Este documento registra alcance funcional y controles; no representa contratación de servicios, elección de proveedor ni diseño técnico definitivo.
+
+
+## 10. Centro de ayuda y aprendizaje con IA (311–319)
+
+1. El centro de ayuda incluirá tutoriales, preguntas frecuentes, guías para compradores, vendedores y colaboradores, buenas prácticas, prevención de fraude y seguridad, y políticas. Se organizará por categoría/perfil, será buscable y tendrá control de versiones. Se separará el contenido público de la documentación interna restringida.
+2. El asistente del centro de ayuda responderá en lenguaje natural, buscará guías y FAQ, explicará procesos de compradores/vendedores y buenas prácticas, citará sus fuentes, reconocerá incertidumbre y derivará consultas complejas a atención humana. No resolverá disputas, impondrá sanciones, modificará administración ni tomará decisiones administrativas autónomas.
+3. La memoria contextual del asistente se limitará al contexto necesario de la conversación actual; no conservará indefinidamente transcripciones completas. Se aplicarán minimización, privacidad, reglas de retención y aislamiento de cuentas/perfiles. El usuario podrá conocer las reglas de memoria.
+4. La personalización podrá adaptar idioma, nivel de detalle, orientación básica/avanzada, preferencias de comunicación y formato. No podrá modificar políticas, permisos ni decisiones administrativas y respetará el aislamiento entre perfiles.
+5. Disponibilidad según actor:
+   - Visitante: información general de ROSLYNDER.
+   - Comprador: compras, pedidos y reclamaciones.
+   - Vendedor: publicaciones, ventas y gestión comercial.
+   - Colaborador: funciones del perfil para el que tenga autorización.
+   - Administrador: documentación operativa y administrativa autorizada.
+   Los permisos se comprobarán en el servidor, no solo mediante instrucciones al modelo. Las consultas sensibles podrán derivarse a una persona.
+6. Integración inicial de solo lectura con productos, publicaciones, pedidos/reservas, inventario, ventas, clientes, perfiles y soporte. El backend verificará permisos y aislamiento. Cualquier cambio requerirá autorización explícita; las acciones sensibles tendrán controles adicionales y auditoría.
+7. La IA podrá preparar borradores de publicaciones, pedidos, ajustes de inventario, informes de ventas y fichas de productos. Flujo: solicitud → preparación → revisión/corrección del usuario → autorización explícita → ejecución del sistema y registro. Se verificarán permisos nuevamente al ejecutar y se evitarán duplicados.
+8. La IA podrá recomendar reposición, detectar baja rotación, oportunidades comerciales, mejoras de publicaciones, patrones de clientes e inconsistencias. Mostrará razones e incertidumbre, no cambiará datos automáticamente y permitirá aceptar, rechazar o posponer.
+9. Las recomendaciones tendrán estados de evaluación: aceptada, rechazada, pospuesta o aplicada parcialmente. Se registrarán recomendación, usuario, fecha, estado y cambios si se aplicó; posteriormente podrá evaluarse el resultado. Los comentarios podrán ayudar a mejorar el asistente, sujetos a privacidad.
+
+## 11. Medición del impacto y aprendizaje (320–323)
+
+1. ROSLYNDER medirá el impacto de recomendaciones aplicadas comparando situación inicial y resultados posteriores. Indicadores posibles: productos agotados, rotación, ventas, publicaciones incompletas, tiempos de atención e inconsistencias.
+2. La medición considerará factores externos y no atribuirá automáticamente a la IA toda mejora o deterioro.
+3. Cada negocio podrá comparar sus propios resultados. ROSLYNDER podrá producir estadísticas generales agregadas y anónimas, sin revelar ventas, costos, clientes, inventario ni información que permita identificar indirectamente a otro negocio.
+4. Los resultados y evaluaciones podrán utilizarse para mejorar asistentes bajo controles de autorización, anonimización, minimización y aislamiento. No se usarán datos privados de un negocio para beneficiar a otro ni se enviarán a entrenamiento externo sin autorización.
+5. Se evaluarán periódicamente precisión, utilidad, errores, sesgos, seguridad, cumplimiento de permisos, rendimiento, disponibilidad y costos.
+6. Ante problemas relevantes se podrá corregir, limitar o desactivar una función hasta verificar la solución.
+
+## 12. Versionado, aprobación y continuidad de IA (324–327)
+
+1. Cada asistente conservará historial de versiones: identificador, fecha, proveedor/modelo, instrucciones, configuración, permisos, funciones, cambios, motivo, responsable y resultados de pruebas.
+2. Las respuestas y operaciones relevantes podrán asociarse a la versión que intervino. Se podrán revertir versiones problemáticas.
+3. Las actualizaciones tendrán niveles:
+   - **Menor:** correcciones y ajustes sin impacto en permisos; revisión técnica.
+   - **Importante:** cambios de comportamiento o funciones; pruebas y aprobación autorizada.
+   - **Crítico:** seguridad, privacidad, permisos o acciones sensibles; autorización reforzada y auditoría.
+4. Se mantendrá una capa propia de integración para sustituir o combinar proveedores/modelos sin rediseñar los módulos. Se compararán calidad, rendimiento, privacidad y costos. Ningún proveedor tendrá acceso directo e ilimitado a la base de datos.
+5. Si un proveedor falla, ROSLYNDER intentará usar otro proveedor compatible cuando sea viable; informará si no existe alternativa; mantendrá disponibles funciones no dependientes de IA y evitará duplicar operaciones durante reintentos. Se registrarán fallo, recuperación y resultado.
+
+## 13. Pendientes de definición
+
+- Estructura, responsables y alcance del centro de ayuda.
+- Políticas de retención y memoria contextual.
+- Proveedores, modelos y estrategia de sustitución/fallback.
+- Métricas, umbrales y frecuencia de evaluación de asistentes.
+- Método estadístico para atribuir impacto de recomendaciones.
+- Datos que podrán usarse en aprendizaje y forma de autorización.
+- Procedimiento de pruebas, aprobación y reversión de versiones.
+- Objetivos de disponibilidad y comportamiento ante fallos de proveedores.
+- Alcance por etapas; la aprobación funcional no implica que todas las funciones de IA pertenezcan al MVP.
+
+## 14. Trazabilidad
+
+Puntos 253–270 consolidados el 2026-12-14. Puntos 311–327 aprobados y consolidados el 2026-12-15. Los puntos 271–310 se documentan en archivos funcionales separados. La aprobación funcional no implica selección/contratación de proveedores ni implementación inmediata.
