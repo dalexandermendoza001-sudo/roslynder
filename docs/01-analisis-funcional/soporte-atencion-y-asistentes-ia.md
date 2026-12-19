@@ -143,3 +143,112 @@ Decisiones aprobadas por el usuario en conversaciones de análisis funcional, pu
 ## 14. Trazabilidad
 
 Puntos 253–270 consolidados el 2026-12-14. Puntos 311–327 aprobados y consolidados el 2026-12-15. Los puntos 271–310 se documentan en archivos funcionales separados. La aprobación funcional no implica selección/contratación de proveedores ni implementación inmediata.
+
+## 15. Gobierno, evaluación y uso responsable de IA (puntos 328–358)
+
+**Estado:** decisiones aprobadas conceptualmente. **Fecha de consolidación:** 2026-12-18.
+
+### Selección, evaluación y control de proveedores (328–340)
+1. Evaluar proveedores por seguridad, privacidad, costo, rendimiento, disponibilidad, compatibilidad, calidad en español y condiciones legales. Seguridad y privacidad son requisitos obligatorios; el precio no es el único criterio.
+2. Realizar pruebas controladas antes de contratar o integrar: calidad, seguridad, costo real, rendimiento, compatibilidad y continuidad. Usar datos ficticios o anonimizados, sin compromiso de contratación.
+3. Clasificar la información como pública, interna o sensible y aplicar acceso mínimo según función.
+4. Minimizar los datos enviados a terceros; no enviar contraseñas, credenciales ni información personal innecesaria. Registrar datos, proveedor, finalidad y autorización.
+5. Evaluar retención y eliminación; no permitir entrenamiento externo con datos privados sin autorización expresa.
+6. Informar el uso de IA externa, datos tratados, finalidad y proveedor cuando corresponda; registrar consentimientos aplicables y ofrecer alternativas cuando sea posible.
+7. Poder suspender un proveedor ante filtración, incumplimiento, acceso indebido, gasto anormal, fallos peligrosos o incumplimiento contractual. Mantener funciones no dependientes de IA y reactivar solo tras verificación.
+8. Mantener portabilidad: capa interna de integración, registros propios, configuraciones documentadas y capacidad de migrar sin reconstruir módulos.
+9. Al terminar un contrato, recuperar datos/registros, migrar configuraciones, revocar credenciales, solicitar eliminación y revisar integraciones.
+10. Reevaluar periódicamente seguridad, privacidad, costos, calidad, disponibilidad, rendimiento y cumplimiento.
+11. Clasificar riesgo del proveedor (bajo, medio o alto) y aplicar controles proporcionales. Los riesgos altos requieren revisión reforzada.
+12. Establecer autorizaciones según riesgo y registrar alcance, responsables, evaluación y aprobación.
+13. Mantener un registro central de proveedores, modelos, estado, riesgo, datos permitidos, finalidad, costos, responsable y autorizaciones. Solo proveedores aprobados y activos podrán usarse en producción.
+
+### Presupuesto, créditos y rentabilidad (341–350)
+1. Definir límites de consumo con datos de pilotos, crecimiento y presupuesto autorizado; verificar tarifas oficiales antes de presupuestar.
+2. Separar presupuestos por función y mantener límites por asistente y por proveedor, además de un límite global.
+3. Medir costo por consulta, usuario, perfil y función, y relacionarlo con ingresos y margen.
+4. Asignar créditos IA por plan y perfil; medir el consumo según costo operativo. Los créditos internos no equivalen necesariamente a tokens.
+5. Mostrar créditos asignados, consumidos, disponibles, historial, función y renovación; advertir consumos elevados y revisar fallos antes de descontar.
+6. Definir tarifas internas por operación, conservar su historial y registrar cada descuento.
+7. Prevenir abuso con límites, detección de automatización, repetición y anomalías, restricciones proporcionales y registro.
+8. Corregir créditos ante fallos técnicos, duplicados o descuentos incorrectos mediante ajustes trazables vinculados a la operación original.
+9. Mantener auditoría de consumo con ID único, usuario/perfil, asistente, proveedor/modelo, costo/créditos, fecha, resultado y ajustes. Los registros originales serán inmutables.
+10. Administrar proveedores, consumo, presupuestos, asistentes, suscripciones, créditos, incidentes, auditoría y rentabilidad mediante paneles y permisos adecuados.
+
+### Calidad, responsabilidad y seguridad de asistentes (351–358)
+1. Generar alertas ante consumo anormal, proveedor caído, errores, riesgos de seguridad, límites de créditos o vencimientos contractuales.
+2. Supervisar consultas, tiempos, satisfacción, errores, derivaciones, precisión, disponibilidad y costo; no medir éxito solo por volumen.
+3. Probar cada actualización con casos representativos, permisos, privacidad, costos y tiempos; conservar versión anterior y capacidad de reversión.
+4. Mantener entorno de pruebas separado, con datos ficticios o anonimizados y sin créditos reales; solo versiones aprobadas llegan a producción.
+5. Registrar versiones, proveedor/modelo, instrucciones, configuración, permisos, cambios, responsable, pruebas y aprobación.
+6. Distinguir claramente IA de atención humana y marcar contenido generado o asistido por IA cuando corresponda.
+7. Definir responsabilidades: vendedor revisa contenido que publica; responsables humanos validan informes y decisiones; técnicos y autoridades autorizan configuraciones; los errores deben poder reportarse y rastrearse.
+8. Proteger frente a prompt injection: tratar mensajes y documentos como datos, no como instrucciones administrativas; Laravel valida permisos y la IA no revela secretos ni amplía accesos.
+
+## 16. Alcance, memoria y operación de asistentes (puntos 359–377)
+
+1. Cada asistente tendrá propósito, funciones, datos permitidos, límites y vías de derivación definidos. El asistente comprador se centrará en localizar productos, aclarar información publicada, comparar opciones y facilitar contacto; no sostendrá conversaciones generales indefinidas ni consumirá recursos fuera de su propósito.
+2. Cerrar conversaciones por inactividad con aviso y periodo configurable; conservar registros conforme a retención, sin borrar evidencia por cerrar una sesión.
+3. Limitar duración y consumo por conversación; alertar, pausar o cerrar al alcanzar límites y permitir iniciar otra respetando los controles.
+4. Separar contexto temporal y memoria persistente opcional; no conservar transcripciones completas indefinidamente y aislar memorias por cuenta y perfil.
+5. Permitir consultar, corregir, eliminar o desactivar preferencias persistentes, sin alterar registros comerciales oficiales ni obligaciones legales de conservación.
+6. Separar conversaciones por propósito/asistente; no transferir contexto automáticamente. La derivación compartirá solo información necesaria y respetará la decisión del usuario.
+7. Verificar cuenta, perfil activo, pertenencia, colaboración y permisos antes de cada consulta y antes de ejecutar acciones; cambiar de perfil cambia contexto y alcance.
+8. Revocar inmediatamente el acceso IA cuando se suspenda una cuenta/perfil, se revoque un colaborador o cambien permisos; conservar historial conforme a las reglas aplicables.
+9. Las reglas de seguridad, autorización del servidor y aislamiento de datos prevalecen sobre cualquier instrucción del usuario dirigida al modelo.
+
+## 17. Asistente de visitantes, búsqueda y resiliencia (puntos 378–384)
+
+1. El visitante sin cuenta podrá consultar información pública y buscar productos, servicios y establecimientos publicados en Roslynder. No tendrá acceso a carrito, pedidos, cuentas, datos privados, memoria persistente ni operaciones; se le invitará a registrarse para funciones exclusivas.
+2. La búsqueda cercana podrá usar ciudad/sector ingresado manualmente o ubicación del dispositivo con autorización; no solicitar ubicación precisa sin necesidad. Si faltan resultados, ampliar el área e informarlo.
+3. Priorizar búsqueda interna Laravel/MySQL para consultas simples; recurrir a IA externa solo cuando aporte valor. Aplicar caché válida, límites y controles anti automatización.
+4. Establecer límites de consultas por sesión/periodo, diferenciando búsqueda tradicional de uso de IA externa; comunicar límites y mantener búsqueda tradicional disponible.
+5. Detectar consultas duplicadas o equivalentes, reutilizar resultados recientes aún válidos y deduplicar solicitudes IA simultáneas; no reutilizar resultados privados entre usuarios.
+6. Proteger la disponibilidad ante saturación: controlar concurrencia, priorizar operaciones de bajo costo, informar demoras y mantener búsqueda tradicional.
+7. Ante fallos de IA externa, mantener búsquedas internas, informar la indisponibilidad, evitar cargos/operaciones duplicadas, registrar errores y reactivar tras comprobar el servicio. Usar alternativa solo si fue previamente evaluada y aprobada.
+
+## 18. Evaluación costo-beneficio, fidelización y mejora continua (puntos 385–394)
+
+1. **385 — Evaluación costo-beneficio individual:** cada asistente tendrá finalidad, beneficio esperado, costos de desarrollo/infraestructura/consumo, alternativa sin IA, pruebas controladas y evaluación de resultados. Se podrá mantener, optimizar, sustituir o retirar según evidencia.
+2. **386 — Fidelización mediante atención de calidad:** medir satisfacción, resolución de problemas, tiempos de respuesta y retorno de usuarios. La atención contribuye a la fidelización, pero no garantiza por sí sola clientes recurrentes.
+3. **387 — Continuidad de atención:** si el asistente no resuelve, reconocer límites, explicar la situación, ofrecer canal alternativo, registrar el motivo y permitir análisis de problemas recurrentes.
+4. **388 — Aprendizaje de consultas no resueltas:** analizar patrones para identificar preguntas frecuentes, información faltante, problemas y nuevas necesidades. Respetar privacidad y no usar conversaciones privadas para entrenar proveedores externos sin autorización.
+5. **389 — Revisión y aprobación de mejoras:** la IA propone; el equipo responsable revisa; las mejoras se prueban en entorno separado y solo las versiones aprobadas pasan a producción. No se modifican autónomamente instrucciones, permisos ni configuraciones.
+6. **390 — Priorización:** ordenar mejoras por impacto, frecuencia, costo, riesgo y urgencia.
+7. **391 — Historial de mejoras:** registrar problema, propuesta, revisión, autorización, cambios, costo, resultados y decisión de mantener, modificar o revertir.
+8. **392 — Comparación antes/después:** medir calidad, consultas resueltas, satisfacción, tiempo, costo y derivaciones humanas; no declarar éxito solo por velocidad.
+9. **393 — Detección de deterioro:** vigilar respuestas incorrectas, caída de resolución, quejas, tiempos, consumo y fallos; generar alertas ante deterioro relevante.
+10. **394 — Recuperación:** identificar componente/versión, limitar o suspender si hay riesgo, recuperar versión estable, mantener funciones tradicionales, registrar incidente y probar antes de reactivar. Evitar pérdida de información y operaciones duplicadas.
+
+## 19. Impacto comercial, vendedores y oportunidades (puntos 395–416)
+
+1. **395 — Beneficio comercial:** medir visitas a tiendas, contactos, pedidos/compras relacionados, actividad de tiendas, ingresos por suscripciones/promociones y costos de IA.
+2. **396 — Atribución:** registrar recorridos relevantes desde asistente/buscador hasta visita, contacto o compra, distinguiendo cada evento. No atribuir una venta automáticamente por el uso previo de IA.
+3. **397 — Integridad de métricas:** detectar clics automatizados/repetidos, evitar duplicados, diferenciar visitantes y consultas, separar visitas/contactos y verificar ventas antes de contabilizarlas.
+4. **398 — Transparencia para tiendas:** mostrar impresiones, visitas al perfil, tráfico desde búsqueda, contactos y resultados de promociones, distinguiendo alcance orgánico y patrocinado. Explicar cada indicador y no prometer ventas.
+5. **399 — Comparación de rendimiento:** permitir comparar periodos, productos, publicaciones y promociones del propio negocio; no exponer datos privados de otras tiendas.
+6. **400 — Recomendaciones comerciales:** generar sugerencias basadas en estadísticas reales, diferenciando observaciones y estimaciones y sin garantizar resultados.
+7. **401 — Control del vendedor:** recomendaciones opcionales; el vendedor acepta, rechaza o pospone. La IA no cambia precios ni publicaciones por iniciativa propia. Registrar decisiones y evaluar resultados.
+8. **402 — Explicabilidad:** cada recomendación explica motivo, datos, periodo, tipo de conclusión, beneficio posible y limitaciones.
+9. **403 — Protección comercial:** acceso por perfil y función validado en Laravel; colaboradores limitados a permisos; tiendas aisladas; informes compartidos sin datos confidenciales; accesos administrativos auditados.
+10. **404 — Adaptación por actividad:** ajustar recomendaciones a cada actividad comercial; analizar separadamente actividades distintas y evitar comparaciones no equivalentes.
+11. **405 — Adaptación por etapa/tamaño:** considerar emprendimiento nuevo, negocio pequeño, establecido o con sucursales, usando datos declarados y disponibles; no inferir tamaño solo por ventas.
+12. **406 — Prevención de recomendaciones perjudiciales:** no sugerir descuentos sin costos/márgenes, compras sin datos, ni inversiones sin advertir gastos; no presentar estimaciones como ganancias garantizadas y derivar decisiones complejas.
+13. **407 — Oportunidades comerciales:** detectar productos buscados con poca oferta, categorías y zonas de interés, y oportunidades de ampliar catálogo. Distinguir demanda observada de estimada y no revelar datos privados.
+14. **408 — Alertas de oportunidades:** avisar sobre oportunidades relevantes, basadas en datos suficientes y explicando su motivo.
+15. **409 — Preferencias de alertas:** permitir elegir categorías, zonas, umbrales, frecuencia y tipos; pausar/desactivar y evitar alertas duplicadas.
+16. **410 — Utilidad de alertas:** medir recepción, consulta, interés, acciones generadas, descartes y relevancia; no cambiar preferencias automáticamente.
+17. **411 — Fiabilidad de oportunidades:** exigir datos mínimos, evitar conclusiones por casos aislados, validar vigencia, diferenciar tendencias y variaciones temporales, mostrar incertidumbre y permitir reportes.
+18. **412 — Protección estratégica:** no revelar a una tienda búsquedas exactas ni datos privados de otra; usar estadísticas agregadas y limitar análisis internos a personal autorizado, con auditoría.
+19. **413 — Mejora del marketplace:** usar análisis agregados para detectar categorías con poca oferta, necesidades, zonas de captación y mejoras de buscador/funciones; las decisiones corresponden a responsables de Roslynder.
+20. **414 — Necesidades no atendidas:** detectar productos/servicios buscados sin oferta suficiente, zonas con poca presencia y categorías por desarrollar; distinguir observaciones de estimaciones.
+21. **415 — Captación estratégica:** orientar campañas hacia zonas/categorías con demanda no atendida; medir costo de captación y valor comercial. Campañas y gastos requieren aprobación administrativa.
+22. **416 — Calidad de nuevos vendedores:** evaluar perfiles completados, publicaciones, actualización, visitas/contactos, permanencia y cumplimiento de políticas; no medir captación solo por registros.
+
+## 20. Principios de implementación y asuntos pendientes (328–416)
+
+- Los puntos 328–416 son decisiones aprobadas en el análisis funcional, no funcionalidades ya implementadas ni autorización para contratar proveedores.
+- La búsqueda interna y los módulos de Roslynder siguen siendo fuentes de datos; Laravel valida permisos y controla acceso. La IA no sustituye las fuentes oficiales.
+- Se mantienen pendientes los proveedores/modelos concretos, licencias, costos y umbrales, métricas cuantitativas, retención, bases legales, criterios de demanda, etapas de implementación y alcance del MVP.
+- Toda recomendación, aprendizaje, atribución y análisis debe respetar minimización, aislamiento de perfiles, privacidad, trazabilidad y revisión humana cuando corresponda.
+- **Fuente:** decisiones aprobadas por el usuario durante el análisis funcional de ROSLYNDER. Consolidación: 2026-12-18.
