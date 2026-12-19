@@ -14,9 +14,11 @@ roles, permisos y comportamientos que debe cumplir el sistema.
 - [SaaS, suscripciones, integraciones y proveedores externos](./saas-suscripciones-integraciones-y-proveedores.md)
 - [Visibilidad, publicidad, compradores y confianza](./visibilidad-publicidad-compradores-y-confianza.md)
 - [Gobernanza, auditoría, riesgos y continuidad](./gobernanza-auditoria-riesgos-y-continuidad.md)
+- [Soporte, atención y asistentes de IA](./soporte-atencion-y-asistentes-ia.md)
+- [Analítica, estadísticas e informes](./analitica-estadisticas-e-informes.md)
+- [Seguridad, privacidad y protección de datos](./seguridad-privacidad-y-proteccion-de-datos.md)
 - [Titularidad, colaboradores y controversias de perfiles comerciales](./titularidad-colaboradores-y-disputas.md)
 - [Denuncias, reclamaciones y medidas de confianza](./denuncias-reclamaciones-y-medidas-de-confianza.md)
-- [Soporte, atención y asistentes de IA](./soporte-atencion-y-asistentes-ia.md)
 - Productos y publicaciones
 - Interacciones
 - [Gestión de pedidos de restaurante](../08-pedidos/gestion-pedidos-restaurante.md)
@@ -31,9 +33,15 @@ Los módulos y documentos se incorporan conforme se completa y aprueba
 su análisis funcional. Los puntos pendientes se identifican expresamente
 y no se consideran reglas aprobadas.
 
-
 ## Consolidación funcional — puntos 328–416 (2026-12-18)
 
-Se amplió [Soporte, atención al cliente y asistentes de IA](./soporte-atencion-y-asistentes-ia.md) con las decisiones aprobadas 328–416: gobierno y evaluación de proveedores, presupuesto y créditos, seguridad y calidad, memoria y alcance de asistentes, búsqueda para visitantes, continuidad, costo-beneficio, fidelización, medición comercial, recomendaciones para vendedores, oportunidades de mercado y captación de negocios.
+Se amplió [Soporte, atención y asistentes de IA](./soporte-atencion-y-asistentes-ia.md) con las decisiones aprobadas 328–416: gobierno y evaluación de proveedores, presupuesto y créditos, seguridad y calidad, memoria y alcance de asistentes, búsqueda para visitantes, continuidad, costo-beneficio, fidelización, medición comercial, recomendaciones para vendedores, oportunidades de mercado y captación de negocios.
 
-Estas decisiones corresponden al análisis funcional; no significan que las capacidades estén implementadas, que formen parte automáticamente del MVP ni que se haya seleccionado o contratado un proveedor.
+## Consolidación funcional — puntos 555–603 (2026-12-19)
+
+Se incorporaron dos documentos nuevos con las decisiones aprobadas conceptualmente durante el análisis funcional:
+
+- [Analítica, estadísticas e informes](./analitica-estadisticas-e-informes.md) — puntos 555–586: panel general, adquisición y retención, embudos, productos/publicaciones, interacciones, demanda, geografía, ventas, vendedores, publicidad, suscripciones, soporte, inventario, sucursales, rendimiento, informes, calidad de datos, privacidad, anomalías, objetivos, recomendaciones, seguimiento, alertas y KPI.
+- [Seguridad, privacidad y protección de datos](./seguridad-privacidad-y-proteccion-de-datos.md) — puntos 587–603: política de datos, acceso, autenticación, sesiones, anti-automatización, comunicaciones, validación, archivos, base de datos, SQL avanzado, modificaciones y eliminaciones, logs, incidentes, filtraciones, vulnerabilidades y pruebas previas al despliegue.
+
+Estos puntos corresponden al análisis funcional; no significan que las capacidades estén implementadas, que formen parte automáticamente del MVP ni que se hayan elegido herramientas o proveedores. Los parámetros técnicos, legales, presupuestarios y operativos no definidos permanecen pendientes.
