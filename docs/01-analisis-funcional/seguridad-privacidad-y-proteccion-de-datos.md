@@ -1,0 +1,84 @@
+# Seguridad, privacidad y protección de datos
+
+**Proyecto:** ROSLYNDER  
+**Fase:** análisis funcional  
+**Estado:** requisitos aprobados conceptualmente  
+**Fecha de consolidación:** 2026-12-19  
+**Puntos:** 587–603  
+**Fuente:** decisiones confirmadas por el usuario durante el análisis funcional.  
+**Alcance:** especificación funcional; no representa controles implementados ni certifica cumplimiento legal o técnico.
+
+## Propósito
+
+Establecer requisitos para proteger cuentas, información personal y comercial, operaciones, archivos, comunicaciones, bases de datos e infraestructura de ROSLYNDER. El diseño deberá coordinarse con autenticación, roles y permisos, auditoría, continuidad, proveedores externos y obligaciones legales aplicables en Ecuador.
+
+## Requisitos aprobados
+
+### 587. Política de protección de datos
+Recopilar únicamente los datos necesarios para cada finalidad; explicar su uso; limitar el acceso; proteger datos almacenados y transmitidos; definir conservación; gestionar solicitudes de acceso, corrección y eliminación cuando corresponda; y registrar accesos y operaciones sensibles. La política y los procesos deberán validarse frente a las obligaciones legales aplicables en Ecuador.
+
+### 588. Control de acceso a la información
+Aplicar acceso según rol, función, negocio y sucursal. Un comprador consulta sus pedidos; un vendedor accede a la información necesaria para atenderlos; un encargado opera dentro del alcance asignado; un cajero no obtiene por defecto permisos financieros administrativos; y el personal técnico no accede automáticamente a toda la información privada. Los permisos serán revisables, modificables y revocables, con historial.
+
+### 589. Autenticación segura
+Almacenar contraseñas mediante funciones de hash adecuadas, nunca en texto legible; verificar correo; contemplar autenticación de dos factores (2FA) para cuentas y operaciones sensibles; proteger contra intentos repetidos; recuperar contraseñas de forma segura; administrar sesiones; alertar accesos sospechosos y reforzar la protección de administradores. La obligatoriedad y configuración de 2FA dependerán del riesgo y de decisiones posteriores.
+
+### 590. Protección de sesiones y dispositivos
+Permitir consultar sesiones activas, dispositivo, navegador y fecha del último acceso; cerrar una sesión o todas las demás; alertar accesos nuevos o inusuales; revocar sesiones tras cambios de contraseña y cerrar sesiones por inactividad conforme a un plazo que se definirá. Proteger identificadores de sesión contra robo, fijación y reutilización indebida.
+
+### 591. Protección contra ataques automatizados
+Detectar y limitar intentos masivos de inicio de sesión, creación automatizada de cuentas, spam, mensajes/comentarios masivos, clics artificiales, consultas excesivas y solicitudes diseñadas para sobrecargar servicios. Contemplar límites de solicitudes (rate limiting), CAPTCHA cuando exista riesgo, detección de patrones y bloqueos temporales proporcionales. La actividad sospechosa no implica culpabilidad automática; deben existir revisión y apelación para medidas relevantes.
+
+### 592. Protección de comunicaciones y datos transmitidos
+Proteger comunicaciones de usuarios y entre componentes mediante HTTPS/TLS y configuraciones seguras; proteger intercambios entre React, Laravel, base de datos y proveedores externos; validar certificados y conexiones; proteger tokens y credenciales; evitar contraseñas, códigos y datos sensibles en URL; y evitar que los mensajes de error revelen información interna.
+
+### 593. Validación y protección de datos de entrada
+Validar en el backend la información recibida de usuarios, aplicaciones y proveedores antes de procesarla o almacenarla. Prevenir inyección SQL, XSS, manipulación de precios, cantidades e identificadores, archivos peligrosos y solicitudes para acceder a datos ajenos. React puede validar para mejorar la experiencia, pero Laravel y las reglas del servidor son la autoridad. Las operaciones críticas se comprobarán con datos confiables del servidor; por ejemplo, el precio de un pedido no se aceptará solo porque lo envíe el navegador.
+
+### 594. Protección de archivos y documentos
+Gestionar de forma segura imágenes de productos, perfiles y negocios, documentos de verificación, comprobantes, adjuntos de soporte y archivos de mensajería. Validar el tipo real y no solo la extensión; limitar tamaño y formatos; analizar contenido malicioso; impedir ejecución en el servidor; restringir documentos privados; controlar descargas y accesos; mantener respaldos y reglas de conservación; y registrar operaciones relevantes.
+
+### 595. Protección de la base de datos
+Restringir conexiones a servicios autorizados; separar usuarios y permisos de base de datos según función; proteger credenciales; utilizar consultas parametrizadas; cifrar información sensible cuando corresponda; proteger respaldos; registrar operaciones administrativas y dificultar modificaciones/eliminaciones no autorizadas. Laravel utilizará credenciales con privilegios mínimos, no una cuenta total para todas las operaciones.
+
+### 596. Uso de mecanismos avanzados de base de datos
+Evaluar y utilizar de forma controlada triggers, procedimientos almacenados, funciones y vistas SQL cuando aporten integridad, trazabilidad, rendimiento o simplifiquen consultas especializadas. Documentarlos, probarlos y mantenerlos bajo control de versiones en Git. Evitar duplicar reglas de negocio entre Laravel y la base de datos para prevenir inconsistencias. Su uso concreto se definirá durante el diseño de datos y arquitectura.
+
+### 597. Protección contra modificaciones no autorizadas
+Verificar permisos antes de modificar información; restringir cambios de precios, inventario y pedidos según roles; proteger registros financieros confirmados; conservar valores anteriores y nuevos para cambios sensibles; registrar autor, fecha, motivo y resultado; requerir autorización adicional para operaciones críticas; y permitir correcciones auditadas sin borrar el historial original.
+
+### 598. Protección contra eliminación accidental o maliciosa
+Solicitar confirmación para eliminaciones importantes; utilizar eliminación lógica cuando corresponda; permitir recuperación dentro de plazos autorizados; restringir la eliminación de pedidos, pagos y movimientos confirmados; registrar quién solicita y autoriza eliminaciones; mantener respaldos independientes; y realizar eliminación definitiva conforme a conservación y obligaciones legales. Proteger especialmente los registros de auditoría.
+
+### 599. Registro y monitoreo de eventos de seguridad
+Mantener registros protegidos de inicios de sesión fallidos, accesos desde dispositivos desconocidos, cambios de contraseñas y permisos, modificaciones sensibles, intentos no autorizados, bloqueos, operaciones administrativas y eventos de proveedores. Registrar, según corresponda, fecha/hora, usuario o proceso, evento, IP, recurso, resultado y nivel de riesgo. Restringir el acceso y la alteración de los registros. No guardar contraseñas, códigos de verificación ni secretos en logs.
+
+### 600. Detección y gestión de incidentes de seguridad
+Establecer un procedimiento que cubra detección, clasificación, contención, investigación, recuperación, comunicación/notificación y prevención. Aplicarlo ante robo de cuentas, filtraciones, accesos indebidos a bases de datos, ataques a servidores, manipulación de pedidos/transacciones y fallos de proveedores. Conservar evidencias e historial de las acciones realizadas.
+
+### 601. Plan de respuesta ante filtraciones de datos
+Ante exposición de información, identificar datos y personas afectadas, determinar alcance y origen, revocar accesos o credenciales comprometidas, proteger cuentas, evaluar riesgos, notificar a afectados y autoridades cuando corresponda conforme a la legislación ecuatoriana y documentar medidas correctivas.
+
+### 602. Protección contra vulnerabilidades del software
+Revisar dependencias de React, Laravel, PHP, MySQL/MariaDB y demás componentes; detectar bibliotecas desactualizadas o vulnerables; evaluar y aplicar actualizaciones; analizar código automáticamente cuando sea viable; probar seguridad antes de publicar; revisar configuración del servidor; priorizar por gravedad; y documentar correcciones e historial en Git. Las herramientas concretas de auditoría y pentesting se evaluarán posteriormente.
+
+### 603. Pruebas de seguridad antes de publicar versiones
+Antes de pasar versiones relevantes a producción, ejecutar pruebas de autenticación y permisos, aislamiento entre usuarios, inyección SQL y XSS, archivos, sesiones y recuperación, API, dependencias, y operaciones críticas (pedidos, inventario y pagos). Registrar hallazgos y correcciones y exigir aprobación antes del despliegue. Realizar pruebas en un entorno separado de producción con datos de prueba.
+
+## Criterios transversales
+
+- Aplicar mínimo privilegio, separación de funciones y acceso temporal cuando corresponda.
+- No almacenar contraseñas en texto legible, CVV, códigos de verificación ni secretos en código, Git o logs.
+- Conservar evidencia y trazabilidad; las correcciones no deben borrar el registro original.
+- Diferenciar alerta, sospecha e incidente confirmado; evitar sanciones automáticas sin revisión.
+- Coordinar seguridad con autenticación, roles y permisos, auditoría, gestión de proveedores, respaldos y continuidad.
+- Diseñar privacidad desde el inicio y limitar acceso a datos personales y documentos.
+- Validar las obligaciones legales y los plazos de conservación con asesoría competente en Ecuador; este documento no constituye dictamen legal.
+
+## Pendientes para etapas posteriores
+
+Definir clasificación y catálogo de datos, bases legales/finalidades, plazos de conservación y eliminación, factores y métodos 2FA, tiempos de sesión, umbrales de rate limiting, niveles de servicio y escalamiento de incidentes, herramientas de análisis, criterios de aceptación de pruebas, responsables, evidencias, objetivos de cifrado y arquitectura de secretos. No se fijan proveedores, productos ni configuraciones técnicas en esta etapa.
+
+## Estado y límites
+
+Los puntos 587–603 fueron aprobados conceptualmente por el usuario el 2026-12-19. No implican implementación, certificación de seguridad, selección de proveedores ni inclusión automática en el MVP.
