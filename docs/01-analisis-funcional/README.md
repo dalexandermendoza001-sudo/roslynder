@@ -30,3 +30,10 @@ roles, permisos y comportamientos que debe cumplir el sistema.
 Los módulos y documentos se incorporan conforme se completa y aprueba
 su análisis funcional. Los puntos pendientes se identifican expresamente
 y no se consideran reglas aprobadas.
+
+
+## Consolidación funcional — puntos 328–416 (2026-12-18)
+
+Se amplió [Soporte, atención al cliente y asistentes de IA](./soporte-atencion-y-asistentes-ia.md) con las decisiones aprobadas 328–416: gobierno y evaluación de proveedores, presupuesto y créditos, seguridad y calidad, memoria y alcance de asistentes, búsqueda para visitantes, continuidad, costo-beneficio, fidelización, medición comercial, recomendaciones para vendedores, oportunidades de mercado y captación de negocios.
+
+Estas decisiones corresponden al análisis funcional; no significan que las capacidades estén implementadas, que formen parte automáticamente del MVP ni que se haya seleccionado o contratado un proveedor.
