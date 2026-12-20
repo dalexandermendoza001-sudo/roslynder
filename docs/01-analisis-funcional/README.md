@@ -17,6 +17,7 @@ roles, permisos y comportamientos que debe cumplir el sistema.
 - [Soporte, atención y asistentes de IA](./soporte-atencion-y-asistentes-ia.md)
 - [Analítica, estadísticas e informes](./analitica-estadisticas-e-informes.md)
 - [Seguridad, privacidad y protección de datos](./seguridad-privacidad-y-proteccion-de-datos.md)
+- [Infraestructura, arquitectura y operación tecnológica](./infraestructura-arquitectura-y-operacion-tecnologica.md)
 - [Titularidad, colaboradores y controversias de perfiles comerciales](./titularidad-colaboradores-y-disputas.md)
 - [Denuncias, reclamaciones y medidas de confianza](./denuncias-reclamaciones-y-medidas-de-confianza.md)
 - Productos y publicaciones
@@ -45,3 +46,10 @@ Se incorporaron dos documentos nuevos con las decisiones aprobadas conceptualmen
 - [Seguridad, privacidad y protección de datos](./seguridad-privacidad-y-proteccion-de-datos.md) — puntos 587–603: política de datos, acceso, autenticación, sesiones, anti-automatización, comunicaciones, validación, archivos, base de datos, SQL avanzado, modificaciones y eliminaciones, logs, incidentes, filtraciones, vulnerabilidades y pruebas previas al despliegue.
 
 Estos puntos corresponden al análisis funcional; no significan que las capacidades estén implementadas, que formen parte automáticamente del MVP ni que se hayan elegido herramientas o proveedores. Los parámetros técnicos, legales, presupuestarios y operativos no definidos permanecen pendientes.
+
+
+## Consolidación funcional — puntos 660–700 (2026-12-20)
+
+Se incorporó el documento [Infraestructura, arquitectura y operación tecnológica](./infraestructura-arquitectura-y-operacion-tecnologica.md), con los requisitos aprobados conceptualmente 660–700: evolución y compatibilidad de arquitectura; documentación y accesos de emergencia; gestión y supervisión de proveedores; mantenimiento, capacidad y continuidad; ambientes, configuración y despliegues; migraciones, integridad y APIs; pruebas de rendimiento, almacenamiento, CDN, caché, colas y tareas programadas; monitoreo, logs, alertas, salud de plataforma y objetivos SLO/SLA/RTO/RPO.
+
+La evaluación futura de Supabase y Vercel queda como posibilidad, no como decisión de adopción, migración o contratación. Los valores 99,5 % de disponibilidad, cuatro horas de RTO y quince minutos de RPO fueron ejemplos, no objetivos aprobados. Los requisitos no implican implementación ni inclusión automática en el MVP.
