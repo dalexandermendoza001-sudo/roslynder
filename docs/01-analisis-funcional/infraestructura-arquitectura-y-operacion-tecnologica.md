@@ -1,0 +1,119 @@
+# Arquitectura, infraestructura y operación tecnológica
+
+**Proyecto:** ROSLYNDER  
+**Fase:** análisis funcional y definición tecnológica progresiva  
+**Estado:** requisitos aprobados conceptualmente por el usuario  
+**Fecha de consolidación:** 2026-12-20  
+**Puntos:** 660–700  
+**Fuente:** decisiones confirmadas durante el análisis funcional de ROSLYNDER.  
+**Alcance:** requisitos y criterios de evolución. No representa funcionalidades implementadas, arquitectura técnica definitiva, contratación de proveedores ni compromisos de disponibilidad.
+
+## Propósito
+
+Establecer criterios para que ROSLYNDER pueda evolucionar, desplegarse, supervisarse y escalar de forma controlada, manteniendo la integridad de datos y la continuidad del servicio. La solución inicial debe ser proporcional al tamaño del proyecto y evitar costos y complejidad prematuros.
+
+## Requisitos aprobados
+
+### Evolución y compatibilidad
+
+**660. Compatibilidad y evolución de la arquitectura.** Diseñar los componentes para que puedan evolucionar o sustituirse sin reconstruir toda la plataforma. Mantener separaciones que permitan actualizar React/Vite, Laravel, base de datos, almacenamiento o proveedor de despliegue con un impacto acotado. La portabilidad será un criterio de diseño.
+
+**661. Compatibilidad entre versiones.** Antes de actualizar React, Vite, Laravel, bibliotecas, servicios o APIs, verificar compatibilidad, ejecutar pruebas y conservar un procedimiento de reversión cuando sea viable. Una actualización no debe romper funciones existentes.
+
+**Estrategia tecnológica relacionada (punto 659).** Se mantiene como estrategia de evaluación futura la posibilidad de probar Supabase y Vercel en ambientes separados. Supabase no es un sucesor de Vercel: ofrece servicios backend y base de datos PostgreSQL; Vercel es una plataforma de despliegue que puede alojar el frontend. La base prevista inicialmente sigue siendo Laravel con MySQL/MariaDB. No se ha aprobado contratar, adoptar ni migrar a Supabase o Vercel.
+
+### Documentación, accesos y proveedores
+
+**662. Documentación de infraestructura.** Mantener documentación de proveedores, servicios, servidores, bases de datos, redes, dominios, DNS, certificados, dependencias, mantenimiento, recuperación, costos y renovaciones. Git conserva la documentación técnica propia del repositorio; Notion conserva decisiones y memoria compartida, evitando duplicados.
+
+**663. Accesos administrativos de emergencia.** Definir mecanismos seguros para recuperar accesos a proveedores, servidores, dominios y servicios críticos. Verificar identidad y autoridad, proteger credenciales, habilitar recuperación y revocar accesos comprometidos. No crear cuentas secretas ni puertas traseras.
+
+**664. Gestión de proveedores críticos.** Identificar proveedores cuya interrupción pueda afectar la plataforma —alojamiento, correo, pagos, almacenamiento, DNS y protección— y documentar función, impacto de fallo, alternativas, costos y opciones de salida o recuperación de datos.
+
+**665. Gestión de fallos de proveedores.** Preparar la aplicación para interrupciones externas sin perder información ni confirmar operaciones inexistentes. En pagos, por ejemplo, conservar la operación pendiente de verificación, consultar su estado real y evitar cobros duplicados antes de reintentar.
+
+**666. Supervisión de servicios externos.** Comprobar disponibilidad y comunicación con servidores, base de datos, correo, pasarelas y otros proveedores. Detectar y registrar fallos por componente, sin confundir la caída de una integración con la caída completa de la plataforma.
+
+### Mantenimiento, capacidad y continuidad
+
+**667. Mantenimiento programado.** Planificar actualizaciones y mantenimiento de servidores, bases de datos, dependencias y certificados; procurar horarios de menor actividad, comunicar cuando corresponda y verificar el servicio al finalizar.
+
+**668. Ventanas de mantenimiento y disponibilidad.** Definir el comportamiento durante mantenimientos: avisos, protección de operaciones en curso, prevención de procesos incompletos y disponibilidad de componentes no afectados. No cerrar toda la plataforma si es seguro mantener funciones independientes.
+
+**669. Capacidad de crecimiento.** Supervisar usuarios, concurrencia, búsquedas, pedidos, consumo de CPU y memoria, almacenamiento y rendimiento de base de datos. Comparar la demanda con la capacidad disponible y anticipar ampliaciones.
+
+**670. Escalamiento automático.** Evaluar, cuando el proveedor y la arquitectura lo permitan, ampliar o reducir recursos según la demanda. No es una obligación para el lanzamiento inicial; se justificará por tráfico, rendimiento y costo.
+
+**671. Distribución de carga.** Contemplar balanceo de solicitudes entre varios servidores cuando el crecimiento lo requiera. No se necesitan varios servidores en la etapa inicial si un despliegue sencillo satisface los objetivos.
+
+**672. Redundancia de infraestructura.** Evaluar componentes alternativos para servicios críticos y reducir puntos únicos de fallo. Diferenciar redundancia de copias de seguridad: una no sustituye a la otra.
+
+**673. Recuperación ante fallos de servidores.** Documentar cómo detectar fallos, identificar servicios afectados, recuperar componentes en infraestructura alternativa cuando exista, reconectar dependencias y verificar integridad de pedidos, inventarios y publicaciones.
+
+**674. Pruebas de infraestructura.** Probar periódicamente fallos simulados, recuperación de bases de datos, aumentos de tráfico, redundancia, restauración e integridad de respaldos en ambientes controlados.
+
+### Ambientes, configuración y despliegues
+
+**675. Separación de ambientes.** Mantener ambientes diferenciados de desarrollo, pruebas, preproducción y producción, con accesos y configuraciones adecuados. Las pruebas no deben modificar operaciones reales.
+
+**676. Datos de prueba.** Utilizar usuarios, negocios, productos, inventarios y pedidos ficticios o datos anonimizados. Evitar exponer datos personales reales y prevenir efectos sobre pagos y operaciones reales.
+
+**677. Configuración por ambiente.** Separar bases de datos, credenciales, servicios y modos de operación de cada ambiente. En Laravel se utilizarán variables de entorno y configuración protegida; secretos y claves no se guardarán en el código ni en Git.
+
+**678. Despliegues controlados.** Pasar cambios desde desarrollo a producción mediante pruebas, revisión de seguridad y compatibilidad, autorización, despliegue y verificación. Preparar recuperación a una versión anterior si ocurre un fallo grave.
+
+**679. Versiones y trazabilidad de despliegues.** Conservar identificador de versión, fecha, cambios, autorización, resultado de pruebas, incidencias y versión anterior. Git Tags y un registro de despliegues podrán aportar esta trazabilidad.
+
+### Base de datos y APIs
+
+**680. Cambios controlados en la base de datos.** Gestionar cambios de tablas, columnas, relaciones, índices y restricciones mediante migraciones versionadas, documentadas y probadas. Proteger los datos existentes durante cada actualización.
+
+**681. Reversión de migraciones.** Definir procedimientos para revertir o corregir migraciones defectuosas. Una reversión de estructura no garantiza recuperar datos eliminados o modificados; se requieren respaldos y procedimientos de restauración.
+
+**682. Integridad después de actualizaciones.** Verificar que usuarios, roles, productos, publicaciones, pedidos, importes, inventarios y sucursales mantengan relaciones y valores correctos después de cambios en aplicación o base de datos.
+
+**683. Compatibilidad de APIs.** Controlar cambios en las interfaces de comunicación para no romper React, Laravel, una futura aplicación móvil u otros consumidores. Utilizar versiones de API cuando sea necesario, por ejemplo `/api/v1/` y `/api/v2/`.
+
+**684. Documentación de APIs.** Documentar operaciones, parámetros, respuestas, permisos, errores y versiones. Evaluar OpenAPI/Swagger para facilitar el desarrollo, mantenimiento e integración de otros clientes, incluida una futura aplicación React Native.
+
+**685. Pruebas de integración.** Verificar flujos completos entre React, Laravel, MySQL y servicios externos: validación de permisos, consultas, inventario, pedidos y respuestas. Un módulo que funciona aisladamente puede fallar al integrarse con otros.
+
+### Rendimiento, almacenamiento y procesamiento
+
+**686. Pruebas de rendimiento.** Medir tiempos de respuesta, consultas, APIs, búsquedas, operaciones simultáneas y consumo de recursos. Establecer objetivos realistas conforme a la etapa y capacidad de ROSLYNDER.
+
+**687. Pruebas de carga y estrés.** Simular demanda esperada y demanda superior a la habitual para conocer límites, fallos y recuperación. Ejecutarlas en entornos controlados sin poner en riesgo operaciones reales.
+
+**688. Optimización de consultas.** Mejorar consultas de MySQL mediante índices, paginación, consultas eficientes y revisión de consultas repetitivas o patrón N+1. No cargar grandes conjuntos de datos si solo se necesita una página de resultados.
+
+**689. Almacenamiento y crecimiento de archivos.** Controlar tamaño, formatos, compresión, organización, conservación, eliminación, respaldos y espacio utilizado por imágenes y documentos. Evaluar almacenamiento externo cuando aporte valor.
+
+**690. Distribución de contenido (CDN).** Evaluar una CDN para distribuir imágenes, CSS, JavaScript y otros recursos estáticos desde puntos cercanos a los usuarios. Su contratación dependerá del volumen, la latencia y el costo.
+
+**691. Caché.** Almacenar temporalmente información consultada con frecuencia para reducir consultas y mejorar tiempos de respuesta. Los datos cambiantes o críticos —inventario, precios de operaciones y estados de pago— requieren invalidación y controles para evitar información desactualizada.
+
+**692. Colas y procesamiento en segundo plano.** Ejecutar tareas no inmediatas, como correos, notificaciones, procesamiento de imágenes e informes, mediante colas. Laravel dispone de mecanismos de Jobs/Queues; se evaluará el controlador apropiado según la etapa.
+
+**693. Tareas programadas.** Programar revisiones de vencimientos, renovaciones, informes, limpieza y comprobaciones periódicas. Evitar ejecuciones duplicadas cuando puedan causar efectos repetidos.
+
+**694. Procesos fallidos y reintentos.** Registrar errores, limitar intentos, reintentar solo cuando sea seguro y gestionar tareas fallidas para revisión. Antes de repetir cobros u operaciones sensibles se debe verificar el resultado para evitar duplicados.
+
+### Observabilidad y objetivos de servicio
+
+**695. Monitoreo del rendimiento de la aplicación.** Supervisar tiempos de respuesta de Laravel, errores de React/Laravel, consultas lentas, consumo de recursos, acumulación de colas e integraciones. Diferenciar monitoreo de aplicación del monitoreo de infraestructura.
+
+**696. Registros técnicos centralizados.** Recopilar y consultar logs de aplicación, base de datos, colas, despliegues y proveedores. Los registros deben ayudar a diagnosticar problemas y no almacenar contraseñas, tokens ni secretos.
+
+**697. Alertas técnicas y operativas.** Generar alertas clasificadas —informativas, advertencias y críticas— ante recursos próximos al límite, servicios caídos, fallos de respaldo, colas anormales o certificados próximos a vencer. Las alertas técnicas se dirigen a responsables autorizados, no indiscriminadamente a usuarios.
+
+**698. Indicadores de salud de la plataforma.** Ofrecer una vista del estado de servidores, base de datos, APIs, colas, almacenamiento e integraciones, para identificar componentes operativos, degradados o no disponibles.
+
+**699. Objetivos de disponibilidad (SLO) y acuerdos (SLA).** Definir objetivos internos medibles de disponibilidad y rendimiento (SLO) y distinguirlos de compromisos contractuales con proveedores o clientes (SLA). Los porcentajes, tiempos y compromisos se establecerán tras evaluar capacidad y costos; el 99,5 % mencionado durante el análisis fue solo un ejemplo, no una meta aprobada.
+
+**700. Objetivos de recuperación (RTO y RPO).** Definir por servicio cuánto tiempo puede tardar la recuperación (RTO) y cuánta información reciente podría perderse como máximo (RPO). Los ejemplos de cuatro horas de RTO y quince minutos de RPO fueron ilustrativos, no objetivos acordados. Los valores reales se fijarán con análisis de impacto, costos y pruebas.
+
+## Estado y límites de la aprobación
+
+Los puntos 660–700 fueron aprobados conceptualmente por el usuario el 2026-12-20. La aprobación establece requisitos y criterios de análisis; no confirma implementación, selección de herramientas, contratación de servicios, infraestructura redundante inicial, escalamiento automático, metas cuantitativas, SLA, SLO, RTO o RPO definitivos, ni inclusión automática en el MVP.
+
+GitHub es la fuente principal de los archivos técnicos del proyecto. Notion conserva la copia de consulta y memoria compartida. Las decisiones sobre proveedores, costos, configuración y arquitectura definitiva se tomarán cuando exista información técnica y económica suficiente.
