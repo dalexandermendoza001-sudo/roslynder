@@ -108,3 +108,14 @@ Se incorporó a [Gobernanza, auditoría, riesgos y continuidad](./gobernanza-aud
 Se amplió [Gobernanza, auditoría, riesgos y continuidad](./gobernanza-auditoria-riesgos-y-continuidad.md) con los puntos 902–925, aprobados conceptualmente durante el análisis funcional: configuración por ámbito; cambios, excepciones y conflictos; vigencia, dependencias, validación y activación; notificaciones, trazabilidad y recuperación; acceso y entornos; cambios urgentes, límites, consistencia y monitoreo; documentación, responsabilidades, revisión, retiro, integridad, exportación/importación y compatibilidad de versiones.
 
 El punto 901 ya estaba documentado y no se duplicó. Los puntos 902–925 son decisiones funcionales, no funcionalidades implementadas ni compromiso de MVP. Los valores, jerarquías, permisos, responsables, plazos y mecanismos técnicos concretos permanecen pendientes. Los ejemplos numéricos son ilustrativos. Se mantiene la protección de operaciones y acuerdos confirmados frente a cambios retroactivos.
+
+
+## Consolidación funcional — puntos 926–950 (2026-12-21)
+
+Se incorporaron los puntos 926–946 a [Gobernanza, auditoría, riesgos y continuidad](./gobernanza-auditoria-riesgos-y-continuidad.md): continuidad y recuperación de configuraciones, pruebas posteriores, impacto sobre operaciones, comunicación y aceptación de condiciones, suspensión y restricciones, revisión, reincidencia, historial, apelaciones y medidas preventivas.
+
+Se incorporaron los puntos 947–950 a [Denuncias, reclamaciones y medidas de confianza](./denuncias-reclamaciones-y-medidas-de-confianza.md): pertinencia temática del contenido público, denuncias sobre publicaciones y comentarios, clasificación/priorización e investigación.
+
+Para la primera fase, la zona pública se define como interacción comunitaria centrada en el comercio (opiniones, preguntas, respuestas y debates comerciales, con contenido creativo relacionado). La interacción social general queda para una fase posterior. Se preservan las críticas legítimas y se establece que las denuncias no prueban por sí solas una infracción.
+
+Todos los puntos 926–950 fueron aprobados conceptualmente por el usuario el 2026-12-21. Son requisitos funcionales, no funcionalidades implementadas ni compromiso automático de MVP. Los criterios detallados, plazos, responsables, valores y mecanismos técnicos permanecen pendientes.
