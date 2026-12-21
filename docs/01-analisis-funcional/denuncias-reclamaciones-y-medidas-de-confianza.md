@@ -66,3 +66,23 @@
 - Responsables, independencia y estructura operativa del equipo revisor.
 
 Estas reglas definen el funcionamiento de ROSLYNDER; no sustituyen procedimientos judiciales, regulatorios ni mecanismos externos de protección al consumidor.
+
+
+## Consolidación funcional — puntos 947–950 (2026-12-21)
+
+**Fase:** análisis funcional. **Estado:** puntos 947–950 aprobados conceptualmente por el usuario durante la sesión del 2026-12-21. **Fuente:** conversación de análisis funcional ROSLYNDER del 2026-12-21. Se relacionan con la zona pública de interacción y con los procedimientos de denuncia, investigación y moderación ya definidos en este documento.
+
+**947. Gestión de pertinencia temática y finalidad comercial del contenido publicado — aprobado conceptualmente.** Para la primera fase, la zona pública será un espacio de interacción comunitaria centrado en el comercio, no una red social general. Se permitirán publicaciones de productos y servicios, opiniones y experiencias de compradores, preguntas, respuestas, debates sobre productos, precios, calidad, negocios y experiencias comerciales, así como contenido creativo o humorístico relacionado con actividades comerciales. El contenido social general y los debates ajenos al comercio quedan fuera del alcance inicial y podrán evaluarse en una fase posterior. La propaganda política o electoral sin relación comercial no corresponde al propósito de la zona comercial. Las críticas negativas legítimas no se eliminarán por ser desfavorables a un negocio; las reglas deberán aplicarse de forma neutral y consistente. La delimitación concreta de contenidos, excepciones y políticas queda pendiente de diseño.
+
+**948. Gestión de denuncias sobre publicaciones y comentarios — aprobado conceptualmente.** Permitir denunciar publicaciones, imágenes, videos y comentarios, indicando motivo y aportando explicación o evidencias. Una denuncia no genera sanción automática; debe evaluarse. Registrar el caso, comunicar resultados cuando corresponda y prevenir denuncias abusivas o coordinadas utilizadas para perjudicar a vendedores o silenciar críticas legítimas.
+
+**949. Gestión de clasificación y priorización de denuncias — aprobado conceptualmente.** Clasificar denuncias por motivo y urgencia, identificar riesgos que requieren atención prioritaria y asignar responsables. El volumen de denuncias es una señal para revisar, no prueba de infracción ni criterio automático de culpabilidad. Considerar posibles denuncias coordinadas o abusivas y permitir ajustar prioridades ante nuevas evidencias.
+
+**950. Gestión de investigación y evaluación de denuncias — aprobado conceptualmente.** Revisar contenido, contexto, motivos y evidencias; diferenciar hechos comprobables de opiniones; solicitar información adicional cuando corresponda; registrar actuaciones, conclusiones y fundamentos; y gestionar conflictos de interés. La investigación debe ser objetiva y respetar la respuesta de las partes y la privacidad.
+
+### Alcance y pendientes
+
+- La decisión de primera fase delimita la zona pública a interacción comunitaria comercial; no elimina comentarios, opiniones ni debates legítimos.
+- La ampliación a interacción social general queda como posibilidad futura, no como funcionalidad aprobada para la primera fase.
+- Las reglas de moderación no deben utilizarse para suprimir críticas legítimas por ser negativas. El contenido se evalúa por su relación con el propósito comercial y por infracciones concretas, no por favorecer o perjudicar a un negocio o postura.
+- Quedan pendientes categorías detalladas, criterios de revisión, plazos, responsables, apelaciones, medidas y herramientas de moderación. Los puntos son requisitos funcionales aprobados conceptualmente; no implican implementación ni inclusión automática en el MVP.
