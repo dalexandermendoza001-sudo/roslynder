@@ -139,3 +139,10 @@ Los puntos 977–1000 son requisitos funcionales aprobados conceptualmente el 20
 Se amplió [Denuncias, reclamaciones y medidas de confianza](./denuncias-reclamaciones-y-medidas-de-confianza.md) con los puntos 1001, 1002 y 1026, cuyos títulos y descripciones se recuperaron para esta actualización: seguimiento posterior al cierre de investigaciones; evaluación de reincidencia en incumplimientos; y registro y justificación de excepciones disciplinarias.
 
 Los puntos 1003–1025 constan como aprobados conceptualmente durante la conversación del 2026-12-21, pero sus títulos y descripciones individuales no se recuperaron en esta revisión. Se registra expresamente esta brecha y no se reconstruyen por inferencia. Los puntos documentados son requisitos funcionales, no funcionalidades implementadas ni compromiso automático de MVP; los plazos, criterios, responsables, formatos y mecanismos concretos permanecen pendientes.
+
+
+## 2026-12-21 — Consolidación funcional: puntos 1027–1050
+
+Se amplió [Denuncias, reclamaciones y medidas de confianza](https://github.com/dalexandermendoza001-sudo/roslynder/blob/main/docs/01-analisis-funcional/denuncias-reclamaciones-y-medidas-de-confianza.md) con los puntos 1027–1050, aprobados conceptualmente: evaluación del impacto, cierre, incumplimiento y revisión de excepciones; conflictos de interés, recusaciones y continuidad de responsables; supervisión, escalamiento, independencia y calidad; medidas correctivas, evaluación y mejora continua; capacitación, habilitación, permisos temporales y revocación; sustituciones, distribución de carga, disponibilidad y continuidad operativa; respaldo y recuperación de investigaciones.
+
+Los puntos son requisitos funcionales, no funcionalidades implementadas ni compromiso automático de MVP. Se mantienen pendientes los criterios, responsables, niveles, plazos, autorizaciones, métricas, retención, procedimientos y mecanismos técnicos. Se distingue la declaración interna de conflictos (1031) de la recusación solicitada por una parte (1032), así como el respaldo de información (1049) de la recuperación y validación de expedientes (1050).
