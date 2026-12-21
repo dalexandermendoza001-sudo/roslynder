@@ -83,3 +83,15 @@ Se revisó el historial recuperable de conversaciones y la documentación existe
 - [SaaS, suscripciones, costos, integraciones y proveedores externos](./saas-suscripciones-integraciones-y-proveedores.md)
 - [Infraestructura, arquitectura y operación tecnológica](./infraestructura-arquitectura-y-operacion-tecnologica.md)
 - [Seguridad, privacidad y protección de datos](./seguridad-privacidad-y-proteccion-de-datos.md)
+
+
+## Actualización de recuperación — puntos 705–755 (2026-12-20)
+
+La revisión de esta sesión permite precisar el estado del tramo, pero no reconstruirlo completo:
+
+- **Fragmento sobre seudonimización y anonimización:** recuperado desde el apartado 38 de la conversación; ya está incorporado en [Seguridad, privacidad y protección de datos](./seguridad-privacidad-y-proteccion-de-datos.md), sin asignarle número porque el fragmento original no lo identifica.
+- **728. Gestión de certificados digitales y comunicaciones seguras:** aprobado conceptualmente por el usuario el 2026-12-20. Incluye certificados TLS, HTTPS, control de vigencia y renovación, y supervisión de errores de certificados. Es un requisito funcional; no implica que se haya contratado un proveedor ni implementado el control. Se relaciona con los requisitos de TLS/certificados ya documentados en otros tramos.
+- **729. Gestión de vulnerabilidades y actualizaciones de seguridad:** propuesta presentada el 2026-12-20; queda **pendiente de aprobación**. La propuesta contempla identificar, evaluar y corregir vulnerabilidades en dependencias, frameworks, servidor y base de datos, priorizando según gravedad.
+- **Resto de 705–727 y 730–755:** el contenido original y su estado de aprobación no están disponibles en el historial recuperado de esta sesión. Se mantienen pendientes; no se completan por inferencia.
+
+Esta actualización parcial no sustituye la recuperación de la conversación original ni convierte el tramo 705–755 en un conjunto íntegramente documentado.
