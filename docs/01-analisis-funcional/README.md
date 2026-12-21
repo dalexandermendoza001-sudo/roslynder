@@ -119,3 +119,10 @@ Se incorporaron los puntos 947–950 a [Denuncias, reclamaciones y medidas de co
 Para la primera fase, la zona pública se define como interacción comunitaria centrada en el comercio (opiniones, preguntas, respuestas y debates comerciales, con contenido creativo relacionado). La interacción social general queda para una fase posterior. Se preservan las críticas legítimas y se establece que las denuncias no prueban por sí solas una infracción.
 
 Todos los puntos 926–950 fueron aprobados conceptualmente por el usuario el 2026-12-21. Son requisitos funcionales, no funcionalidades implementadas ni compromiso automático de MVP. Los criterios detallados, plazos, responsables, valores y mecanismos técnicos permanecen pendientes.
+
+
+## Consolidación funcional — puntos 951–976 (2026-12-21)
+
+Se amplió [Denuncias, reclamaciones y medidas de confianza](./denuncias-reclamaciones-y-medidas-de-confianza.md) con los puntos 951–976, todos aprobados conceptualmente por el usuario: resolución y comunicación de denuncias; cumplimiento de medidas correctivas; reincidencia en publicaciones y comentarios; denuncias abusivas o coordinadas; conflictos de interés y protección frente a represalias; privacidad y acceso a expedientes; integridad y cadena de custodia de evidencias; valoración de evidencias insuficientes, manipuladas, no autorizadas o aportadas por terceros; testimonios y contradicciones; solicitudes de información y plazos; asignación, supervisión y sustitución de investigadores; independencia, control de calidad y revisión de resoluciones.
+
+Los puntos son requisitos funcionales, no funcionalidades implementadas ni compromiso automático de MVP. Los plazos, criterios probatorios, matrices de gravedad, perfiles y permisos, mecanismos técnicos, retención y procedimientos concretos permanecen pendientes de análisis y diseño; los aspectos legales deberán validarse conforme a la normativa aplicable, incluida la LOPDP.
