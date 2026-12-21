@@ -122,3 +122,18 @@ Evaluar crecimiento del marketplace; usuarios y vendedores; productos, publicaci
 ## Estado y límites
 
 Los puntos 555–586 fueron aprobados conceptualmente por el usuario el 2026-12-19. No implican implementación, selección de herramientas, definición de presupuestos ni inclusión automática en el MVP.
+
+
+## Consolidación funcional — puntos 782–786 (2026-12-20)
+
+**782. Estadísticas comerciales.** Medir visitas, consultas, pedidos, ventas, tendencias, productos, sucursales y rentabilidad con datos suficientes, respetando permisos y privacidad.
+
+**783. Informes comerciales.** Informes de ventas, pedidos, inventario, costos y sucursales, con filtros, períodos, exportaciones, permisos, fecha y criterios.
+
+**784. Dashboards.** Paneles diferenciados por función y permisos; los indicadores consultan módulos fuente sin copias independientes inconsistentes.
+
+**785. Objetivos y metas.** Metas por período, producto, ingresos o cantidades; avance, comparaciones, alertas e historial. No garantizan ventas.
+
+**786. Recomendaciones comerciales.** Sugerencias de productos complementarios, tendencias y oportunidades mediante reglas iniciales y posible IA futura; respetar privacidad y separar anuncios pagados.
+
+Aprobados conceptualmente; fórmulas, umbrales y métricas definitivas quedan pendientes.
