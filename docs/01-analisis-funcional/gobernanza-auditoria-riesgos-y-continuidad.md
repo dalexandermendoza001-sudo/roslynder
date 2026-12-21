@@ -243,3 +243,63 @@ Los valores concretos, responsables, niveles de autorización, interfaces y meca
 - Los ejemplos numéricos y escenarios usados durante el análisis son ilustrativos y no constituyen límites, precios, planes ni condiciones comerciales aprobadas.
 - Los cambios y recuperaciones deben respetar condiciones vigentes y no modificar retroactivamente pedidos, pagos, liquidaciones ni acuerdos comerciales confirmados.
 - La configuración funcional se mantiene separada de credenciales, variables de entorno y parámetros técnicos de infraestructura. Los precios, comisiones y condiciones comerciales conservan sus procesos y políticas específicos.
+
+
+## Consolidación funcional — puntos 926–946 (2026-12-21)
+
+**Fase:** análisis funcional. **Estado:** puntos 926–946 aprobados conceptualmente por el usuario durante la sesión del 2026-12-21. **Fuente:** conversación de análisis funcional ROSLYNDER del 2026-12-21. Esta consolidación continúa los puntos 901–925 ya documentados.
+
+### Disponibilidad, recuperación y aplicación de configuraciones
+
+**926. Gestión de disponibilidad y continuidad de las configuraciones — aprobado conceptualmente.** Prever cómo mantener la continuidad cuando ROSLYNDER no pueda acceder temporalmente a sus configuraciones. Distinguir información que puede consultarse mediante una copia válida de operaciones sensibles que deben detenerse si no es posible verificar sus condiciones. No desactivar controles de seguridad por falta de acceso. Los valores de respaldo y tiempos de recuperación quedan pendientes.
+
+**927. Gestión de comportamiento seguro ante configuraciones ausentes o inválidas — aprobado conceptualmente.** Detectar configuraciones inexistentes, incompletas o inválidas y definir qué operaciones pueden continuar, cuáles deben detenerse y qué valores alternativos están previamente autorizados. No inventar valores ni omitir controles de seguridad; registrar incidentes y acciones.
+
+**928. Gestión de recuperación y restablecimiento de configuraciones — aprobado conceptualmente.** Recuperar estados válidos anteriores con autorización, comprobación de integridad y compatibilidad, evaluación de cambios posteriores y registro de quién autorizó, cuándo y por qué. La recuperación no debe sobrescribir cambios válidos ni alterar operaciones comerciales confirmadas.
+
+**929. Gestión de pruebas posteriores a la recuperación de configuraciones — aprobado conceptualmente.** Verificar valores, compatibilidad, dependencias y funciones afectadas antes de reanudar el uso normal. Registrar resultados y proteger pedidos, pagos y acuerdos confirmados.
+
+**930. Gestión de impacto de las configuraciones sobre las operaciones en curso — aprobado conceptualmente.** Identificar cómo un cambio afecta operaciones nuevas, en preparación, pendientes o confirmadas. Definir desde cuándo se aplica el cambio y evitar efectos retroactivos injustificados.
+
+**931. Gestión de conflictos entre configuraciones nuevas y operaciones existentes — aprobado conceptualmente.** Detectar contradicciones entre reglas nuevas y condiciones originales de operaciones existentes; determinar qué condiciones corresponden a cada operación, proteger acuerdos confirmados y documentar el tratamiento de operaciones no confirmadas.
+
+### Comunicación, aceptación y vigencia de condiciones
+
+**932. Gestión de comunicación sobre cambios que afectan a los usuarios — aprobado conceptualmente.** Identificar usuarios afectados y comunicar cambios relevantes, condiciones anteriores y nuevas cuando corresponda, fecha de aplicación y acciones requeridas. Registrar comunicaciones y respetar preferencias y obligaciones aplicables.
+
+**933. Gestión de aceptación de nuevas condiciones por parte de los usuarios — aprobado conceptualmente.** Diferenciar cambios que solo requieren notificación de aquellos que requieren aceptación expresa. Presentar las nuevas condiciones, definir el tratamiento del rechazo y evitar aplicar retroactivamente nuevas condiciones a acuerdos confirmados.
+
+**934. Gestión de evidencia y comprobación de las condiciones aceptadas — aprobado conceptualmente.** Conservar versiones presentadas y relacionar cada aceptación con usuario, versión, contexto y fecha/hora. Proteger las evidencias contra alteraciones y limitar su consulta; los mecanismos y períodos de conservación quedan pendientes de definición conforme a la normativa aplicable.
+
+**935. Gestión de vencimiento y renovación de condiciones aceptadas — aprobado conceptualmente.** Registrar inicio y vencimiento de condiciones limitadas, distinguirlos del vencimiento de suscripciones y gestionar renovación, comunicación y nueva aceptación cuando corresponda. Conservar el historial de condiciones anteriores.
+
+### Medidas disciplinarias, restricciones y revisión
+
+**936. Gestión de suspensión por incumplimiento de condiciones — aprobado conceptualmente.** Evaluar incumplimientos con evidencias y medidas proporcionales, comunicar motivos, permitir revisión o apelación cuando corresponda y proteger pedidos, pagos y obligaciones pendientes. Los criterios y procedimientos quedan pendientes de diseño y revisión legal.
+
+**937. Gestión de restricciones parciales de las cuentas — aprobado conceptualmente.** Restringir funciones concretas cuando sea suficiente, sin suspender toda la cuenta innecesariamente. Mantener disponibles funciones necesarias para consultar o atender operaciones legítimas y registrar alcance, motivo y duración.
+
+**938. Gestión de suspensión y restricciones sobre múltiples perfiles de una cuenta — aprobado conceptualmente.** Distinguir medidas aplicadas a un perfil o actividad de las que afectan a toda la cuenta. Extenderlas solo con justificación suficiente y proteger operaciones legítimas de otros perfiles.
+
+**939. Gestión de revisión y levantamiento de sanciones — aprobado conceptualmente.** Permitir revisar medidas, evaluar evidencias y argumentos, mantener, modificar o retirar restricciones, restablecer funciones cuando corresponda y conservar la trazabilidad de la decisión.
+
+**940. Gestión de reincidencia en incumplimientos — aprobado conceptualmente.** Considerar patrones de incumplimientos confirmados, diferenciándolos de reportes pendientes o no probados. Evaluar gravedad, frecuencia y tiempo; no imponer sanciones automáticas por acusaciones no verificadas.
+
+**941. Gestión de historial de medidas disciplinarias — aprobado conceptualmente.** Conservar advertencias, restricciones, suspensiones, revisiones y levantamientos, con usuario/cuenta/perfil afectado, motivo, evidencias, responsable, fechas y estado. Restringir acceso y definir conservación conforme a la normativa aplicable.
+
+**942. Gestión de notificación de medidas disciplinarias — aprobado conceptualmente.** Informar medidas, motivos, alcance, duración cuando exista y mecanismos de revisión. Registrar notificaciones, modificaciones y levantamientos, protegiendo información confidencial y datos de terceros.
+
+**943. Gestión de apelaciones contra medidas disciplinarias — aprobado conceptualmente.** Permitir cuestionar medidas, identificar la decisión impugnada, aportar argumentos y evidencias, registrar estados y comunicar una resolución motivada. La apelación no elimina automáticamente la medida; sus efectos se definirán según el caso.
+
+**944. Gestión de resolución y cierre de apelaciones — aprobado conceptualmente.** Gestionar revisión, asignación, evidencias, decisión motivada, acciones derivadas, comunicación y cierre documentado. Los estados, plazos y responsables quedan pendientes.
+
+**945. Gestión de medidas preventivas ante riesgos para el marketplace — aprobado conceptualmente.** Aplicar medidas temporales y proporcionales para reducir riesgos mientras se verifica una situación, diferenciándolas de sanciones definitivas. Registrar justificación, alcance, responsable y revisión, protegiendo operaciones legítimas.
+
+**946. Gestión de seguimiento de medidas preventivas — aprobado conceptualmente.** Revisar si el riesgo persiste, documentar resultados y mantener, modificar o retirar la medida. Evitar restricciones indefinidas sin justificación y distinguir el cierre preventivo de una sanción definitiva.
+
+### Límites y pendientes
+
+- Los puntos 926–946 son decisiones funcionales aprobadas conceptualmente; no implican implementación ni inclusión automática en el MVP.
+- Los valores alternativos, jerarquías, responsables, permisos, plazos, umbrales, criterios de gravedad, procedimientos y mecanismos técnicos quedan pendientes de análisis y diseño.
+- Las condiciones comerciales, pedidos, pagos, liquidaciones y acuerdos confirmados no deben alterarse retroactivamente por cambios de configuración o medidas administrativas.
+- Los procedimientos deberán revisarse conforme a la legislación aplicable, incluida la protección de datos y los derechos de los usuarios.
