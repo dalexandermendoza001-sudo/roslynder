@@ -4,7 +4,7 @@
 **Fase:** análisis funcional  
 **Estado:** requisitos aprobados conceptualmente  
 **Fecha de actualización:** 2026-12-21  
-**Puntos:** 587–603, 705–730 y 843–897  
+**Puntos:** 587–603, 704–730 y 843–897  
 **Fuente:** decisiones confirmadas por el usuario durante el análisis funcional.  
 **Alcance:** especificación funcional; no representa controles implementados ni certifica cumplimiento legal o técnico.
 
@@ -239,6 +239,25 @@ La **seudonimización** sustituye identificadores directos por otros valores. La
 
 Este fragmento complementa los requisitos de privacidad, inventario/ciclo de vida de datos, analítica y seguridad. No representa una aprobación de herramientas concretas ni una implementación técnica.
 
+
+## Requisito recuperado — punto 704 (2026-12-21)
+
+**704. Gestión de conservación y retención de información — aprobado conceptualmente.**
+
+ROSLYNDER deberá establecer políticas para determinar cuánto tiempo se conservarán los diferentes tipos de información almacenados en la plataforma. Los períodos serán diferenciados según la naturaleza y finalidad de los datos:
+
+- **Cuentas de usuarios:** mientras la cuenta exista y según las obligaciones aplicables.
+- **Pedidos:** según las necesidades comerciales y los plazos legales correspondientes.
+- **Facturación:** según las obligaciones tributarias.
+- **Logs técnicos:** durante un período limitado, definido por su utilidad operativa y de seguridad.
+- **Auditorías:** conservación protegida durante el período establecido.
+- **Archivos temporales:** eliminación periódica y controlada.
+
+La eliminación de una publicación no exige borrar inmediatamente todo su historial cuando existan motivos legítimos para conservar registros necesarios para auditoría, seguridad o resolución de disputas.
+
+Se respetarán la Ley Orgánica de Protección de Datos Personales de Ecuador (LOPDP), los derechos de los titulares y las obligaciones de eliminación o conservación que correspondan. **No se establecen todavía períodos definitivos**; se determinarán por categoría de información y con validación legal/tributaria cuando corresponda.
+
+La aprobación es funcional: no fija plazos concretos, no constituye un dictamen legal ni implica implementación o inclusión automática en el MVP.
 
 ## Consolidación funcional — puntos 705–730 (2026-12-21)
 
