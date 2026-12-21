@@ -87,3 +87,12 @@
 ## 7. Trazabilidad
 
 Decisiones aprobadas por el usuario en conversaciones de análisis funcional, puntos 204–252. Consolidación: 2026-12-14. Este documento expresa reglas funcionales; no constituye diseño técnico, dictamen legal ni compromiso contractual definitivo.
+
+
+## Requisitos complementarios aprobados — puntos 701–703 (2026-12-20)
+
+**701. Trazabilidad distribuida.** Propagar un identificador de correlación (Correlation ID) entre React, Laravel, MySQL y procesos relacionados para reconstruir operaciones de extremo a extremo sin registrar secretos.
+
+**702. Auditoría protegida de operaciones críticas.** Registrar actor/proceso, fecha, operación, recurso, resultado y evidencia; restringir acceso y proteger registros contra alteración o eliminación no autorizada.
+
+**703. Historial de cambios comerciales.** Conservar versiones y responsables de cambios relevantes en datos y condiciones comerciales, permitiendo consultar valores anteriores y nuevos.
