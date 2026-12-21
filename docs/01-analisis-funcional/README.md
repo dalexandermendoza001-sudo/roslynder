@@ -65,15 +65,16 @@ Se amplió [Seguridad, privacidad y protección de datos](./seguridad-privacidad
 Se revisó el historial recuperable de conversaciones y la documentación existente. Se identificaron los siguientes tramos:
 
 - **701–703:** recuperados y aprobados conceptualmente; trazabilidad distribuida, auditoría protegida e historial de cambios comerciales. Destino temático: gobernanza, auditoría, riesgos y continuidad.
-- **704:** propuesto, pero sin confirmación explícita recuperada; no se registra como aprobado.
-- **705–755:** se recuperó un fragmento sobre seudonimización, anonimización y uso de datos agregados para analítica comercial (apartado 38 de la cadena de conversación). Se incorporó al documento de seguridad y privacidad sin asignarle número de requisito, porque el fragmento no identifica su numeración original. El resto del tramo sigue pendiente de recuperación; no se reconstruyen requisitos por inferencia.
+- **704:** el PDF «Recuperación (1).pdf» contiene el marcador «Punto 704 aprobado», pero no incluye título ni descripción. Se registra como aprobado según esa evidencia, con contenido pendiente de recuperación; no se inventa su alcance.
+- **705–754:** recuperados del PDF «Recuperación (1).pdf» (53 páginas) y aprobados conceptualmente. Destinos temáticos: 705–730, seguridad y privacidad; 731–750, infraestructura y arquitectura; 751–754, gobernanza e integridad comercial. El fragmento previamente localizado en el apartado 38 de la conversación corresponde al punto 705, «Gestión de anonimización y seudonimización de datos».
+- **755:** descripción recuperada, pero el PDF termina preguntando si se acepta el requisito y no contiene respuesta de aprobación. Se mantiene propuesto y pendiente de confirmación.
 - **756–758:** recuperados y aprobados conceptualmente; facturación/documentos comerciales, impuestos y obligaciones tributarias, y políticas comerciales versionadas. Destino temático: SaaS, suscripciones, costos e integraciones.
 - **759–792:** recuperados en el contexto de análisis funcional y aprobados conceptualmente; abarcan disputas, devoluciones, garantías, evidencias, comunicaciones, privacidad, cumplimiento, reputación, métricas, promociones, publicidad, facturación y métodos de pago.
 - **793:** gestión de proveedores de servicios de pago; propuesta sin aprobación explícita recuperada. Se mantiene pendiente.
 - **794–897:** recuperados y aprobados conceptualmente; abarcan transacciones, conciliación, comisiones, liquidaciones, finanzas, estrategia, UX/UI, accesibilidad, arquitectura, datos, APIs y seguridad.
 - **898–900:** ya incorporados en el documento de seguridad: comunicaciones internas, notificaciones automatizadas y operaciones administrativas privilegiadas.
 
-**Criterio de documentación:** los requisitos aprobados son decisiones funcionales, no funcionalidades implementadas ni compromisos de MVP. Los puntos 704 y 793 no se presentan como aprobados; 705–755 requieren recuperar la fuente original antes de incorporarlos.
+**Criterio de documentación:** los requisitos aprobados son decisiones funcionales, no funcionalidades implementadas ni compromisos de MVP. El punto 704 tiene un marcador de aprobación, pero carece de título y descripción recuperados. Los puntos 755 y 793 siguen pendientes de aprobación. El contenido 705–754 está recuperado y documentado; el punto 729 cuenta con una confirmación explícita posterior en el PDF.
 
 **Documentos temáticos relacionados:**
 - [Gobernanza, auditoría, riesgos y continuidad](./gobernanza-auditoria-riesgos-y-continuidad.md)
@@ -91,7 +92,7 @@ La revisión de esta sesión permite precisar el estado del tramo, pero no recon
 
 - **Fragmento sobre seudonimización y anonimización:** recuperado desde el apartado 38 de la conversación; ya está incorporado en [Seguridad, privacidad y protección de datos](./seguridad-privacidad-y-proteccion-de-datos.md), sin asignarle número porque el fragmento original no lo identifica.
 - **728. Gestión de certificados digitales y comunicaciones seguras:** aprobado conceptualmente por el usuario el 2026-12-20. Incluye certificados TLS, HTTPS, control de vigencia y renovación, y supervisión de errores de certificados. Es un requisito funcional; no implica que se haya contratado un proveedor ni implementado el control. Se relaciona con los requisitos de TLS/certificados ya documentados en otros tramos.
-- **729. Gestión de vulnerabilidades y actualizaciones de seguridad:** propuesta presentada el 2026-12-20; queda **pendiente de aprobación**. La propuesta contempla identificar, evaluar y corregir vulnerabilidades en dependencias, frameworks, servidor y base de datos, priorizando según gravedad.
-- **Resto de 705–727 y 730–755:** el contenido original y su estado de aprobación no están disponibles en el historial recuperado de esta sesión. Se mantienen pendientes; no se completan por inferencia.
-
-Esta actualización parcial no sustituye la recuperación de la conversación original ni convierte el tramo 705–755 en un conjunto íntegramente documentado.
+- **729. Gestión de vulnerabilidades y actualizaciones de seguridad:** aprobado conceptualmente. Aunque una página duplicada del PDF contiene la línea «Punto 727 aprobado», más adelante aparece la confirmación explícita «Queda aprobado conceptualmente el punto 729». Se conserva esta confirmación específica.
+- **705–754:** el contenido y la aprobación conceptual están documentados en los archivos temáticos correspondientes, según el PDF fuente.
+- **755:** la descripción está recuperada, pero no consta aprobación; permanece pendiente de confirmación.
+- **704:** solo se recuperó el marcador de aprobación, sin título ni descripción.
