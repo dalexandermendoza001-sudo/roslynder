@@ -146,3 +146,31 @@ Los puntos 765–778 fueron aprobados conceptualmente; los plazos, bases legales
 ### Dependencias y pendientes
 
 Los puntos 751–754 requieren coordinación con el diseño de datos, pedidos, inventario, auditoría y futuras integraciones de pago. Para el punto 755 quedan pendientes confirmación conceptual, modelo de cobro/liquidación, proveedor, tratamiento de devoluciones/contracargos, reglas de comisión y validación legal/financiera. No se ha aprobado porcentaje de comisión, proveedor ni modelo de intermediación.
+
+
+## Requisito aprobado — punto 901 (2026-12-21)
+
+### 901. Gestión centralizada de la configuración funcional del sistema
+
+ROSLYNDER deberá permitir que las personas administrativas debidamente autorizadas gestionen de forma centralizada los parámetros funcionales que determinan el comportamiento de la plataforma, sin requerir cambios de código para cada ajuste ordinario.
+
+El alcance podrá incluir, según corresponda:
+- Límites de publicaciones y capacidades asociados a los planes de suscripción.
+- Parámetros operativos y límites de uso destinados a prevenir abusos o sobrecargas.
+- Períodos de vigencia de determinadas operaciones o funcionalidades.
+- Activación y desactivación controlada de funcionalidades.
+- Parámetros funcionales de promociones y publicidad.
+
+Los precios, comisiones y condiciones comerciales deberán respetar sus políticas y procesos específicos, incluyendo versionado, vigencia y trazabilidad; no se consideran automáticamente editables desde cualquier configuración funcional. Las credenciales, variables de entorno, servidores y demás parámetros técnicos quedan fuera de este requisito y pertenecen a la gestión técnica de infraestructura.
+
+Todo cambio deberá:
+1. Estar limitado por permisos adecuados según el tipo y el impacto del parámetro.
+2. Validar valores permitidos y evitar configuraciones incoherentes o incompatibles.
+3. Registrar quién realizó el cambio, cuándo, el motivo cuando corresponda, el valor anterior, el nuevo valor y su fecha de entrada en vigor.
+4. Solicitar confirmación o autorización adicional para cambios sensibles, cuando el riesgo lo justifique.
+5. Permitir revisar el historial y evaluar la reversión controlada cuando sea viable.
+6. Evitar que cambios simultáneos o accidentales produzcan resultados inconsistentes.
+
+Los cambios de configuración no modificarán retroactivamente pedidos, pagos, liquidaciones ni acuerdos comerciales ya confirmados. Cuando un cambio afecte operaciones en curso, su aplicación deberá respetar las condiciones vigentes de esas operaciones y las reglas de transición que se definan.
+
+Los valores concretos, responsables, niveles de autorización, interfaces y mecanismos técnicos quedan pendientes de análisis y diseño. Los ejemplos numéricos utilizados durante la conversación son ilustrativos y no constituyen límites ni planes aprobados. Este requisito expresa una decisión funcional; no significa que la capacidad esté implementada ni que forme parte automáticamente del MVP.
