@@ -53,3 +53,8 @@ Estos puntos corresponden al análisis funcional; no significan que las capacida
 Se incorporó el documento [Infraestructura, arquitectura y operación tecnológica](./infraestructura-arquitectura-y-operacion-tecnologica.md), con los requisitos aprobados conceptualmente 660–700: evolución y compatibilidad de arquitectura; documentación y accesos de emergencia; gestión y supervisión de proveedores; mantenimiento, capacidad y continuidad; ambientes, configuración y despliegues; migraciones, integridad y APIs; pruebas de rendimiento, almacenamiento, CDN, caché, colas y tareas programadas; monitoreo, logs, alertas, salud de plataforma y objetivos SLO/SLA/RTO/RPO.
 
 La evaluación futura de Supabase y Vercel queda como posibilidad, no como decisión de adopción, migración o contratación. Los valores 99,5 % de disponibilidad, cuatro horas de RTO y quince minutos de RPO fueron ejemplos, no objetivos aprobados. Los requisitos no implican implementación ni inclusión automática en el MVP.
+
+
+## Consolidación funcional — puntos 898–900 (2026-12-20)
+
+Se amplió [Seguridad, privacidad y protección de datos](./seguridad-privacidad-y-proteccion-de-datos.md) con los requisitos aprobados conceptualmente 898–900: seguridad de comunicaciones internas entre usuarios; seguridad de notificaciones y mensajes automatizados; y seguridad de operaciones administrativas privilegiadas. Se mantienen como decisiones funcionales, no como controles implementados. La elección de tecnología de mensajería, cifrado, retención, matriz administrativa y flujos de aprobación queda pendiente de análisis y diseño.
