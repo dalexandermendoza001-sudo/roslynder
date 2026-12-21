@@ -96,3 +96,8 @@ La revisión de esta sesión permite precisar el estado del tramo, pero no recon
 - **705–754:** el contenido y la aprobación conceptual están documentados en los archivos temáticos correspondientes, según el PDF fuente.
 - **755. Gestión de liquidaciones y pagos a vendedores:** aprobado conceptualmente el 2026-12-21; incluye registro de cobros, comisiones, saldos pendientes, liquidaciones, pagos, devoluciones y contracargos. El modelo de intermediación y sus implicaciones legales en Ecuador quedan para evaluación posterior.
 - **704. Gestión de conservación y retención de información:** descripción recuperada de la conversación y aprobada conceptualmente por el usuario el 2026-12-21; ya incorporada en el documento temático de seguridad y privacidad. Los períodos concretos de conservación siguen pendientes de definición.
+
+
+## Requisito aprobado — punto 901 (2026-12-21)
+
+Se incorporó a [Gobernanza, auditoría, riesgos y continuidad](./gobernanza-auditoria-riesgos-y-continuidad.md) el punto 901, **Gestión centralizada de la configuración funcional del sistema**. Define la administración autorizada de parámetros funcionales, validación e historial de cambios, fecha de vigencia y protección contra efectos retroactivos en pedidos, pagos, liquidaciones y acuerdos confirmados. Se diferencia la configuración funcional de las políticas comerciales versionadas y de la configuración técnica de infraestructura. Los valores, permisos concretos y mecanismos técnicos siguen pendientes. Aprobación conceptual; no implica implementación ni inclusión automática en el MVP.
