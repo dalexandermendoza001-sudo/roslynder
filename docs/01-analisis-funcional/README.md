@@ -101,3 +101,10 @@ La revisión de esta sesión permite precisar el estado del tramo, pero no recon
 ## Requisito aprobado — punto 901 (2026-12-21)
 
 Se incorporó a [Gobernanza, auditoría, riesgos y continuidad](./gobernanza-auditoria-riesgos-y-continuidad.md) el punto 901, **Gestión centralizada de la configuración funcional del sistema**. Define la administración autorizada de parámetros funcionales, validación e historial de cambios, fecha de vigencia y protección contra efectos retroactivos en pedidos, pagos, liquidaciones y acuerdos confirmados. Se diferencia la configuración funcional de las políticas comerciales versionadas y de la configuración técnica de infraestructura. Los valores, permisos concretos y mecanismos técnicos siguen pendientes. Aprobación conceptual; no implica implementación ni inclusión automática en el MVP.
+
+
+## Consolidación funcional — puntos 902–925 (2026-12-21)
+
+Se amplió [Gobernanza, auditoría, riesgos y continuidad](./gobernanza-auditoria-riesgos-y-continuidad.md) con los puntos 902–925, aprobados conceptualmente durante el análisis funcional: configuración por ámbito; cambios, excepciones y conflictos; vigencia, dependencias, validación y activación; notificaciones, trazabilidad y recuperación; acceso y entornos; cambios urgentes, límites, consistencia y monitoreo; documentación, responsabilidades, revisión, retiro, integridad, exportación/importación y compatibilidad de versiones.
+
+El punto 901 ya estaba documentado y no se duplicó. Los puntos 902–925 son decisiones funcionales, no funcionalidades implementadas ni compromiso de MVP. Los valores, jerarquías, permisos, responsables, plazos y mecanismos técnicos concretos permanecen pendientes. Los ejemplos numéricos son ilustrativos. Se mantiene la protección de operaciones y acuerdos confirmados frente a cambios retroactivos.
