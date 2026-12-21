@@ -174,3 +174,72 @@ Todo cambio deberá:
 Los cambios de configuración no modificarán retroactivamente pedidos, pagos, liquidaciones ni acuerdos comerciales ya confirmados. Cuando un cambio afecte operaciones en curso, su aplicación deberá respetar las condiciones vigentes de esas operaciones y las reglas de transición que se definan.
 
 Los valores concretos, responsables, niveles de autorización, interfaces y mecanismos técnicos quedan pendientes de análisis y diseño. Los ejemplos numéricos utilizados durante la conversación son ilustrativos y no constituyen límites ni planes aprobados. Este requisito expresa una decisión funcional; no significa que la capacidad esté implementada ni que forme parte automáticamente del MVP.
+
+
+## Consolidación funcional — puntos 902–925 (2026-12-21)
+
+**Fase:** análisis funcional. **Estado:** todos los puntos 902–925 fueron aprobados conceptualmente por el usuario durante la sesión del 2026-12-21. **Contexto:** amplían el punto 901, ya documentado en esta página; el punto 901 no se repite ni se modifica en esta consolidación. **Fuente:** conversación de análisis funcional ROSLYNDER del 2026-12-21.
+
+### Ámbitos, cambios y excepciones
+
+**902. Gestión de configuración según el ámbito de aplicación — aprobado conceptualmente.** Permitir configuraciones diferenciadas para el ámbito general de la plataforma, plan, perfil comercial y sucursal. Definir prioridades explícitas cuando existan contradicciones y reservar a ROSLYNDER las reglas que los vendedores no pueden modificar. La jerarquía exacta y sus excepciones se detallarán posteriormente.
+
+**903. Gestión de cambios y actualización de configuraciones — aprobado conceptualmente.** Controlar cambios inmediatos, programados, extraordinarios y comerciales; registrar valores anteriores y nuevos, motivo, responsable y vigencia. Gestionar la transición para no alterar retroactivamente pedidos, pagos, liquidaciones ni acuerdos confirmados.
+
+**904. Gestión de excepciones a las configuraciones — aprobado conceptualmente.** Permitir excepciones autorizadas y delimitadas por cuenta, perfil comercial, sucursal o grupo, con justificación, responsable, vigencia, auditoría y restablecimiento. Al terminar una excepción no se eliminarán automáticamente publicaciones ni se perjudicarán operaciones existentes; los excesos deberán tratarse mediante una política definida.
+
+**905. Gestión de conflictos entre configuraciones y excepciones — aprobado conceptualmente.** Establecer reglas explícitas de prioridad. Las restricciones obligatorias de la plataforma no podrán ser anuladas por vendedores; planes y perfiles deberán respetar las reglas superiores y las excepciones solo podrán operar dentro de límites autorizados. Si no existe una resolución válida, se solicitará revisión administrativa en vez de aplicar una regla arbitraria.
+
+**906. Gestión de vigencia y caducidad de las reglas — aprobado conceptualmente.** Gestionar inicio, finalización, vigencia indefinida, renovación y caducidad de reglas. Conservar el historial y las condiciones aplicables a operaciones realizadas mientras la regla estuvo vigente.
+
+**907. Gestión de dependencias entre configuraciones — aprobado conceptualmente.** Identificar dependencias entre funciones y reglas, validar activaciones y advertir sobre impactos antes de desactivar componentes necesarios para otras funcionalidades u operaciones.
+
+### Validación, activación, comunicación y recuperación
+
+**908. Gestión de pruebas y validación de configuraciones antes de su aplicación — aprobado conceptualmente.** Validar valores, compatibilidad, dependencias y riesgos; cuando corresponda, simular impactos y mostrar una vista previa antes de aplicar cambios. Las simulaciones ayudan a detectar riesgos, pero no garantizan ausencia total de problemas.
+
+**909. Gestión de publicación y activación de configuraciones — aprobado conceptualmente.** Diferenciar guardar un borrador, revisar, aprobar y activar. Permitir programación de activaciones futuras y registrar quién preparó, aprobó y activó cada cambio. La separación de facultades dependerá de la sensibilidad del cambio.
+
+**910. Gestión de notificaciones sobre cambios en las configuraciones — aprobado conceptualmente.** Identificar usuarios afectados y comunicar cambios según su importancia y fecha de aplicación. Conservar registros de notificación y distinguir recibir un aviso de aceptar nuevas condiciones. Se relaciona con el punto 899 de notificaciones automatizadas.
+
+**911. Gestión de trazabilidad y consulta del historial de configuraciones — aprobado conceptualmente.** Permitir consultar cronología, valores anteriores y nuevos, autoría, motivos, vigencia, alcance y usuarios afectados, con filtros y protección contra alteraciones no autorizadas. Diferenciar este historial del historial de operaciones comerciales.
+
+**912. Gestión de recuperación ante errores en las configuraciones — aprobado conceptualmente.** Permitir corregir o recuperar configuraciones válidas anteriores con permisos, evaluación de impacto y registro. La recuperación será un nuevo acontecimiento del historial, no la eliminación del cambio erróneo, y no alterará operaciones comerciales confirmadas.
+
+### Acceso, entornos y respuesta a incidentes
+
+**913. Gestión de acceso y visibilidad de las configuraciones — aprobado conceptualmente.** Diferenciar permisos de consulta, administración y autorización. Mostrar a cada usuario la información que le corresponde y restringir configuraciones internas o sensibles; auditar accesos administrativos sensibles cuando corresponda.
+
+**914. Gestión de configuraciones por entorno operativo — aprobado conceptualmente.** Separar desarrollo, pruebas y producción, con configuraciones independientes y validación previa al despliegue. Proteger datos reales y evitar que pruebas o funciones experimentales afecten operaciones productivas.
+
+**915. Gestión de cambios urgentes y situaciones críticas — aprobado conceptualmente.** Permitir intervenciones extraordinarias limitadas para contener incidentes críticos, con personal autorizado, justificación, duración, registro, comunicación cuando corresponda, revisión posterior y restablecimiento controlado.
+
+**916. Gestión de límites y restricciones de seguridad en las configuraciones — aprobado conceptualmente.** Establecer límites mínimos y máximos, restricciones obligatorias, validaciones de seguridad, alertas y autorizaciones adicionales para cambios sensibles. Diferenciar límites comerciales, operativos y restricciones esenciales de seguridad.
+
+**917. Gestión de consistencia entre configuraciones y datos del sistema — aprobado conceptualmente.** Detectar cuando nuevas reglas no coincidan con datos existentes; identificar afectados y definir regularización controlada. No eliminar ni modificar automáticamente publicaciones, inventario, pedidos u otros registros por el solo hecho de cambiar una configuración.
+
+**918. Gestión de supervisión y monitoreo de configuraciones — aprobado conceptualmente.** Supervisar el comportamiento de reglas activas mediante indicadores, umbrales, alertas y seguimiento antes/después de cambios. La supervisión se centrará en el comportamiento de la plataforma y respetará la privacidad de los usuarios.
+
+### Documentación, responsabilidades y ciclo de vida
+
+**919. Gestión de documentación de las configuraciones — aprobado conceptualmente.** Documentar propósito, descripción, alcance, responsable, dependencias y procedimientos de administración. Mantener diferenciadas la documentación funcional y la documentación técnica.
+
+**920. Gestión de responsabilidades sobre las configuraciones — aprobado conceptualmente.** Identificar responsables y distinguir facultades de consulta, propuesta, modificación, autorización, supervisión y delegación. Mantener continuidad cuando cambien las personas responsables, sin exigir crear todos los cargos desde el MVP.
+
+**921. Gestión de revisión periódica de configuraciones — aprobado conceptualmente.** Revisar reglas periódicamente y ante circunstancias extraordinarias. El resultado puede ser mantener, modificar, sustituir o retirar una configuración; los intervalos y responsables concretos quedan pendientes.
+
+**922. Gestión del retiro y sustitución de configuraciones obsoletas — aprobado conceptualmente.** Identificar, retirar de nuevas aplicaciones y sustituir configuraciones antiguas; evaluar dependencias y transición de usuarios existentes. Conservar historial y respetar suscripciones, acuerdos y operaciones vigentes.
+
+**923. Gestión de integridad y autenticidad de las configuraciones — aprobado conceptualmente.** Verificar el origen legítimo de configuraciones, detectar alteraciones no autorizadas y proteger valores activos mediante validación, controles de modificación, alertas y evidencias. Los mecanismos técnicos se definirán durante el diseño de seguridad.
+
+**924. Gestión de exportación e importación de configuraciones — aprobado conceptualmente.** Permitir exportar e importar conjuntos autorizados para recuperación o traslado entre entornos, con validación, compatibilidad, control de versiones, permisos y registro. Excluir credenciales, secretos e información personal; impedir sobrescrituras activas sin revisión y autorización.
+
+**925. Gestión de compatibilidad y evolución de versiones de configuraciones — aprobado conceptualmente.** Identificar versiones de configuraciones y comprobar su compatibilidad cuando cambien su estructura, significado o comportamiento. Permitir adaptación y migración controladas, conservar versiones anteriores y evitar cambios incorrectos en reglas activas. La versión de configuración se distingue de la versión del software.
+
+### Pendientes y límites de esta aprobación
+
+- Los puntos 902–925 son decisiones funcionales aprobadas conceptualmente; no significan que estén implementados ni que formen parte automáticamente del MVP.
+- Quedan pendientes los valores concretos, jerarquías completas, responsables, permisos, plazos, umbrales, procedimientos, criterios de excepción y mecanismos técnicos.
+- Los ejemplos numéricos y escenarios usados durante el análisis son ilustrativos y no constituyen límites, precios, planes ni condiciones comerciales aprobadas.
+- Los cambios y recuperaciones deben respetar condiciones vigentes y no modificar retroactivamente pedidos, pagos, liquidaciones ni acuerdos comerciales confirmados.
+- La configuración funcional se mantiene separada de credenciales, variables de entorno y parámetros técnicos de infraestructura. Los precios, comisiones y condiciones comerciales conservan sus procesos y políticas específicos.
