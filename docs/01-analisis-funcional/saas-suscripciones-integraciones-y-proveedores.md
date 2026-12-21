@@ -269,7 +269,7 @@ ROSLYNDER contempla una capa propia de integración de IA para desacoplar los as
 
 **755. Gestión de liquidaciones y pagos a vendedores.** ROSLYNDER deberá registrar los cobros relacionados con operaciones comerciales, las comisiones aplicables, los saldos pendientes, las liquidaciones y los pagos a vendedores. El seguimiento incluirá devoluciones y contracargos, con trazabilidad de importes, estados, movimientos y comprobantes. La elección del modelo de intermediación de pagos, así como sus implicaciones legales y operativas en Ecuador, queda expresamente pendiente de evaluación; este requisito no autoriza a asumir custodia o distribución de fondos ni selecciona una pasarela o proveedor.
 
-## Requisitos complementarios aprobados — punto 756–758 (2026-12-20; precisión incorporada 2026-12-21)
+### Detalle de los puntos 756–758 (2026-12-20; precisión incorporada 2026-12-21)
 
 **756. Gestión de facturación y documentos comerciales.** Generar, conservar y permitir consultar documentos relacionados con operaciones comerciales: comprobantes de pedidos, facturas, notas de crédito, comprobantes de pago, recibos de liquidaciones, documentos de suscripciones e historial de facturación. Cada documento deberá poder relacionarse con la operación correspondiente (por ejemplo, un pedido de $150), el cobro o pago, las comisiones y, cuando corresponda, la liquidación. Se distinguirá el comprobante interno de ROSLYNDER —que resume o acredita una operación dentro de la plataforma— de la factura electrónica tributaria exigible: el comprobante interno no la sustituye. Se diferenciará la facturación propia de ROSLYNDER (por sus servicios, como suscripciones o comisiones) de la facturación que corresponda emitir al vendedor por su venta. El diseño contemplará futuras integraciones con proveedores de facturación electrónica y los requisitos aplicables del SRI en Ecuador; no se selecciona proveedor ni se determina aquí la obligación tributaria particular de cada contribuyente.
 
@@ -290,7 +290,7 @@ ROSLYNDER contempla una capa propia de integración de IA para desacoplar los as
 
 **796. Comisiones.** Modelos fijos o porcentuales, pagador y reglas por categoría/servicio; historial y no retroactividad; distinguir comisión de pasarela e impuestos.
 
-**797. Liquidaciones a vendedores.** Controlar importes pendientes/netos, estados, comprobantes e historial; no asumir custodia o distribución de fondos sin definir el modelo.
+**797. Liquidaciones a vendedores.** Complementa el punto 755: controlar importes pendientes/netos, estados, comprobantes e historial, sin asumir custodia o distribución de fondos hasta definir y evaluar el modelo correspondiente.
 
 **798. Contracargos y disputas de pago.** Casos, motivos, evidencias, plazos del proveedor, notificaciones, resultados y ajustes auditables.
 
