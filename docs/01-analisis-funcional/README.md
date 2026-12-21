@@ -66,7 +66,7 @@ Se revisó el historial recuperable de conversaciones y la documentación existe
 
 - **701–703:** recuperados y aprobados conceptualmente; trazabilidad distribuida, auditoría protegida e historial de cambios comerciales. Destino temático: gobernanza, auditoría, riesgos y continuidad.
 - **704:** propuesto, pero sin confirmación explícita recuperada; no se registra como aprobado.
-- **705–755:** no se encontró contenido verificable en el historial disponible. Se mantiene una brecha documental y no se reconstruyen requisitos por inferencia.
+- **705–755:** se recuperó un fragmento sobre seudonimización, anonimización y uso de datos agregados para analítica comercial (apartado 38 de la cadena de conversación). Se incorporó al documento de seguridad y privacidad sin asignarle número de requisito, porque el fragmento no identifica su numeración original. El resto del tramo sigue pendiente de recuperación; no se reconstruyen requisitos por inferencia.
 - **756–758:** recuperados y aprobados conceptualmente; facturación/documentos comerciales, impuestos y obligaciones tributarias, y políticas comerciales versionadas. Destino temático: SaaS, suscripciones, costos e integraciones.
 - **759–792:** recuperados en el contexto de análisis funcional y aprobados conceptualmente; abarcan disputas, devoluciones, garantías, evidencias, comunicaciones, privacidad, cumplimiento, reputación, métricas, promociones, publicidad, facturación y métodos de pago.
 - **793:** gestión de proveedores de servicios de pago; propuesta sin aprobación explícita recuperada. Se mantiene pendiente.
