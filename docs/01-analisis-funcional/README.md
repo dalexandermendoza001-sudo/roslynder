@@ -65,7 +65,7 @@ Se amplió [Seguridad, privacidad y protección de datos](./seguridad-privacidad
 Se revisó el historial recuperable de conversaciones y la documentación existente. Se identificaron los siguientes tramos:
 
 - **701–703:** recuperados y aprobados conceptualmente; trazabilidad distribuida, auditoría protegida e historial de cambios comerciales. Destino temático: gobernanza, auditoría, riesgos y continuidad.
-- **704:** el PDF «Recuperación (1).pdf» contiene el marcador «Punto 704 aprobado», pero no incluye título ni descripción. Se registra como aprobado según esa evidencia, con contenido pendiente de recuperación; no se inventa su alcance.
+- **704. Gestión de conservación y retención de información:** recuperado directamente de la conversación y aprobado conceptualmente por el usuario el 2026-12-21. Establece períodos diferenciados por tipo de información (cuentas, pedidos, facturación, logs técnicos, auditorías y archivos temporales), sin fijar todavía duraciones; deberán definirse según la naturaleza de los datos, las necesidades comerciales y las obligaciones legales, respetando la LOPDP de Ecuador y los derechos de los titulares.
 - **705–754:** recuperados del PDF «Recuperación (1).pdf» (53 páginas) y aprobados conceptualmente. Destinos temáticos: 705–730, seguridad y privacidad; 731–750, infraestructura y arquitectura; 751–754, gobernanza e integridad comercial. El fragmento previamente localizado en el apartado 38 de la conversación corresponde al punto 705, «Gestión de anonimización y seudonimización de datos».
 - **755:** descripción recuperada, pero el PDF termina preguntando si se acepta el requisito y no contiene respuesta de aprobación. Se mantiene propuesto y pendiente de confirmación.
 - **756–758:** recuperados y aprobados conceptualmente; facturación/documentos comerciales, impuestos y obligaciones tributarias, y políticas comerciales versionadas. Destino temático: SaaS, suscripciones, costos e integraciones.
@@ -74,7 +74,7 @@ Se revisó el historial recuperable de conversaciones y la documentación existe
 - **794–897:** recuperados y aprobados conceptualmente; abarcan transacciones, conciliación, comisiones, liquidaciones, finanzas, estrategia, UX/UI, accesibilidad, arquitectura, datos, APIs y seguridad.
 - **898–900:** ya incorporados en el documento de seguridad: comunicaciones internas, notificaciones automatizadas y operaciones administrativas privilegiadas.
 
-**Criterio de documentación:** los requisitos aprobados son decisiones funcionales, no funcionalidades implementadas ni compromisos de MVP. El punto 704 tiene un marcador de aprobación, pero carece de título y descripción recuperados. Los puntos 755 y 793 siguen pendientes de aprobación. El contenido 705–754 está recuperado y documentado; el punto 729 cuenta con una confirmación explícita posterior en el PDF.
+**Criterio de documentación:** los requisitos aprobados son decisiones funcionales, no funcionalidades implementadas ni compromisos de MVP. El punto 704 está recuperado y aprobado conceptualmente; su contenido está documentado en el archivo de seguridad y privacidad. Los puntos 755 y 793 siguen pendientes de aprobación. El contenido 705–754 está recuperado y documentado; el punto 729 cuenta con una confirmación explícita posterior en el PDF.
 
 **Documentos temáticos relacionados:**
 - [Gobernanza, auditoría, riesgos y continuidad](./gobernanza-auditoria-riesgos-y-continuidad.md)
@@ -95,4 +95,4 @@ La revisión de esta sesión permite precisar el estado del tramo, pero no recon
 - **729. Gestión de vulnerabilidades y actualizaciones de seguridad:** aprobado conceptualmente. Aunque una página duplicada del PDF contiene la línea «Punto 727 aprobado», más adelante aparece la confirmación explícita «Queda aprobado conceptualmente el punto 729». Se conserva esta confirmación específica.
 - **705–754:** el contenido y la aprobación conceptual están documentados en los archivos temáticos correspondientes, según el PDF fuente.
 - **755:** la descripción está recuperada, pero no consta aprobación; permanece pendiente de confirmación.
-- **704:** solo se recuperó el marcador de aprobación, sin título ni descripción.
+- **704. Gestión de conservación y retención de información:** descripción recuperada de la conversación y aprobada conceptualmente por el usuario el 2026-12-21; ya incorporada en el documento temático de seguridad y privacidad. Los períodos concretos de conservación siguen pendientes de definición.
