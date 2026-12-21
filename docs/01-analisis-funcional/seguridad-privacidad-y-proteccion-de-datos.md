@@ -82,3 +82,24 @@ Definir clasificación y catálogo de datos, bases legales/finalidades, plazos d
 ## Estado y límites
 
 Los puntos 587–603 fueron aprobados conceptualmente por el usuario el 2026-12-19. No implican implementación, certificación de seguridad, selección de proveedores ni inclusión automática en el MVP.
+
+
+## Consolidación adicional — puntos 898–900 (2026-12-20)
+
+Los siguientes requisitos amplían la seguridad de las comunicaciones, las notificaciones automatizadas y las operaciones administrativas privilegiadas. Se incorporan al mismo documento para mantener un único punto de referencia funcional de seguridad.
+
+### 898. Seguridad de las comunicaciones internas entre usuarios
+
+Restringir cada conversación a sus participantes autorizados y comprobar la identidad, los permisos y la relación de cada usuario con el negocio, publicación o pedido asociado. Proteger el contenido y sus archivos adjuntos contra lectura, modificación o descarga por terceros no autorizados. Incorporar mecanismos para bloquear y denunciar usuarios, limitar spam y abuso, y permitir la revisión de reportes. Conservar evidencias relevantes para disputas conforme a reglas de acceso, finalidad y retención; cualquier acceso administrativo deberá estar limitado, justificado y auditado. Definir plazos de conservación y eliminación, y evaluar la compatibilidad entre cifrado de extremo a extremo, moderación, resolución de disputas y obligaciones legales antes de elegir una solución técnica.
+
+### 899. Seguridad de las notificaciones y mensajes automatizados
+
+Asegurar que las notificaciones sean generadas por servicios autorizados y dirigidas únicamente a destinatarios legítimos. Proteger plantillas, configuraciones, credenciales y enlaces; validar los destinos para evitar suplantación, redirecciones maliciosas y exposición de información privada. No incluir contraseñas, códigos de verificación, tokens ni datos financieros sensibles en mensajes o URL. Prevenir envíos duplicados, abuso de canales y campañas no autorizadas; registrar intentos, resultados y errores de entrega sin almacenar secretos. Diferenciar notificaciones operativas, de seguridad y comerciales, respetando las preferencias y reglas aplicables a cada categoría. Los enlaces a información privada deberán llevar al dominio oficial y exigir autenticación y autorización antes de mostrarla.
+
+### 900. Seguridad de las operaciones administrativas privilegiadas
+
+Proteger las operaciones de administradores y personal con privilegios elevados mediante permisos específicos, mínimo privilegio y separación de responsabilidades. Exigir autenticación reforzada o reautenticación según el riesgo; aplicar confirmaciones adicionales a cambios críticos; y registrar actor, fecha, recurso, motivo, valores anteriores y nuevos, resultado y autorizaciones relacionadas. Evitar que una cuenta amplíe por sí sola sus propios privilegios sin un proceso independiente autorizado. Restringir el acceso a datos personales, información financiera y controles técnicos según la función asignada; permitir revocar privilegios y sesiones; y revisar actividades administrativas anómalas. Los perfiles administrativos mencionados en el análisis son orientativos: la matriz definitiva de permisos y los flujos de doble aprobación quedan pendientes de diseño.
+
+## Decisiones y límites de esta consolidación
+
+Los puntos 898–900 fueron aprobados conceptualmente por el usuario el 2026-12-20. Complementan los requisitos anteriores de comunicaciones, notificaciones, panel administrativo, operaciones críticas, control de acceso y auditoría. No implican implementación, selección de proveedor, elección de cifrado de extremo a extremo, definición de plazos de conservación ni inclusión automática en el MVP.
