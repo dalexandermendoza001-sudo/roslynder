@@ -3,8 +3,8 @@
 **Proyecto:** ROSLYNDER  
 **Fase:** análisis funcional y definición tecnológica progresiva  
 **Estado:** requisitos aprobados conceptualmente por el usuario  
-**Fecha de consolidación:** 2026-12-20  
-**Puntos:** 660–700  
+**Fecha de consolidación:** 2026-12-21  
+**Puntos:** 660–700, 731–750 y 820–842  
 **Fuente:** decisiones confirmadas durante el análisis funcional de ROSLYNDER.  
 **Alcance:** requisitos y criterios de evolución. No representa funcionalidades implementadas, arquitectura técnica definitiva, contratación de proveedores ni compromisos de disponibilidad.
 
