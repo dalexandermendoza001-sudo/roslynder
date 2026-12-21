@@ -3,8 +3,8 @@
 **Proyecto:** ROSLYNDER  
 **Fase:** análisis funcional  
 **Estado:** requisitos aprobados conceptualmente  
-**Fecha de actualización:** 2026-12-20  
-**Puntos:** 587–603 y 898–900  
+**Fecha de actualización:** 2026-12-21  
+**Puntos:** 587–603, 705–730 y 843–897  
 **Fuente:** decisiones confirmadas por el usuario durante el análisis funcional.  
 **Alcance:** especificación funcional; no representa controles implementados ni certifica cumplimiento legal o técnico.
 
@@ -277,7 +277,7 @@ Este fragmento complementa los requisitos de privacidad, inventario/ciclo de vid
 - **726. Credenciales y secretos:** restringir acceso a contraseñas, tokens, claves API y secretos; no incorporarlos al código, repositorios, URLs, logs ni respuestas públicas. Administrar rotación, revocación y acceso según función.
 - **727. Cifrado de información:** proteger información durante transmisión y, según sensibilidad y riesgo, almacenamiento y respaldos; administrar claves de forma separada y restringida. Definir alcance y tecnologías durante diseño técnico.
 - **728. Certificados digitales y comunicaciones seguras:** utilizar HTTPS/TLS, supervisar vigencia y renovación de certificados y proteger la comunicación navegador-servidor y entre componentes. SSL es denominación histórica; el protocolo a contemplar es TLS.
-- **729. Vulnerabilidades y actualizaciones:** identificar vulnerabilidades en aplicación, framework, PHP, sistema operativo, kernel y servicios; priorizar, probar y aplicar parches, verificar correcciones y documentar.
+- **729. Vulnerabilidades y actualizaciones — aprobado conceptualmente:** identificar vulnerabilidades en aplicación, framework, PHP, sistema operativo, kernel y servicios; priorizar, probar y aplicar parches, verificar correcciones y documentar. El PDF contiene una confirmación explícita posterior de aprobación conceptual.
 - **730. Dependencias y componentes de terceros:** inventariar dependencias, versiones y procedencia; revisar vulnerabilidades, mantenimiento, licencias y compatibilidad; actualizar con pruebas y conservar trazabilidad.
 
 ### Pendientes transversales
