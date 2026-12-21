@@ -86,7 +86,7 @@ Se revisó el historial recuperable de conversaciones y la documentación existe
 - [Seguridad, privacidad y protección de datos](./seguridad-privacidad-y-proteccion-de-datos.md)
 
 
-## Actualización de recuperación — puntos 705–755 (2026-12-20)
+## Actualización de recuperación — puntos 704–755 (2026-12-21)
 
 La revisión de esta sesión permite precisar el estado del tramo, pero no reconstruirlo completo:
 
