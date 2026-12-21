@@ -218,3 +218,23 @@ Los puntos 898–900 fueron aprobados conceptualmente por el usuario el 2026-12-
 **897. Redes sociales.** Permisos mínimos, tokens protegidos, respuestas validadas, logs y desconexión; empezar con enlaces compartidos y evaluar integraciones profundas.
 
 Los puntos 843–897 fueron aprobados conceptualmente; no implican implementación, certificación, selección de proveedor ni inclusión automática en el MVP.
+
+
+## Fragmento recuperado de la conversación — seudonimización y anonimización (2026-12-20)
+
+**Estado de trazabilidad:** contenido recuperado por el usuario desde el apartado 38 de la cadena de conversación. Se incorpora como decisión/conocimiento funcional, pero no se le asigna todavía un número de requisito porque el fragmento no identifica el número original.
+
+La **seudonimización** sustituye identificadores directos por otros valores. La relación con la persona todavía puede reconstruirse mediante información adicional, que debe mantenerse separada y protegida.
+
+**Ejemplo comercial:** para analizar cuántos pedidos se realizan en Guayaquil durante cada mes, ROSLYNDER no necesita utilizar nombres, teléfonos ni correos de compradores. Las estadísticas pueden calcularse con información agregada o efectivamente anonimizada. Para estudiar patrones de comportamiento sin exponer directamente la identidad, se puede utilizar seudonimización con controles de acceso y protección de la información adicional que permitiría reidentificar a la persona.
+
+**Distinción importante:** los datos seudonimizados continúan siendo datos personales cuando existe posibilidad razonable de vincularlos con una persona mediante información adicional. Los datos anonimizados dejan de ser identificables solo cuando la anonimización es suficientemente irreversible en el contexto y no resulta razonablemente posible reidentificar a las personas. La agregación reduce exposición, pero también debe evaluarse el riesgo de identificación en grupos pequeños o combinaciones de atributos.
+
+**Criterios funcionales:**
+- Preferir estadísticas agregadas cuando el análisis no requiera registros individuales.
+- No incluir identificadores directos en informes o métricas si no son necesarios.
+- Mantener separada y restringida la información que vincula seudónimos con cuentas reales.
+- Limitar finalidad, acceso, conservación y exportación de datos seudonimizados.
+- Evaluar el riesgo de reidentificación antes de compartir conjuntos de datos.
+
+Este fragmento complementa los requisitos de privacidad, inventario/ciclo de vida de datos, analítica y seguridad. No representa una aprobación de herramientas concretas ni una implementación técnica.
