@@ -238,3 +238,48 @@ La **seudonimización** sustituye identificadores directos por otros valores. La
 - Evaluar el riesgo de reidentificación antes de compartir conjuntos de datos.
 
 Este fragmento complementa los requisitos de privacidad, inventario/ciclo de vida de datos, analítica y seguridad. No representa una aprobación de herramientas concretas ni una implementación técnica.
+
+
+## Consolidación funcional — puntos 705–730 (2026-12-21)
+
+**Fase:** análisis funcional. **Estado:** puntos 705–730 aprobados conceptualmente según el PDF fuente. **Alcance:** requisitos funcionales; no significa que estén implementados, que formen parte automáticamente del MVP ni que exista certificación de cumplimiento.  
+**Fuente: PDF «Recuperación (1).pdf», adjunto en esta conversación (53 páginas; puntos 705–755; archivo recibido el 2026-12-21). Se conserva la distinción entre aprobación conceptual y decisiones técnicas pendientes. Los puntos 728 y 729 aparecen repetidos parcialmente por la continuidad/duplicación de páginas del PDF y se consolidan una sola vez.**
+
+### Privacidad y protección de datos
+
+- **705. Anonimización y seudonimización:** utilizar datos anonimizados o agregados para estadísticas cuando no se necesite identificar personas; usar seudonimización para análisis cuando sea útil conservar una posibilidad de vinculación protegida. La seudonimización no equivale a anonimización y los datos seudonimizados siguen pudiendo ser datos personales.
+- **706. Derechos de los titulares:** permitir recibir, verificar, tramitar y responder solicitudes de acceso, rectificación/actualización, eliminación, oposición, portabilidad y suspensión, según corresponda legalmente. Antes de eliminar, comprobar obligaciones de conservación; eliminar una cuenta no implica borrar automáticamente registros comerciales, tributarios o de auditoría.
+- **707. Consentimiento y preferencias:** diferenciar tratamientos necesarios para prestar el servicio de los que requieren consentimiento u otra base jurídica; registrar finalidad, versión y fecha; permitir retirar consentimiento cuando corresponda. La aceptación de términos no equivale a consentir publicidad.
+- **708. Privacidad desde el diseño:** incorporar minimización de datos, acceso limitado, protección en almacenamiento y transmisión, separación entre información pública y privada, exclusión de datos personales de logs y evaluación de riesgos desde el diseño de cada módulo.
+- **709. Evaluaciones de impacto (EIPD):** evaluar tratamientos que puedan representar riesgos elevados para derechos y libertades; considerar datos, finalidades, accesos, consecuencias, medidas y alternativas. La obligatoriedad se determinará conforme a la normativa ecuatoriana.
+- **710. Incidentes y brechas de datos personales:** detectar, contener, evaluar, documentar, corregir y notificar a autoridades y titulares cuando corresponda; incorporar los plazos legales aplicables sin esperar necesariamente al cierre de la investigación.
+
+### Clasificación, identidades y autorización
+
+- **711. Clasificación de información:** distinguir información pública, interna, confidencial y restringida para determinar acceso y protección. Ejemplos: publicaciones públicas; configuraciones internas; datos personales/pedidos privados; contraseñas, tokens y secretos. Las contraseñas se almacenan mediante hash seguro, nunca legibles.
+- **712. Control de acceso RBAC:** definir roles y permisos diferenciados para administrador, vendedor y comprador; una cuenta puede tener más de un rol. El rol expresa responsabilidades, el permiso una acción y el alcance los recursos sobre los que puede actuar. En Laravel se contemplan Policies, Gates y middleware.
+- **713. Permisos por establecimiento y sucursal:** delimitar propietario, administrador, encargado y personal autorizado por negocio/sucursal. Un encargado de Quito no accede a operaciones privadas de Guayaquil salvo autorización. Laravel valida permisos en servidor; ocultar controles en React no es suficiente.
+- **714. Ciclo de vida de permisos:** permitir asignar, modificar, suspender, caducar y revocar permisos, conservando historial. La revocación debe afectar sesiones o credenciales cuando corresponda, no limitarse a retirar una fila de permisos.
+- **715. Invitaciones y delegación:** invitar por correo, indicar establecimiento/sucursal y permisos, aceptar/rechazar, caducar o cancelar invitaciones y registrar quién invita. Si el invitado no tiene cuenta, podrá registrarse y verificarla antes de aceptar. La delegación no transfiere la propiedad.
+- **716. Autenticación reforzada:** contemplar MFA, códigos adicionales, aplicaciones autenticadoras y reautenticación para operaciones sensibles, cambios de credenciales y administradores. La exigencia será proporcional al riesgo; obligatoriedad y métodos quedan por definir.
+- **717. Sesiones y dispositivos:** identificar sesiones, fecha/hora y datos básicos de dispositivo/navegador; permitir cierre individual o global, expiración por inactividad, revocación ante cambios de seguridad y detección de accesos inusuales. Recopilar solo lo necesario.
+- **718. Detección de actividad sospechosa:** vigilar intentos fallidos, accesos inusuales, cambios de credenciales, modificaciones repetidas de permisos, intentos de acceso ajeno, automatizaciones y operaciones que requieran revisión. Ubicación distinta o anomalía aislada no prueba un ataque; aplicar medidas proporcionales.
+- **719. Protección contra bots:** detectar automatización abusiva, creación masiva de cuentas, spam, manipulación de estadísticas/clics y operaciones automatizadas perjudiciales; aplicar controles proporcionales y distinguir automatizaciones legítimas.
+- **720. Rate limiting:** limitar solicitudes por cuenta, IP, sesión, endpoint u otros criterios pertinentes para frenar abuso, fuerza bruta y sobrecarga. Definir umbrales y excepciones por riesgo; evitar bloqueos indiscriminados de usuarios legítimos.
+
+### Protección de aplicación e infraestructura
+
+- **721. Protección DoS/DDoS:** contemplar detección y mitigación de tráfico anormal, límites, filtrado y protección de funciones críticas; evaluar capacidades del proveedor de infraestructura y planes de respuesta.
+- **722. Firewall de aplicaciones web (WAF):** evaluar un WAF para filtrar solicitudes maliciosas y reglas de protección web; ajustar reglas, registrar eventos relevantes y evitar que falsos positivos bloqueen operaciones legítimas.
+- **723. Protección contra inyecciones:** validar entradas y consultas en servidor, utilizar consultas parametrizadas y controles adecuados para impedir SQL injection y otras inyecciones; no confiar en validaciones del navegador.
+- **724. Protección CSRF:** proteger operaciones autenticadas contra solicitudes falsificadas, usando mecanismos adecuados al tipo de sesión/API, validación de origen y tokens cuando correspondan.
+- **725. Protección contra secuestro de sesión:** proteger identificadores de sesión, cookies y tokens; usar atributos y transporte seguros, renovar identificadores cuando corresponda, evitar exposición y permitir revocación.
+- **726. Credenciales y secretos:** restringir acceso a contraseñas, tokens, claves API y secretos; no incorporarlos al código, repositorios, URLs, logs ni respuestas públicas. Administrar rotación, revocación y acceso según función.
+- **727. Cifrado de información:** proteger información durante transmisión y, según sensibilidad y riesgo, almacenamiento y respaldos; administrar claves de forma separada y restringida. Definir alcance y tecnologías durante diseño técnico.
+- **728. Certificados digitales y comunicaciones seguras:** utilizar HTTPS/TLS, supervisar vigencia y renovación de certificados y proteger la comunicación navegador-servidor y entre componentes. SSL es denominación histórica; el protocolo a contemplar es TLS.
+- **729. Vulnerabilidades y actualizaciones:** identificar vulnerabilidades en aplicación, framework, PHP, sistema operativo, kernel y servicios; priorizar, probar y aplicar parches, verificar correcciones y documentar.
+- **730. Dependencias y componentes de terceros:** inventariar dependencias, versiones y procedencia; revisar vulnerabilidades, mantenimiento, licencias y compatibilidad; actualizar con pruebas y conservar trazabilidad.
+
+### Pendientes transversales
+
+Definir clasificación y catálogo de datos, bases jurídicas y finalidades, conservación, métodos y obligatoriedad de MFA, tiempos de sesión, umbrales de rate limiting, reglas WAF, herramientas, responsables, criterios de aceptación y procedimientos de respuesta. Validar las obligaciones legales con asesoría competente en Ecuador. Estos requisitos no equivalen a una implementación ni a un dictamen legal.
