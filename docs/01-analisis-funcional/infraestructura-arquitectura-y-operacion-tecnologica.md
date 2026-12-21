@@ -168,3 +168,42 @@ GitHub es la fuente principal de los archivos técnicos del proyecto. Notion con
 **842. API y backend.** Endpoints, HTTP, validación, autenticación/autorización, respuestas, errores, versionado y rate limiting; Laravel valida propiedad y permisos.
 
 Aprobados conceptualmente; herramientas, métricas, estructura física y arquitectura detallada quedan para fases posteriores.
+
+
+## Consolidación funcional — puntos 731–750 (2026-12-21)
+
+**Fase:** análisis funcional y arquitectura progresiva. **Estado:** puntos 731–750 aprobados conceptualmente según el PDF fuente. **Alcance:** requisitos y criterios de evolución; no implican contratar proveedores, adoptar productos ni implementar arquitectura distribuida en el MVP.  
+**Fuente: PDF «Recuperación (1).pdf», adjunto en esta conversación (53 páginas; puntos 705–755; archivo recibido el 2026-12-21). Se conserva la distinción entre aprobación conceptual y decisiones técnicas pendientes. Los puntos 728 y 729 aparecen repetidos parcialmente por la continuidad/duplicación de páginas del PDF y se consolidan una sola vez.**
+
+### Cadena de suministro, secretos y operación
+
+- **731. Cadena de suministro de software:** controlar procedencia e integridad de código, paquetes, dependencias, herramientas de construcción y releases; restringir accesos y revisar riesgos introducidos por terceros.
+- **732. Secretos y variables de entorno:** separar credenciales, tokens y claves del código; utilizar variables/configuración protegida, limitar acceso, rotar y revocar secretos, y evitar filtrarlos en Git, logs o errores.
+- **733. Configuraciones por ambiente:** separar desarrollo, pruebas, preproducción y producción; mantener configuraciones y credenciales independientes y evitar usar datos reales en entornos no productivos salvo autorización y protección apropiadas.
+- **734. Cambios en producción:** controlar cambios mediante revisión, autorización, pruebas, respaldo cuando corresponda, registro de versión y plan de reversión; verificar el resultado después del despliegue.
+- **735. Continuidad operativa:** identificar funciones críticas, dependencias, responsables y procedimientos para mantener o recuperar el servicio ante fallos; comunicar limitaciones y evitar operaciones inconsistentes.
+- **736. Recuperación ante desastres (DR):** disponer de procedimientos para restaurar aplicación, datos e infraestructura tras pérdida o indisponibilidad grave; definir prioridades, dependencias, respaldos y validaciones.
+- **737. Pruebas periódicas de recuperación:** probar restauración y recuperación, comprobar integridad, registrar resultados, tiempos, fallos y acciones correctivas; un respaldo no se considera confiable sin pruebas.
+- **738. Proveedores tecnológicos:** identificar proveedores críticos, servicios, dependencias, disponibilidad, seguridad, soporte, condiciones, alternativas y riesgos de salida; controlar fallos externos y evitar duplicar o perder operaciones.
+- **739. Costos de infraestructura (FinOps):** registrar y supervisar costos de cómputo, almacenamiento, tráfico, servicios y proveedores; asignar costos cuando sea posible, detectar variaciones y evaluar costo frente a uso y necesidad. Presupuestos y límites quedan pendientes.
+- **740. Capacidad y escalabilidad:** medir uso y crecimiento de recursos, identificar cuellos de botella y planificar capacidad de aplicación, base de datos, almacenamiento y red antes de ampliar infraestructura.
+
+### Escalabilidad y arquitectura
+
+- **741. Elasticidad de recursos:** contemplar aumentar o reducir recursos según demanda cuando la infraestructura y el costo lo justifiquen; establecer límites, métricas y controles para evitar crecimiento inesperado de costos.
+- **742. Alta disponibilidad:** evaluar redundancia y eliminación de puntos únicos de fallo para servicios críticos; diseñar según impacto, capacidad operativa y presupuesto. No se fija una arquitectura HA ni porcentaje de disponibilidad definitivo.
+- **743. Balanceo de carga:** contemplar distribuir solicitudes entre instancias cuando exista más de una; considerar salud de instancias, sesiones, persistencia, capacidad y fallos. No es requisito de despliegue inmediato.
+- **744. Arquitectura distribuida:** reconocer la posibilidad de separar componentes/servicios cuando escala, autonomía o necesidades operativas lo justifiquen; no adoptar microservicios prematuramente. La etapa inicial se mantiene como monolito modular.
+- **745. Comunicación entre servicios (API y mensajería):** utilizar APIs para solicitudes que requieren respuesta inmediata y mensajería para tareas que pueden procesarse en segundo plano; considerar pedidos, inventario, notificaciones e integraciones futuras.
+- **746. Eventos del sistema:** representar acontecimientos relevantes (por ejemplo, UsuarioRegistrado, PedidoCreado, InventarioActualizado o PagoAprobado) para que módulos reaccionen sin acoplar todos sus detalles. Comenzar con eventos internos de Laravel y evolucionar si se justifica.
+- **747. Consistencia entre módulos:** mantener coherencia entre pedidos, inventario, pagos y seguimiento; distinguir operaciones que requieren consistencia inmediata de aquellas que admiten consistencia eventual. Para operaciones críticas, contemplar transacciones, reintentos seguros, detección de duplicados y conciliación.
+- **748. Idempotencia:** repetir una solicitud no debe duplicar efectos. Utilizar identificadores únicos de operación y devolver el resultado previamente procesado en reintentos; aplicarlo a pedidos, reservas, pagos, reembolsos y cancelaciones.
+- **749. Concurrencia:** controlar operaciones simultáneas sobre recursos compartidos para evitar, por ejemplo, vender o reservar dos veces la última unidad. Considerar transacciones, bloqueos de registros, versiones, validación de existencias y restricciones de integridad.
+- **750. Transacciones distribuidas:** contemplar coordinación y acciones compensatorias (por ejemplo, patrón Saga) para operaciones que involucren servicios independientes. Decisión expresa para la primera etapa: utilizar transacciones normales de MySQL dentro del monolito modular; Saga queda para una futura arquitectura distribuida.
+
+### Decisiones y límites
+
+- La arquitectura inicial continúa siendo un **monolito modular Laravel con MySQL/MariaDB**, integrado con React mediante API, según las decisiones arquitectónicas previas del proyecto.
+- No se aprueban aquí microservicios, balanceadores, alta disponibilidad, autoescalado, proveedores, herramientas, presupuestos ni objetivos cuantitativos.
+- RTO, RPO, disponibilidad, capacidad, límites de gasto, métricas y criterios de separación de servicios requieren análisis posterior.
+- Los eventos internos, APIs y mensajería se aplicarán de forma gradual; no deben introducir complejidad distribuida antes de que exista una necesidad demostrable.
