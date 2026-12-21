@@ -162,3 +162,18 @@ Los puntos 951–976 amplían los procesos ya documentados de denuncia, investig
 ### Alcance y pendientes (977–1000)
 
 Los puntos 977–1000 fueron aprobados conceptualmente por el usuario el 2026-12-21. Son requisitos funcionales: no significan que estén implementados ni que formen parte automáticamente del MVP. Quedan pendientes los canales y plazos de notificación, constancias y reintentos, mecanismos de verificación de contactos y representación, permisos y accesos limitados, reglas de continuidad, criterios de evidencia y responsabilidad, procedimientos de recuperación, niveles de gravedad, conservación y retención, mecanismos técnicos y validación jurídica conforme a la normativa aplicable, incluida la LOPDP. El cierre de una investigación no extingue por sí mismo obligaciones comerciales ni autoriza eliminar el expediente.
+
+### Seguimiento posterior al cierre y evaluación de reincidencia (1001–1002)
+
+- **1001. Gestión de seguimiento posterior al cierre de investigaciones — aprobado conceptualmente.** Mantener seguimiento de las medidas y compromisos derivados de una investigación después de cerrar el expediente. Identificar medidas, responsables, fechas y resultados esperados; registrar estados de cumplimiento y evidencias; detectar nuevos incidentes relacionados; permitir una reapertura justificada cuando aparezcan hechos o evidencias relevantes; y conservar el historial original sin alterarlo. Quedan pendientes los plazos, responsables, criterios de seguimiento y condiciones concretas de reapertura.
+- **1002. Gestión de evaluación de reincidencia en incumplimientos — aprobado conceptualmente.** Consultar antecedentes confirmados y distinguir reincidencia real de denuncias no comprobadas; valorar similitud y gravedad de los hechos, cumplimiento de medidas correctivas y contexto; excluir del cómputo las denuncias no confirmadas; registrar los fundamentos de la evaluación; permitir aclaraciones y nuevas evidencias; y evitar sanciones automáticas. Quedan pendientes los períodos de consulta, criterios de similitud/gravedad y la influencia que tendrá la reincidencia en decisiones posteriores.
+
+### Brecha de recuperación documental (1003–1025)
+
+Los puntos **1003–1025** constan como aprobados conceptualmente durante la conversación de análisis funcional del 2026-12-21, pero no se ha recuperado en esta actualización su título ni su descripción individual. Se conserva el estado de aprobación informado, sin reconstruir su contenido por inferencia. Su documentación detallada queda pendiente de recuperar desde la conversación original.
+
+### Gestión de excepciones disciplinarias (1026)
+
+- **1026. Gestión de registro y justificación de excepciones disciplinarias — aprobado conceptualmente.** Toda excepción autorizada a una política o procedimiento disciplinario deberá quedar documentada y ser revisable. Registrar un identificador único, la política o procedimiento afectado, motivos y circunstancias, solicitante y persona autorizadora, fechas de vigencia y alcance, evidencias y revisión/auditoría posterior. Detectar excepciones repetidas que puedan revelar una política poco adecuada o un fallo de procedimiento, sin asumir que toda excepción constituye una irregularidad. Quedan pendientes los formatos, campos obligatorios, niveles de autorización y criterios de auditoría.
+
+**Alcance y estado:** los puntos 1001, 1002 y 1026 son requisitos funcionales aprobados conceptualmente por el usuario el 2026-12-21; no implican implementación ni inclusión automática en el MVP. El tramo 1003–1025 requiere recuperación documental detallada. Los plazos, criterios, responsables, formatos y mecanismos concretos permanecen pendientes de análisis y diseño.
