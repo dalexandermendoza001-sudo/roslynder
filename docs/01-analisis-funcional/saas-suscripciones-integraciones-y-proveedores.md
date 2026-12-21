@@ -263,3 +263,12 @@ Este documento registra decisiones funcionales y criterios aprobados; no sustitu
 ## 9. Relación con asistentes y servicios de inteligencia artificial (puntos 261–269)
 
 ROSLYNDER contempla una capa propia de integración de IA para desacoplar los asistentes de proveedores concretos, permitir comparar modelos y controlar consumo, presupuestos y créditos por perfil. La misma cuenta podrá consultar un resumen consolidado de perfiles autorizados, sin mezclar saldos ni gastos. Los créditos incluidos y los paquetes comprados se gestionarán por separado; se controlarán duplicados, conciliación de consumos, privacidad y condiciones de los proveedores. La especificación funcional completa de soporte y asistentes de IA se encuentra en [soporte-atencion-y-asistentes-ia.md](./soporte-atencion-y-asistentes-ia.md). La aprobación de estas capacidades no implica seleccionar proveedor ni incorporarlas todas al MVP.
+
+
+## Requisitos complementarios aprobados — puntos 756–758 (2026-12-20)
+
+**756. Facturación y documentos comerciales.** Gestionar documentos internos, comprobantes, facturas, notas de crédito y anulaciones; distinguir la facturación de ROSLYNDER de la de cada vendedor y preparar una integración futura con facturación electrónica del SRI.
+
+**757. Impuestos y obligaciones tributarias.** Mantener reglas tributarias configurables y vigentes por fecha para impuestos, descuentos, comisiones y documentos fiscales, de acuerdo con las obligaciones aplicables en Ecuador. Las tarifas no deben quedar fijadas permanentemente en código.
+
+**758. Políticas comerciales versionadas.** Mantener políticas y condiciones documentadas, fechadas, versionadas y consultables, vinculadas a su período de vigencia.
