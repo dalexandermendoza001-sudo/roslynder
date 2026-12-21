@@ -117,3 +117,54 @@ Establecer criterios para que ROSLYNDER pueda evolucionar, desplegarse, supervis
 Los puntos 660–700 fueron aprobados conceptualmente por el usuario el 2026-12-20. La aprobación establece requisitos y criterios de análisis; no confirma implementación, selección de herramientas, contratación de servicios, infraestructura redundante inicial, escalamiento automático, metas cuantitativas, SLA, SLO, RTO o RPO definitivos, ni inclusión automática en el MVP.
 
 GitHub es la fuente principal de los archivos técnicos del proyecto. Notion conserva la copia de consulta y memoria compartida. Las decisiones sobre proveedores, costos, configuración y arquitectura definitiva se tomarán cuando exista información técnica y económica suficiente.
+
+
+## Consolidación funcional — puntos 820–842 (2026-12-20)
+
+**820. UX.** Diseñar y evaluar recorridos, búsqueda, pedidos e interfaces; simplificar tareas, probar dispositivos y recoger feedback.
+
+**821. UI.** Mantener componentes, estilos, formularios, menús, mensajes y patrones consistentes y reutilizables.
+
+**822. Accesibilidad.** Teclado, textos alternativos, contraste, etiquetas, lectores de pantalla y referencia WCAG 2.2 AA.
+
+**823. Responsive design.** Adaptar navegación, tarjetas, tablas e imágenes a móvil/tableta/escritorio, priorizando Mobile First.
+
+**824. Rendimiento.** Optimizar carga, imágenes, consultas, caché y recursos; medir cuellos de botella y probar demanda.
+
+**825. Escalabilidad.** Arquitectura ampliable; monolito modular inicial y separación de servicios solo cuando se justifique.
+
+**826. Disponibilidad y continuidad.** Monitoreo, respaldos y recuperación; definir y probar RPO/RTO antes de fijar objetivos.
+
+**827. Observabilidad.** Logs, métricas, trazas, tiempos, CPU, memoria, DB e integraciones, con alertas.
+
+**828. Calidad del software.** Criterios verificables, pruebas, atributos de calidad, defectos y evidencias.
+
+**829. Testing.** Pruebas unitarias, integración, E2E, permisos, seguridad y rendimiento; resultados y regresión.
+
+**830. Mantenimiento.** Correctivo, preventivo, adaptativo y perfectivo; actualización de dependencias y documentación.
+
+**831. Configuración.** Separar ambientes y proteger variables, secretos y configuraciones reproducibles.
+
+**832. Despliegue.** Versiones, pruebas, migraciones, autorizaciones, verificación y rollback.
+
+**833. Documentación técnica.** Arquitectura, componentes, datos, APIs, dependencias, despliegue y decisiones versionadas.
+
+**834. Control de versiones.** Git, commits, ramas, PR e historial para colaboración y recuperación.
+
+**835. DevSecOps.** Incorporar riesgos, revisión, dependencias, secretos y pruebas durante todo el ciclo.
+
+**836. Infraestructura.** Servidores, dominios, certificados, redes, aplicación, DB, almacenamiento, seguridad, recursos y costos.
+
+**837. Almacenamiento.** Separar DB estructurada y archivos; controlar metadatos, permisos, formatos, deduplicación, retención y respaldos.
+
+**838. Integraciones.** APIs, pagos, correo, almacenamiento y facturación futura; proteger credenciales, validar respuestas y registrar errores.
+
+**839. Arquitectura.** Modularidad; dirección inicial React → API → Laravel → MySQL/MariaDB y servicios externos, sin microservicios prematuros.
+
+**840. Modelado de datos.** Entidades, atributos, relaciones, claves e integridad en modelos conceptual, lógico y físico.
+
+**841. Diseño de base de datos.** Tablas, columnas, tipos, PK/FK, restricciones, índices, migraciones y documentación.
+
+**842. API y backend.** Endpoints, HTTP, validación, autenticación/autorización, respuestas, errores, versionado y rate limiting; Laravel valida propiedad y permisos.
+
+Aprobados conceptualmente; herramientas, métricas, estructura física y arquitectura detallada quedan para fases posteriores.
