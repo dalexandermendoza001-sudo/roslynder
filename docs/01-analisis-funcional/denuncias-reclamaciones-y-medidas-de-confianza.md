@@ -86,3 +86,47 @@ Estas reglas definen el funcionamiento de ROSLYNDER; no sustituyen procedimiento
 - La ampliación a interacción social general queda como posibilidad futura, no como funcionalidad aprobada para la primera fase.
 - Las reglas de moderación no deben utilizarse para suprimir críticas legítimas por ser negativas. El contenido se evalúa por su relación con el propósito comercial y por infracciones concretas, no por favorecer o perjudicar a un negocio o postura.
 - Quedan pendientes categorías detalladas, criterios de revisión, plazos, responsables, apelaciones, medidas y herramientas de moderación. Los puntos son requisitos funcionales aprobados conceptualmente; no implican implementación ni inclusión automática en el MVP.
+
+
+## Consolidación funcional — puntos 951–976 (2026-12-21)
+
+**Fase:** análisis funcional. **Estado:** todos los puntos 951–976 aprobados conceptualmente por el usuario durante la conversación del 2026-12-21. **Fuente:** conversación de análisis funcional ROSLYNDER del 2026-12-21. Son requisitos funcionales; no implican implementación ni inclusión automática en el MVP.
+
+### Resolución, reincidencia y prevención del abuso (951–958)
+
+- **951. Gestión de resolución y comunicación de denuncias — aprobado conceptualmente.** Resolver cada expediente con una conclusión fundamentada y comunicar a las partes la información que les corresponda, preservando datos confidenciales y registrando resultado, motivos y fecha.
+- **952. Gestión de cumplimiento de medidas correctivas derivadas de denuncias — aprobado conceptualmente.** Dar seguimiento a las acciones correctivas, sus responsables, plazos, evidencias y verificación de cumplimiento; registrar incumplimientos y evitar considerar una medida cumplida sin comprobación.
+- **953. Gestión de reincidencia en publicaciones denunciadas — aprobado conceptualmente.** Relacionar publicaciones nuevas, modificadas o republicadas con incidencias anteriores; diferenciar reincidencia confirmada de denuncias repetidas o no comprobadas y evaluar gravedad, frecuencia y antecedentes sin sanción automática.
+- **954. Gestión de reincidencia en comentarios denunciados — aprobado conceptualmente.** Relacionar comentarios con infracciones confirmadas previas, distinguir repetición real de denuncias no probadas y valorar gravedad/frecuencia sin asumir culpabilidad por similitud.
+- **955. Gestión de reincidencia en denuncias abusivas — aprobado conceptualmente.** Identificar patrones de denuncias deliberadamente falsas o malintencionadas, distinguiéndolos de denuncias legítimas no confirmadas. No considerar abuso solo por falta de comprobación; conservar evidencia y permitir revisión.
+- **956. Gestión de denuncias coordinadas entre múltiples cuentas — aprobado conceptualmente.** Examinar patrones de coordinación sin confundirlos con denuncias independientes legítimas. La coincidencia temporal o temática no prueba coordinación ni culpabilidad.
+- **957. Gestión de conflictos de interés en denuncias — aprobado conceptualmente.** Considerar posibles intereses comerciales, represalias o competencia desleal; evaluar evidencia objetivamente y habilitar revisión independiente cuando corresponda.
+- **958. Gestión de protección frente a represalias por denuncias — aprobado conceptualmente.** Proteger a quienes denuncian de buena fe frente a intimidación, acoso o perjuicios; permitir denunciar represalias e investigarlas de forma independiente.
+
+### Privacidad, expedientes y evidencias (959–970)
+
+- **959. Gestión de privacidad de denunciantes y denunciados — aprobado conceptualmente.** Limitar el tratamiento y divulgación de datos a lo necesario, proteger identidades y evidencias, registrar accesos y conservar/eliminar información según política y obligaciones legales, incluida la LOPDP.
+- **960. Gestión de acceso y consulta de expedientes de denuncias — aprobado conceptualmente.** Restringir la consulta a personal autorizado según función y necesidad; auditar consultas, descargas y modificaciones, y revisar permisos ante cambios de responsabilidades.
+- **961. Gestión de integridad y conservación de evidencias de denuncias — aprobado conceptualmente.** Preservar originales, procedencia, fecha de recepción, relación con el expediente y controles que permitan detectar alteraciones; definir formatos y retención posteriormente.
+- **962. Gestión de cadena de custodia de evidencias — aprobado conceptualmente.** Registrar recepción, responsables, consultas, transferencias y copias autorizadas, manteniendo una secuencia verificable desde la incorporación hasta la disposición autorizada.
+- **963. Gestión de evidencias insuficientes o contradictorias — aprobado conceptualmente.** Contrastar pruebas, solicitar aclaraciones y distinguir hechos, indicios y afirmaciones; permitir una conclusión inconclusa cuando no exista evidencia suficiente, sin sancionar por suposición.
+- **964. Gestión de evidencias digitales manipuladas o falsificadas — aprobado conceptualmente.** Revisar indicios de alteración, diferenciar edición legítima de manipulación engañosa y evaluar por separado el hecho denunciado y el posible uso fraudulento de evidencia.
+- **965. Gestión de evidencias obtenidas mediante medios no autorizados — aprobado conceptualmente.** Evaluar la procedencia y el método de obtención, proteger derechos y privacidad de terceros, y documentar la decisión sobre admisión, limitación o exclusión conforme a revisión legal.
+- **966. Gestión de evidencias aportadas por terceros — aprobado conceptualmente.** Registrar aportante, relación con el caso, relevancia, procedencia y tratamiento de datos personales; valorar la información sin asumir que una afirmación de tercero demuestra los hechos.
+- **967. Gestión de testimonios de compradores y vendedores — aprobado conceptualmente.** Registrar declaraciones de participantes, distinguir experiencia directa e indirecta y contrastarlas con pedidos, conversaciones y otras evidencias, conservando su historial.
+- **968. Gestión de contradicciones entre testimonios — aprobado conceptualmente.** Documentar versiones y diferencias, solicitar aclaraciones y contrastar las declaraciones sin favorecer automáticamente a una parte ni tratar toda diferencia como contradicción sustancial.
+- **969. Gestión de solicitudes de información adicional durante investigaciones — aprobado conceptualmente.** Solicitar datos pertinentes a quien pueda aportarlos, registrar solicitud y respuesta, minimizar datos personales y evaluar la falta de respuesta sin perjudicar automáticamente a una parte.
+- **970. Gestión de plazos y vencimientos de investigaciones — aprobado conceptualmente.** Controlar fechas de apertura, solicitudes, vencimientos, demoras y prórrogas justificadas; evitar cierres automáticos injustos y notificar retrasos a responsables.
+
+### Responsables, supervisión e imparcialidad (971–976)
+
+- **971. Gestión de asignación de responsables de investigación — aprobado conceptualmente.** Asignar expedientes según función, permisos, especialidad y carga de trabajo; evitar conflictos de interés y registrar asignaciones y transferencias.
+- **972. Gestión de supervisión de investigaciones — aprobado conceptualmente.** Supervisar avance, atrasos y cumplimiento del procedimiento; registrar observaciones y correcciones sin alterar evidencias ni sustituir arbitrariamente la independencia del investigador.
+- **973. Gestión de sustitución de responsables de investigación — aprobado conceptualmente.** Permitir sustituciones justificadas por ausencia, incapacidad o conflicto; transferir expediente y evidencias de forma segura, conservando las actuaciones previas y su trazabilidad.
+- **974. Gestión de independencia e imparcialidad de los investigadores — aprobado conceptualmente.** Identificar y declarar conflictos, evitar favoritismos o presiones y habilitar sustitución o revisión independiente con registro de las decisiones.
+- **975. Gestión de control de calidad de las investigaciones — aprobado conceptualmente.** Comprobar integridad del expediente, evaluación de evidencias, respeto de derechos, documentación y cumplimiento de requisitos mínimos antes del cierre.
+- **976. Gestión de revisión de resoluciones antes de su comunicación — aprobado conceptualmente.** Revisar fundamentación, correspondencia entre conclusiones y evidencias, proporcionalidad y conflictos de interés; registrar la revisión y solicitar correcciones cuando proceda.
+
+### Alcance y pendientes
+
+Los puntos 951–976 amplían los procesos ya documentados de denuncia, investigación, evidencias, medidas y apelaciones. No se consideran aprobados por ello plazos concretos, matrices de gravedad, perfiles de personal, algoritmos de detección, criterios probatorios, formatos, retención, herramientas ni procedimientos técnicos. Estos elementos quedan pendientes de análisis, diseño y, cuando corresponda, validación jurídica. Una denuncia, coincidencia entre cuentas o indicio aislado no determina por sí solo culpabilidad.
