@@ -103,3 +103,118 @@ Proteger las operaciones de administradores y personal con privilegios elevados 
 ## Decisiones y límites de esta consolidación
 
 Los puntos 898–900 fueron aprobados conceptualmente por el usuario el 2026-12-20. Complementan los requisitos anteriores de comunicaciones, notificaciones, panel administrativo, operaciones críticas, control de acceso y auditoría. No implican implementación, selección de proveedor, elección de cifrado de extremo a extremo, definición de plazos de conservación ni inclusión automática en el MVP.
+
+
+## Consolidación funcional — puntos 843–897 (2026-12-20)
+
+**843. Autenticación y autorización.** Identidad, sesiones, recuperación, roles, permisos, propiedad de recursos, bloqueos y revocación; Laravel autoriza en servidor.
+
+**844. Cifrado y protección de datos.** TLS, cifrado de datos confidenciales según riesgo, hash de contraseñas y protección de claves, tokens y respaldos.
+
+**845. Auditoría y trazabilidad.** Registrar acciones, responsables, fechas, recursos, cambios, pedidos, pagos y permisos; preservar historial sin secretos en logs.
+
+**846. Control de acceso.** Permisos CRUD y alcance por cuenta, negocio y sucursal; mínimo privilegio y revocación.
+
+**847. Seguridad web.** Prevenir SQLi, CSRF, XSS, fallos de sesión, archivos peligrosos y validación insuficiente; pruebas alineadas con OWASP.
+
+**848. Seguridad de infraestructura/redes.** Firewall, puertos, certificados, redes, accesos administrativos, parches, tráfico y acceso remoto.
+
+**849. Protección contra ataques.** Prevenir, detectar y responder a fuerza bruta, DDoS y amenazas; alertas y controles proporcionales.
+
+**850. Seguridad de cuentas.** Contraseñas, intentos, bloqueos, recuperación, sesiones, notificaciones, MFA y revocación.
+
+**851. Seguridad comercial.** Validar identidad, permisos, propiedad, precios, cantidades, inventario, pedidos, comisiones y pagos; idempotencia y auditoría.
+
+**852. Seguridad de archivos.** Validar formato real, tamaño y contenido; analizar, impedir ejecución, restringir descargas y registrar accesos.
+
+**853. Seguridad de sesiones.** Identificadores, renovación, expiración, cierre remoto y revocación al cambiar contraseña; alertar nuevos dispositivos y permitir revisar/cerrar sesiones.
+
+**854. Conexiones seguras.** Proteger React–Laravel–DB y proveedores con HTTPS/TLS, certificados y secretos; no exponer credenciales ni información interna.
+
+**855. Contraseñas y credenciales.** Hash robusto como Argon2id, recuperación segura, OTP cuando proceda, secretos protegidos y MFA administrativo según riesgo.
+
+**856. Seguridad de base de datos.** Conexiones y permisos mínimos, no exponer DB públicamente, consultas parametrizadas, respaldos y aislamiento por negocio.
+
+**857. Copias y recuperación.** Copias independientes protegidas, retención y pruebas de restauración e integridad.
+
+**858. Integraciones externas.** Evaluar proveedores, permisos mínimos, secretos, validación de datos/firmas, idempotencia y registros.
+
+**859. Panel administrativo.** MFA según riesgo, permisos diferenciados, confirmaciones, auditoría y control de cambios críticos.
+
+**860. Operaciones críticas.** Reautenticación, permisos específicos, confirmaciones, trazabilidad y controles de concurrencia/abuso.
+
+**861. Configuración y variables de entorno.** Separar ambientes, proteger archivos de configuración y evitar secretos en Git o errores públicos.
+
+**862. Dependencias.** Inventario de versiones, CVE, procedencia y compatibilidad; probar actualizaciones y conservar lockfiles.
+
+**863. Ingeniería social.** Prevenir phishing/suplantación; nunca pedir contraseñas/códigos; reportes y recuperación.
+
+**864. Ciclo de vida seguro.** Clasificar datos, limitar accesos, proteger transmisión/almacenamiento, retener lo necesario y eliminar/anonimizar cuando proceda.
+
+**865. Alojamiento seguro.** Proveedor, firewall, actualizaciones, puertos, accesos, ambientes, monitoreo y recuperación.
+
+**866. Seguridad física.** Acceso a equipos y dispositivos administrativos, pérdida/robo, respaldos y destrucción de medios.
+
+**867. Redes internas.** Restringir servicios y puertos; DB en red privada y accesos internos supervisados.
+
+**868. Malware.** Analizar archivos, aislar amenazas, impedir ejecución, actualizar equipos y documentar incidentes.
+
+**869. DoS/DDoS.** Detectar tráfico anormal, límites y filtrado, proteger funciones críticas y evitar bloqueos indiscriminados de redes compartidas.
+
+**870. Bots.** Detectar automatización abusiva; rate limits y CAPTCHA según riesgo; distinguir bots legítimos.
+
+**871. Zero-day.** Vigilar avisos, identificar componentes, evaluar exposición, mitigar temporalmente, corregir, probar y documentar.
+
+**872. Parches.** Vigilar PHP, Laravel, React, dependencias, SO y kernel; probar, respaldar, desplegar y verificar.
+
+**873. Vulnerabilidades.** SAST, DAST, SCA y pruebas autorizadas; clasificar, corregir y repetir pruebas.
+
+**874. Divulgación responsable.** Canal confidencial, registro, investigación, coordinación de correcciones y reglas de pruebas autorizadas.
+
+**875. Continuidad ante incidentes.** Priorizar servicios, procedimientos, protección de datos, comunicación y validación antes de volver a producción.
+
+**876. Seguridad móvil.** Sesiones, dispositivos perdidos, almacenamiento, permisos, actualizaciones y conexiones; considerar futura app móvil.
+
+**877. Cadena de suministro.** Procedencia de dependencias, proveedores, paquetes, build y releases; accesos e integridad.
+
+**878. Desarrollo seguro.** Seguridad desde análisis/diseño hasta programación, revisión, pruebas, corrección y mantenimiento.
+
+**879. Entornos seguros.** Separar desarrollo/pruebas/producción, usar datos ficticios o anonimizados y credenciales independientes.
+
+**880. Despliegues seguros.** Autorizar releases, verificar Git, pruebas, dependencias, secretos, migraciones, respaldos y rollback.
+
+**881. Seguridad de API.** Autenticación, autorización, propiedad, parámetros, rate limiting, errores, exposición de datos y versiones.
+
+**882. Webhooks.** Firmas/autenticidad, payloads, idempotencia, reintentos y verificación del estado real de la operación.
+
+**883. Almacenamiento cloud.** Permisos, enlaces temporales, cifrado, integridad, respaldos, cuotas y logs; diferenciar archivos públicos/privados.
+
+**884. DNS y dominios.** Proteger registrador, MFA, renovación, bloqueo de transferencia, DNS, DNSSEC y cambios.
+
+**885. Correo corporativo.** Cuentas protegidas, SPF, DKIM, DMARC, MFA, límites y respuesta a compromisos.
+
+**886. Certificados y TLS.** Certificados válidos, renovación, claves privadas, configuración TLS y revocación.
+
+**887. Claves criptográficas.** Inventariar, generar y proteger claves; mínimo acceso, rotación, revocación y migración.
+
+**888. Datos en tránsito y reposo.** TLS y cifrado de almacenamiento/respaldos según riesgo; contraseñas como hash, no cifrado reversible.
+
+**889. Información en memoria.** Minimizar permanencia de secretos, restringir procesos y evitar volcados con credenciales.
+
+**890. Seguridad de logs.** Acceso restringido, no secretos, integridad, retención, auditoría de consultas y respaldos.
+
+**891. IA segura y privada.** Limitar datos/permisos, evaluar proveedores, prevenir prompt injection, validar resultados, registrar uso y permitir supervisión/desactivación.
+
+**892. Privacidad en búsquedas.** Proteger parámetros e historial, evitar inyección y abuso, minimizar retención y agregar datos cuando baste.
+
+**893. Geolocalización.** Permisos y finalidad; ubicación manual cuando baste; limitar precisión y acceso a coordenadas personales.
+
+**894. Datos de menores.** Edad mínima y controles conforme a ley; minimizar datos y revisar representación, comunicaciones, contenido y publicidad.
+
+**895. Identidad digital.** Distinguir verificación de cuenta/contacto, perfil comercial e identidad/representación legal; prevenir suplantación y proteger recuperación.
+
+**896. Reputación y valoraciones.** Operaciones válidas, prevención de duplicados/manipulación, denuncia, revisión y apelación.
+
+**897. Redes sociales.** Permisos mínimos, tokens protegidos, respuestas validadas, logs y desconexión; empezar con enlaces compartidos y evaluar integraciones profundas.
+
+Los puntos 843–897 fueron aprobados conceptualmente; no implican implementación, certificación, selección de proveedor ni inclusión automática en el MVP.
