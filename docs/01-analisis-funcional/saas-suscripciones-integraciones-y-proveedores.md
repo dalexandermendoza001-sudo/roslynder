@@ -272,3 +272,64 @@ ROSLYNDER contempla una capa propia de integración de IA para desacoplar los as
 **757. Impuestos y obligaciones tributarias.** Mantener reglas tributarias configurables y vigentes por fecha para impuestos, descuentos, comisiones y documentos fiscales, de acuerdo con las obligaciones aplicables en Ecuador. Las tarifas no deben quedar fijadas permanentemente en código.
 
 **758. Políticas comerciales versionadas.** Mantener políticas y condiciones documentadas, fechadas, versionadas y consultables, vinculadas a su período de vigencia.
+
+
+## Consolidación funcional — puntos 791–819 (2026-12-20)
+
+**791. Facturación de servicios ROSLYNDER.** Facturar suscripciones, publicidad y comisiones; registrar impuestos, pagos, rechazos, devoluciones, historial y comprobantes; separar ingresos propios de ventas de vendedores.
+
+**792. Métodos de pago.** Administrar métodos habilitados, estados y seguridad; no almacenar datos completos de tarjetas y separar pagos de productos de servicios ROSLYNDER.
+
+**794. Transacciones financieras.** Identificador único, operación, importe, moneda, fecha, proveedor, estado y referencias; idempotencia y auditoría.
+
+**795. Conciliación.** Comparar registros internos con proveedor/banco; detectar duplicados y diferencias, registrar comisiones, reembolsos y contracargos.
+
+**796. Comisiones.** Modelos fijos o porcentuales, pagador y reglas por categoría/servicio; historial y no retroactividad; distinguir comisión de pasarela e impuestos.
+
+**797. Liquidaciones a vendedores.** Controlar importes pendientes/netos, estados, comprobantes e historial; no asumir custodia o distribución de fondos sin definir el modelo.
+
+**798. Contracargos y disputas de pago.** Casos, motivos, evidencias, plazos del proveedor, notificaciones, resultados y ajustes auditables.
+
+**799. Prevención de pérdidas financieras.** Detectar duplicados, reembolsos inconsistentes, saldos negativos y diferencias; alertar sin presumir fraude.
+
+**800. Cuentas y saldos.** Calcular saldos desde movimientos; no editarlos manualmente. Ventas externas declaradas sirven para estadísticas/inventario, pero no son fondos ni ingresos de ROSLYNDER ni generan comisión automática.
+
+**801. Registros contables.** Organizar ingresos, gastos, proveedores, impuestos, comprobantes y exportaciones; no sustituye contabilidad profesional ni obligaciones SRI.
+
+**802. Presupuestos.** Presupuestos por período, ingresos/gastos, límites, desviaciones y proyecciones.
+
+**803. Rentabilidad.** Analizar ingresos, costos fijos/variables, resultados, rentabilidad por fuente y punto de equilibrio.
+
+**804. Costos operativos y tecnológicos.** Registrar dominio, hosting, servidores, DB, APIs, pasarela, correo, seguridad, respaldos y desarrollo.
+
+**805. Flujo de caja.** Controlar entradas/salidas reales y pendientes; separar recursos propios y fondos de terceros.
+
+**806. Cuentas por cobrar/pagar.** Registrar obligaciones, vencimientos, pagos parciales, alertas y comprobantes; no mezclar fondos vendedores con cuentas ROSLYNDER.
+
+**807. Reservas financieras.** Gestionar fondos de contingencia y mantenimiento, aportaciones, usos autorizados e historial, separados de fondos vendedores.
+
+**808. Inversiones y activos.** Registrar equipos, licencias e infraestructura, costos, responsables, garantías y mantenimiento; clasificación contable sujeta a profesional.
+
+**809. KPI financieros.** Medir MRR, ingresos, costos, margen, break-even, CAC, ARPU, churn y rentabilidad con definiciones verificables.
+
+**810. Obligaciones tributarias.** Controlar obligaciones según forma jurídica/actividad en Ecuador, impuestos, retenciones, comprobantes, vencimientos y cambios normativos, con validación contable.
+
+**811. Auditoría financiera.** Evidencia de ingresos, gastos, tarifas, pagos, reembolsos, liquidaciones, conciliaciones, permisos y cambios; no alterar registros silenciosamente.
+
+**812. Cierres financieros.** Consolidar períodos, revisar pendientes, pagos, comisiones, devoluciones y diferencias; autorizar cierres y registrar reaperturas. No sustituye cierres oficiales contables/tributarios.
+
+**813. Escenarios y proyecciones.** Comparar escenarios conservador, moderado y optimista con supuestos explícitos y resultados reales.
+
+**814. Financiamiento empresarial.** Registrar aportaciones, préstamos/inversionistas potenciales, condiciones, cuotas, intereses, vencimientos y documentos; no implica buscar inversión ahora.
+
+**815. Planificación estratégica.** Misión, visión, objetivos, mercado, crecimiento, inversiones, KPI y revisiones; no obliga a incluir todo en MVP.
+
+**816. Mercado y competencia.** Investigar competidores, modelos, planes, comisiones, funciones, necesidades y tendencias con fuentes/fechas.
+
+**817. Segmentación de mercado.** Organizar compradores/vendedores por necesidades y actividad; segmentos no son roles ni exigen cuentas separadas.
+
+**818. Propuesta de valor.** Definir beneficios para compradores, vendedores, mayoristas, restaurantes y servicios, evaluando diferenciación y sostenibilidad.
+
+**819. Marca e identidad corporativa.** Gestionar nombre, logotipo, colores, tipografías, lineamientos, usos, protección e historial; distinguir marca registrada y dominio.
+
+**Pendiente de aprobación:** el punto 793, gestión de proveedores de servicios de pago, sigue propuesto porque no se recuperó confirmación explícita. Los puntos 791–792 y 794–819 fueron aprobados conceptualmente.
