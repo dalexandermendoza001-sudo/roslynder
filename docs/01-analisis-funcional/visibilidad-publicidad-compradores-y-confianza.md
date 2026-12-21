@@ -158,3 +158,22 @@ Consolidación de las decisiones aprobadas por el usuario en los puntos 163–19
 - [README de análisis funcional](./README.md): índice de especificaciones funcionales.
 
 Este documento registra decisiones funcionales aprobadas; no sustituye la revisión técnica, legal ni financiera previa a la implementación.
+
+
+## Consolidación funcional — puntos 779–781 y 787–790 (2026-12-20)
+
+**779. Prevención de fraude.** Detectar patrones inusuales en cuentas, publicaciones, visitas, clics, pedidos e interacciones; generar alertas y revisión proporcional. Sospecha no equivale a fraude probado.
+
+**780. Reputación y confianza.** Valoraciones basadas en operaciones reales; diferenciar comprador/vendedor; detectar manipulación, permitir respuestas y reclamaciones y evitar sanciones automáticas.
+
+**781. Niveles y reconocimientos.** Distintivos por cumplimiento y buena experiencia, separados de planes de suscripción.
+
+**787. Campañas y promociones.** Campañas por producto/categoría, descuentos, fechas, límites, condiciones, sucursales, rendimiento e historial de precios; distinguir promociones de vendedor y publicidad pagada.
+
+**788. Publicidad y anuncios.** Administrar anuncios, espacios, presupuesto, duración, CPM/CPC, segmentación, impresiones, clics, controles antifraude, informes y pausa/finalización.
+
+**789. Espacios publicitarios.** Definir ubicaciones y formatos en inicio, categorías, búsqueda y fichas; controlar disponibilidad y distinguir resultados orgánicos y patrocinados.
+
+**790. Tarifas publicitarias.** Configurar cobro por espacio, CPM, CPC o presupuesto; mostrar consumo, límites, saldo, pausas, cancelaciones e historial. Presupuesto no equivale a precio por clic.
+
+Aprobados conceptualmente; precios y umbrales cuantitativos quedan pendientes.
