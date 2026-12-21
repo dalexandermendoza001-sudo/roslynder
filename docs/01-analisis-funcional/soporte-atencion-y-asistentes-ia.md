@@ -252,3 +252,20 @@ Puntos 253–270 consolidados el 2026-12-14. Puntos 311–327 aprobados y consol
 - Se mantienen pendientes los proveedores/modelos concretos, licencias, costos y umbrales, métricas cuantitativas, retención, bases legales, criterios de demanda, etapas de implementación y alcance del MVP.
 - Toda recomendación, aprendizaje, atribución y análisis debe respetar minimización, aislamiento de perfiles, privacidad, trazabilidad y revisión humana cuando corresponda.
 - **Fuente:** decisiones aprobadas por el usuario durante el análisis funcional de ROSLYNDER. Consolidación: 2026-12-18.
+
+
+## Consolidación funcional — puntos 759–764 (2026-12-20)
+
+**759. Disputas y conflictos comerciales.** Casos vinculados a pedidos, comunicaciones y evidencias, responsables, respuestas y resolución; mediación interna sin sustituir autoridades legales.
+
+**760. Devoluciones y reembolsos.** Diferenciar devolución física y reembolso monetario; registrar solicitud, motivo, estado, evidencias y relación con pedido/pago.
+
+**761. Garantías de productos.** Registrar cobertura, vigencia, solicitudes, evidencias y decisiones; distinguir garantías comerciales de derechos legales.
+
+**762. Comprobantes y evidencias comerciales.** Conservar pruebas de pedidos, confirmaciones, pagos, entrega/retiro, devoluciones y garantías con acceso y retención controlados.
+
+**763. Notificaciones comerciales.** Gestionar avisos internos y correo; evaluar canales futuros, preferencias, prioridades y costos; separar mensajes operativos de publicidad.
+
+**764. Comunicaciones entre compradores y vendedores.** Consultas o mensajería asociadas a productos/pedidos, historial, privacidad, bloqueo y denuncia. La elección entre chat completo y consultas sencillas queda pendiente.
+
+Aprobados conceptualmente; no implican chat ni mediación automatizada implementados.
