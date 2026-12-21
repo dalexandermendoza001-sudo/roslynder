@@ -58,3 +58,28 @@ La evaluación futura de Supabase y Vercel queda como posibilidad, no como decis
 ## Consolidación funcional — puntos 898–900 (2026-12-20)
 
 Se amplió [Seguridad, privacidad y protección de datos](./seguridad-privacidad-y-proteccion-de-datos.md) con los requisitos aprobados conceptualmente 898–900: seguridad de comunicaciones internas entre usuarios; seguridad de notificaciones y mensajes automatizados; y seguridad de operaciones administrativas privilegiadas. Se mantienen como decisiones funcionales, no como controles implementados. La elección de tecnología de mensajería, cifrado, retención, matriz administrativa y flujos de aprobación queda pendiente de análisis y diseño.
+
+
+## Conciliación del historial funcional — puntos 701–900 (2026-12-20)
+
+Se revisó el historial recuperable de conversaciones y la documentación existente. Se identificaron los siguientes tramos:
+
+- **701–703:** recuperados y aprobados conceptualmente; trazabilidad distribuida, auditoría protegida e historial de cambios comerciales. Destino temático: gobernanza, auditoría, riesgos y continuidad.
+- **704:** propuesto, pero sin confirmación explícita recuperada; no se registra como aprobado.
+- **705–755:** no se encontró contenido verificable en el historial disponible. Se mantiene una brecha documental y no se reconstruyen requisitos por inferencia.
+- **756–758:** recuperados y aprobados conceptualmente; facturación/documentos comerciales, impuestos y obligaciones tributarias, y políticas comerciales versionadas. Destino temático: SaaS, suscripciones, costos e integraciones.
+- **759–792:** recuperados en el contexto de análisis funcional y aprobados conceptualmente; abarcan disputas, devoluciones, garantías, evidencias, comunicaciones, privacidad, cumplimiento, reputación, métricas, promociones, publicidad, facturación y métodos de pago.
+- **793:** gestión de proveedores de servicios de pago; propuesta sin aprobación explícita recuperada. Se mantiene pendiente.
+- **794–897:** recuperados y aprobados conceptualmente; abarcan transacciones, conciliación, comisiones, liquidaciones, finanzas, estrategia, UX/UI, accesibilidad, arquitectura, datos, APIs y seguridad.
+- **898–900:** ya incorporados en el documento de seguridad: comunicaciones internas, notificaciones automatizadas y operaciones administrativas privilegiadas.
+
+**Criterio de documentación:** los requisitos aprobados son decisiones funcionales, no funcionalidades implementadas ni compromisos de MVP. Los puntos 704 y 793 no se presentan como aprobados; 705–755 requieren recuperar la fuente original antes de incorporarlos.
+
+**Documentos temáticos relacionados:**
+- [Gobernanza, auditoría, riesgos y continuidad](./gobernanza-auditoria-riesgos-y-continuidad.md)
+- [Soporte, atención y asistentes de IA](./soporte-atencion-y-asistentes-ia.md)
+- [Visibilidad, publicidad, compradores y confianza](./visibilidad-publicidad-compradores-y-confianza.md)
+- [Analítica, estadísticas e informes](./analitica-estadisticas-e-informes.md)
+- [SaaS, suscripciones, costos, integraciones y proveedores externos](./saas-suscripciones-integraciones-y-proveedores.md)
+- [Infraestructura, arquitectura y operación tecnológica](./infraestructura-arquitectura-y-operacion-tecnologica.md)
+- [Seguridad, privacidad y protección de datos](./seguridad-privacidad-y-proteccion-de-datos.md)
