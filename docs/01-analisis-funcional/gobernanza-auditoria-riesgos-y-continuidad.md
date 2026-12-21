@@ -129,3 +129,19 @@ Decisiones aprobadas por el usuario en conversaciones de análisis funcional, pu
 **778. Propiedad intelectual.** Gestionar marca, logotipo, diseño, software, contenido de usuarios, denuncias y retirada de contenido conforme a procedimientos.
 
 Los puntos 765–778 fueron aprobados conceptualmente; los plazos, bases legales específicas y procedimientos finales requieren validación jurídica.
+
+
+## Consolidación funcional — puntos 751–755 (2026-12-21)
+
+**Fase:** análisis funcional, integridad de datos y operaciones comerciales.  
+**Fuente: PDF «Recuperación (1).pdf», adjunto en esta conversación (53 páginas; puntos 705–755; archivo recibido el 2026-12-21). Se conserva la distinción entre aprobación conceptual y decisiones técnicas pendientes. Los puntos 728 y 729 aparecen repetidos parcialmente por la continuidad/duplicación de páginas del PDF y se consolidan una sola vez.**
+
+- **751. Integridad referencial entre entidades — aprobado conceptualmente:** mantener relaciones válidas entre usuarios, vendedores, establecimientos, productos, publicaciones y pedidos mediante claves primarias, foráneas, unicidad, restricciones y validaciones en Laravel/MySQL. Retirar un producto o publicación no debe destruir referencias ni historial de pedidos.
+- **752. Integridad histórica de operaciones — aprobado conceptualmente:** conservar las condiciones comerciales originales de cada pedido: precio, descripción/referencia, cantidades, descuentos, vendedor, establecimiento, fechas y cambios de estado. Los cambios actuales del producto o precio no deben alterar operaciones pasadas; contemplar snapshots o registros históricos.
+- **753. Trazabilidad comercial de extremo a extremo — aprobado conceptualmente:** reconstruir cada operación relacionando publicación, vendedor, establecimiento, comprador, pedido, precio, cantidad, inventario, pagos, cancelaciones, devoluciones y responsables de cambios. Utilizar identificadores relacionados y un historial verificable para reclamos, investigación y auditoría.
+- **754. Conciliación de operaciones comerciales — aprobado conceptualmente:** comparar registros internos con fuentes/proveedores externos para detectar diferencias en pedidos, importes esperados y recibidos, pagos, reembolsos, comisiones, suscripciones, facturación, inventario y liquidaciones. Contemplar conciliación automática cuando existan integraciones y revisión manual de discrepancias.
+- **755. Liquidaciones y pagos a vendedores — propuesto; aprobación no confirmada en el PDF:** contemplar registro de importes cobrados, cálculo de comisiones, identificación del vendedor beneficiario, estados e historial de liquidaciones, importes pendientes, devoluciones, contracargos y controles de autorización. Distinguir cobro del comprador, comisión de ROSLYNDER y liquidación del vendedor. El ejemplo de USD 100 con comisión hipotética del 5 % es ilustrativo y **no constituye una comisión aprobada**. Queda pendiente decidir si los pagos serán directos entre comprador y vendedor mediante proveedor especializado o intermediados por ROSLYNDER; la decisión tiene implicaciones legales, financieras y técnicas en Ecuador y no debe anticiparse.
+
+### Dependencias y pendientes
+
+Los puntos 751–754 requieren coordinación con el diseño de datos, pedidos, inventario, auditoría y futuras integraciones de pago. Para el punto 755 quedan pendientes confirmación conceptual, modelo de cobro/liquidación, proveedor, tratamiento de devoluciones/contracargos, reglas de comisión y validación legal/financiera. No se ha aprobado porcentaje de comisión, proveedor ni modelo de intermediación.
