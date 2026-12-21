@@ -96,3 +96,36 @@ Decisiones aprobadas por el usuario en conversaciones de análisis funcional, pu
 **702. Auditoría protegida de operaciones críticas.** Registrar actor/proceso, fecha, operación, recurso, resultado y evidencia; restringir acceso y proteger registros contra alteración o eliminación no autorizada.
 
 **703. Historial de cambios comerciales.** Conservar versiones y responsables de cambios relevantes en datos y condiciones comerciales, permitiendo consultar valores anteriores y nuevos.
+
+
+## Consolidación funcional — puntos 765–778 (2026-12-20)
+
+**765. Preferencias de privacidad y comunicaciones.** Preferencias de canales, publicidad y consentimientos cuando proceda; separar avisos operativos de promoción.
+
+**766. Derechos de protección de datos.** Tramitar acceso, rectificación, eliminación, oposición, portabilidad y suspensión; verificar identidad, responsable, plazos y respuesta. Cerrar cuenta no implica borrar registros sujetos a conservación legal.
+
+**767. Incidentes y filtraciones.** Registrar detección, alcance, riesgo, contención, investigación, evidencias, recuperación y notificaciones aplicables.
+
+**768. Auditorías de privacidad.** Revisar finalidades, bases legales, datos recopilados, accesos, permisos, conservación, solicitudes y medidas.
+
+**769. Inventario de datos personales.** Identificar categorías, finalidades, sistemas, responsables, accesos, retención y medidas.
+
+**770. Ciclo de vida de datos.** Controlar recopilación, almacenamiento, uso, actualización, conservación, supresión y anonimización.
+
+**771. Proveedores con acceso a datos.** Identificar terceros, datos compartidos, finalidad, controles, contratos, transferencias y revocación.
+
+**772. Evaluación de impacto.** Evaluar previamente tratamientos que puedan generar alto riesgo; no exigir una evaluación completa por cada función sin analizar riesgo.
+
+**773. Transferencias internacionales.** Identificar proveedores/países, verificar condiciones y garantías legales, documentar y revisar.
+
+**774. Cumplimiento normativo.** Mantener obligaciones, responsables, plazos, evidencias y revisión de cambios legales.
+
+**775. Términos y condiciones.** Documentar reglas de compradores, vendedores, publicaciones, pedidos, pagos, cancelaciones y suspensiones con versiones y aceptación.
+
+**776. Políticas de privacidad.** Explicar datos, finalidades, compartición, conservación, derechos y versiones.
+
+**777. Cookies y seguimiento.** Identificar tecnologías necesarias, analíticas y publicitarias; informar y gestionar preferencias/consentimientos cuando corresponda.
+
+**778. Propiedad intelectual.** Gestionar marca, logotipo, diseño, software, contenido de usuarios, denuncias y retirada de contenido conforme a procedimientos.
+
+Los puntos 765–778 fueron aprobados conceptualmente; los plazos, bases legales específicas y procedimientos finales requieren validación jurídica.
