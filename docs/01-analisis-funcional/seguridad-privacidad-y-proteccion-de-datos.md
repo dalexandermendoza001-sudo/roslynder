@@ -3,8 +3,8 @@
 **Proyecto:** ROSLYNDER  
 **Fase:** análisis funcional  
 **Estado:** requisitos aprobados conceptualmente  
-**Fecha de consolidación:** 2026-12-19  
-**Puntos:** 587–603  
+**Fecha de actualización:** 2026-12-20  
+**Puntos:** 587–603 y 898–900  
 **Fuente:** decisiones confirmadas por el usuario durante el análisis funcional.  
 **Alcance:** especificación funcional; no representa controles implementados ni certifica cumplimiento legal o técnico.
 
