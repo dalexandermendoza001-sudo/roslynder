@@ -4,8 +4,9 @@
 
 - **Fase:** análisis funcional.
 - **Estado:** decisiones aprobadas por el usuario.
-- **Fecha de consolidación:** 2026-12-14.
-- **Fuente:** conversaciones de análisis funcional de ROSLYNDER, puntos 204–252.
+- **Fecha de consolidación:** 2026-12-21.
+- **Puntos documentados:** 204–252, 701–703, 751–755 y 765–778.
+- **Fuente:** conversaciones de análisis funcional de ROSLYNDER y PDF «Recuperación (1).pdf» (puntos 751–755).
 - **Alcance:** reglas de gobierno, auditoría, riesgos, continuidad y niveles de servicio. No define todavía arquitectura técnica definitiva, herramientas, contratos, responsables nominales ni métricas cuantitativas.
 
 ## 1. Auditoría y control administrativo (puntos 204–211)
