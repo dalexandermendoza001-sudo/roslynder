@@ -454,3 +454,106 @@ Los puntos 1099–1110 son requisitos funcionales aprobados conceptualmente; no 
 Los puntos 1111–1200 son requisitos funcionales aprobados conceptualmente; no representan funcionalidades implementadas ni implican inclusión automática en el MVP. Se mantienen pendientes los criterios cuantitativos, responsables nominales, perfiles y permisos concretos, plazos, niveles de riesgo, periodicidades, procedimientos, tecnologías, formatos, evidencias mínimas y mecanismos técnicos que no fueron definidos. No se completan detalles pendientes por suposición.
 
 Se preservan como criterios transversales: distinguir cierre operativo, cumplimiento y efectividad; conservar procedencia, contexto, versiones e historial; aplicar mínimo privilegio y protección de metadatos; separar autenticación de autorización; diferenciar validación, aprobación y publicación; distinguir riesgo de incidente; y mantener separados retiro, archivo, migración y eliminación. Los controles deben ser proporcionales al riesgo y al tamaño de ROSLYNDER, sin convertir excepciones o accesos temporales en permisos permanentes. Los aspectos legales y el tratamiento de datos deberán validarse conforme a la normativa aplicable, incluida la LOPDP de Ecuador.
+
+
+## Consolidación funcional — puntos 1201–1275 (2026-12-24)
+
+### Estado y alcance
+
+Los puntos 1201–1275 fueron aprobados conceptualmente durante el análisis funcional. Son requisitos y decisiones funcionales; no significan que las funciones estén implementadas ni que se incluyan automáticamente en el MVP. Se conservan por separado los criterios de diseño y las cuestiones pendientes. Los parámetros, responsables nominales, plazos, estándares, tecnologías, procedimientos y mecanismos que no se definieron siguen pendientes.
+
+### Puntos 1201–1250 — conocimiento y gestión documental
+
+Los siguientes títulos corresponden a puntos aprobados conceptualmente. Para evitar reconstruir por inferencia requisitos que no están íntegramente disponibles en esta consolidación, se conserva el título exacto y se resumen únicamente los aspectos recuperados:
+
+- **1201. Gestión de autenticidad del conocimiento institucional.** Comprobar legitimidad, origen, autoría y procedencia; registrar autores y fuentes, distinguir originales y copias, detectar falsificaciones y conservar evidencias. La autenticidad no sustituye la integridad. Pendientes: mecanismos de verificación, firmas, fuentes externas y responsables.
+- **1202. Gestión de confiabilidad del conocimiento institucional.** Evaluar calidad de fuentes, exactitud, vigencia y consistencia; registrar evidencias, responsables y revisiones. La confiabilidad se distingue de la autenticidad. Pendientes: criterios, niveles, fuentes, responsables y periodicidad.
+- **1203. Gestión de vigencia del conocimiento institucional.** Mantener el conocimiento actualizado mediante fechas, revisiones, alertas, responsables, sustitución y conservación histórica. La antigüedad no implica por sí sola que un contenido sea incorrecto. Pendientes: períodos, alertas, tratamiento de vencidos y reglas de sustitución.
+- **1204. Gestión de obsolescencia del conocimiento institucional.** Identificar conocimiento sin utilidad, pertinencia o validez; evaluar impacto y gestionar actualización, sustitución, retiro o conservación histórica. La obsolescencia no implica eliminación automática. Pendientes: categorías, criterios, responsables y tratamiento histórico.
+- **1205. Gestión de clasificación del conocimiento institucional.** Clasificar por sensibilidad, importancia y protección; contempla categorías como pública, interna, confidencial y restringida, con responsables, controles, autorización, revisiones e historial.
+- **1206. Gestión de etiquetado del conocimiento institucional.** Utilizar etiquetas y metadatos normalizados para organizar, clasificar, buscar y recuperar conocimiento. El etiquetado no sustituye la clasificación ni los permisos.
+- **1207. Gestión de metadatos del conocimiento institucional.** Mantener información estructurada para identificar, administrar, relacionar, localizar y mantener conocimientos, incluyendo autoría, fechas, versiones, estados, relaciones, validación e historial.
+- **1208. Gestión de taxonomías del conocimiento institucional.** Mantener estructuras jerárquicas y normalizadas de categorías, subcategorías y relaciones. No confundir taxonomías con estructura organizacional, permisos ni etiquetas.
+- **1209. Gestión de ontologías del conocimiento institucional.** Representar conceptos, entidades, atributos, relaciones y significados; mantener consistencia semántica e integración con taxonomías, metadatos y posibles usos de IA. Es complementaria a las taxonomías.
+- **1210. Gestión de vocabularios controlados del conocimiento institucional.**
+- **1211. Gestión de diccionarios de datos institucionales.**
+- **1212. Gestión de estándares de documentación institucional.**
+- **1213. Gestión del ciclo de vida de la documentación institucional.**
+- **1214. Gestión de repositorios documentales institucionales.**
+- **1215. Gestión de acceso a la documentación institucional.**
+- **1216. Gestión de integridad documental institucional.**
+- **1217. Gestión de disponibilidad documental institucional.**
+- **1218. Gestión de confidencialidad documental institucional.**
+- **1219. Gestión de conservación documental institucional.**
+- **1220. Gestión de eliminación documental institucional.**
+- **1221. Gestión de auditoría documental institucional.**
+- **1222. Gestión de trazabilidad documental institucional.**
+- **1223. Gestión de interoperabilidad documental institucional.**
+- **1224. Gestión de búsqueda y recuperación documental institucional.**
+- **1225. Gestión de clasificación de acceso documental institucional.** Clasificar condiciones de acceso por función y autorización; complementa los permisos y la confidencialidad, no los sustituye.
+- **1226. Gestión de publicación documental institucional.** Regular la disponibilidad de documentos a destinatarios autorizados, incluyendo validación, canales, versiones, retiros y evidencias. Publicar no significa necesariamente hacer público.
+- **1227. Gestión de notificaciones documentales institucionales.** Comunicar eventos documentales relevantes; quedan por definir eventos, canales y frecuencia.
+- **1228. Gestión de alertas documentales institucionales.** Detectar condiciones que requieren atención; quedan por definir prioridades, detección, responsables y escalamiento.
+- **1229. Gestión de indicadores documentales institucionales.**
+- **1230. Gestión de mejora continua documental institucional.**
+- **1231. Gestión de calidad documental institucional.**
+- **1232. Gestión de revisión documental institucional.**
+- **1233. Gestión de aprobación documental institucional.**
+- **1234. Gestión de rechazo documental institucional.**
+- **1235. Gestión de cambios documentales institucionales.**
+- **1236. Gestión de conflictos documentales institucionales.**
+- **1237. Gestión de dependencias documentales institucionales.**
+- **1238. Gestión de documentos maestros institucionales.**
+- **1239. Gestión de documentos de referencia institucionales.**
+- **1240. Gestión de evidencias documentales institucionales.**
+- **1241. Gestión de incidencias documentales institucionales.**
+- **1242. Gestión de riesgos documentales institucionales.**
+- **1243. Gestión de continuidad documental institucional.**
+- **1244. Gestión de recuperación documental institucional.**
+- **1245. Gestión de migración documental institucional.** Trasladar documentos entre repositorios o formatos conservando integridad, trazabilidad y validez; registrar origen/destino, compatibilidad, duplicados, identificadores, versiones, referencias, permisos, verificaciones, errores y cierre. No eliminar el original automáticamente.
+- **1246. Gestión de importación documental institucional.**
+- **1247. Gestión de exportación documental institucional.**
+- **1248. Gestión de formatos documentales institucionales.** Identificar formatos y compatibilidad, y controlar su utilización.
+- **1249. Gestión de metadatos técnicos documentales.** Registrar características técnicas relevantes para interpretar, procesar y mantener documentos.
+- **1250. Gestión de metadatos administrativos documentales.** Registrar información administrativa y de gestión asociada a los documentos.
+
+Los títulos de 1210–1224 y 1229–1244, así como algunos detalles de 1246–1250, se conservan según el historial recuperado; los requisitos particulares no recuperados no se completan por suposición.
+
+### Puntos 1251–1275 — metadatos documentales
+
+- **1251. Gestión de metadatos de preservación documental.** Registrar la información necesaria para conservar documentos a largo plazo: formatos originales, herramientas de creación, características de interpretación, riesgos de obsolescencia, migraciones, conversiones, verificaciones de integridad, versiones originales, procedimientos, responsables e intervenciones. Preservar significa mantener la posibilidad de consultar e interpretar, no solo guardar una copia. Pendientes: documentos sujetos a preservación, formatos preferidos, verificaciones, frecuencia y responsables.
+- **1252. Gestión de metadatos de procedencia documental.** Registrar origen, autores, fuentes, fecha de incorporación, documentos originales y derivados, transformaciones, migraciones, decisiones de origen, responsables y verificaciones de autenticidad. Debe poder reconstruirse de dónde procede un documento y cómo llegó a su estado actual. Pendientes: campos, identificación de autores, fuentes externas y reglas de verificación.
+- **1253. Gestión de metadatos de contexto documental.** Registrar propósito, proceso, área funcional, problema o necesidad de origen, sistemas y decisiones relacionados, documentos complementarios y circunstancias de creación. El contexto permite comprender por qué existe un documento y cómo se relaciona con ROSLYNDER. Pendientes: estructura, categorías funcionales, relaciones y nivel de detalle.
+- **1254. Gestión de metadatos de relación documental.** Vincular documentos principales y complementarios, requisitos, fuentes, procesos, módulos, decisiones, dependencias, sustituciones y versiones; detectar relaciones rotas y mantener su historial. Los documentos forman una red navegable, no un conjunto aislado. Pendientes: tipos de relación, reglas, obligatoriedad y tratamiento de vínculos rotos.
+- **1255. Gestión de metadatos de uso documental.** Registrar consultas, descargas, referencias, usos en procesos, uso interno/externo y documentos de consulta frecuente; detectar falta de uso y generar indicadores, con trazabilidad y minimización de datos. Medir uso no debe convertirse en vigilancia innecesaria. Pendientes: eventos, conservación, anonimización y permisos de consulta.
+- **1256. Gestión de metadatos de responsabilidad documental.** Identificar propietarios y responsables de elaboración, revisión, aprobación, mantenimiento y conservación; diferenciar responsabilidades actuales e históricas, registrar asignaciones, sustituciones y documentos sin responsable. La responsabilidad no equivale a autoría ni a permisos. Pendientes: responsabilidades obligatorias, asignación individual o por rol y sustituciones.
+- **1257. Gestión de metadatos de clasificación documental.** Clasificar por naturaleza, función, módulo y proceso, con categorías, subcategorías, clasificación múltiple cuando proceda e historial. No confundir esta clasificación con confidencialidad ni permisos de acceso. Pendientes: catálogo, reglas múltiples y responsables.
+- **1258. Gestión de metadatos de ciclo de vida documental.** Registrar etapas, estado de cada etapa, transiciones, condiciones, fechas, responsables e historial desde preparación hasta archivo. La etapa no equivale a versión, conservación o estado. Pendientes: etapas oficiales, transiciones y condiciones de entrada/salida.
+- **1259. Gestión de metadatos de estado documental.** Registrar estados concretos, como pendiente, observado, aprobado, rechazado, suspendido o bloqueado; controlar transiciones, motivos, permisos e historial. El estado es la condición actual y no la etapa del ciclo de vida. Pendientes: catálogo, transiciones, motivos y permisos.
+- **1260. Gestión de metadatos de temporalidad documental.** Registrar creación, modificación, revisión, aprobación, vigencia, vencimiento y próxima revisión; distinguir fechas planificadas y reales, conservar cronología y generar alertas. La fecha de creación no equivale a aprobación o vigencia. Pendientes: fechas obligatorias, vencimientos, periodicidad y documentos sin caducidad.
+- **1261. Gestión de metadatos de versión documental.** Identificar versiones, numeración, versión vigente, versiones anteriores, motivos, autores, aprobaciones, magnitud de cambios, comparaciones y sustituciones. Una actualización no debe borrar la evidencia de versiones anteriores. Pendientes: esquema de numeración, reglas y versiones en revisión.
+- **1262. Gestión de metadatos de formato documental.** Identificar formato real, extensión, tipo de contenido, estándar, carácter abierto o propietario, compatibilidad, formatos no admitidos, obsolescencia y conversiones. La extensión por sí sola no basta para identificar un formato. Pendientes: formatos admitidos, estándares, límites, validaciones y conversiones.
+- **1263. Gestión de metadatos de tamaño documental.** Registrar tamaño y unidad, tamaños original/comprimido y por versión, archivos grandes, límites, archivos vacíos o anómalos, consumo y crecimiento de almacenamiento. El tamaño no representa cantidad, importancia ni calidad. Pendientes: límites, tamaño máximo, unidades y políticas de almacenamiento.
+- **1264. Gestión de metadatos de ubicación documental.** Identificar ubicación lógica, repositorio, almacenamiento principal/respaldo, ubicaciones históricas y temporales, movimientos, archivos y referencias no disponibles. Proteger rutas internas y ubicaciones sensibles; no depender de rutas físicas fijas. Pendientes: repositorios, estructura, respaldos y permisos.
+- **1265. Gestión de metadatos de identificación documental.** Asignar identificadores únicos y códigos normalizados; distinguirlos del nombre del archivo, conservar identidad ante cambios de nombre, ubicación, formato o versión, relacionar versiones, detectar duplicados y mantener historial. Pendientes: códigos, formato, unicidad y duplicados.
+- **1266. Gestión de metadatos de autenticación documental.** Registrar mecanismos y evidencias para comprobar identidad, origen e integridad, emisor autorizado, verificaciones, certificados cuando correspondan y resultados históricos. No confundir con la autenticación de usuarios. Pendientes: mecanismos, documentos sujetos a autenticación, evidencias y periodicidad.
+- **1267. Gestión de metadatos de firma documental.** Registrar firmantes, tipos de firma (manuscrita, digitalizada o electrónica), fecha, propósito, versión firmada, evidencias, validación e historial; identificar firmas pendientes, inválidas o revocadas. Una imagen de firma no equivale por sí sola a una firma electrónica verificable. Pendientes: tipos admitidos, documentos que requieren firma, proveedores y validación legal en Ecuador.
+- **1268. Gestión de metadatos de sellado de tiempo documental.** Registrar evidencias temporales confiables y asociarlas a documentos y versiones; identificar proveedor, validaciones, sellos inválidos y renovaciones. Distinguir una fecha del sistema de un sello de tiempo confiable. Pendientes: proveedores, documentos sujetos, validación y conservación.
+- **1269. Gestión de metadatos de integridad documental.** Registrar huellas criptográficas, algoritmo, versión, verificaciones, alteraciones inesperadas, resultados, cambios autorizados y evidencias históricas. Una huella detecta cambios, pero no demuestra quién creó o aprobó el documento. Pendientes: algoritmos, frecuencia, cambios legítimos y conservación.
+- **1270. Gestión de metadatos de seguridad documental.** Registrar requisitos y medidas de protección, niveles, restricciones de acceso/distribución, cifrado y controles aplicados, incumplimientos e historial. Los metadatos no sustituyen roles, permisos ni controles técnicos. Pendientes: niveles, cifrado, distribución y reglas por tipo documental.
+- **1271. Gestión de metadatos de privacidad documental.** Identificar datos personales y categorías presentes, datos sensibles cuando corresponda, finalidades, responsables, restricciones, anonimización/seudonimización, conservación, transferencias y medidas de protección. Aplicar minimización y considerar la LOPDP de Ecuador. Pendientes: categorías, sensibilidad, finalidades, plazos y reglas de anonimización.
+- **1272. Gestión de metadatos de accesibilidad documental.** Registrar compatibilidad con lectores de pantalla, textos alternativos, estructura semántica, subtítulos/transcripciones, contraste, legibilidad, estándares, adaptaciones y evaluaciones. La accesibilidad implica que la información pueda percibirse, comprenderse y utilizarse, no solo abrirse. Pendientes: estándares, formatos, evaluación y prioridades.
+- **1273. Gestión de metadatos de idioma documental.** Identificar idioma principal/secundario, variantes regionales, documentos multilingües, idioma detectado o corregido, originales y traducciones oficiales/no oficiales, responsables e historial. El idioma del documento no equivale al idioma de interfaz ni a la preferencia del usuario. Pendientes: idiomas, variantes, detección y validación de traducciones.
+- **1274. Gestión de metadatos de autoría documental.** Identificar autor principal, coautores, autoría individual/colectiva o institucional, contribuciones, revisores y aprobadores, cambios justificados e historial por versión. La autoría intelectual no equivale a propiedad, responsabilidad administrativa ni permiso de modificación. Pendientes: criterios de autoría, documentos colectivos y atribución.
+- **1275. Gestión de metadatos de derechos documentales.** Identificar titulares, derechos de autor, documentos propios/de terceros, licencias, restricciones de reproducción, distribución y modificación, vigencia, versiones, documentos con derechos desconocidos y evidencias de autorización. Tener acceso o ser autor no concede automáticamente derechos de reproducción, modificación o distribución. Pendientes: catálogo de licencias, contenido de terceros, autorizaciones y normativa ecuatoriana.
+
+### Criterios transversales y pendientes
+
+- Los puntos aprobados son requisitos funcionales, no implementaciones ni compromisos automáticos de MVP.
+- Mantener separados autenticidad, confiabilidad, integridad, firma, sellado de tiempo y procedencia: son controles relacionados, pero no equivalentes.
+- Diferenciar clasificación documental, clasificación de acceso, confidencialidad, seguridad y privacidad.
+- Diferenciar ciclo de vida, estado, temporalidad y versión.
+- Conservar originales, evidencias, procedencia e historial; una migración, conversión o cambio de formato no autoriza eliminar automáticamente la fuente.
+- Aplicar minimización de datos y controles proporcionales; evitar que los metadatos expongan datos personales, rutas internas o información sensible.
+- Los mecanismos criptográficos, estándares, proveedores, plazos, responsables, periodicidades, formatos, criterios de clasificación y procedimientos concretos quedan pendientes de análisis y diseño.
+- Los aspectos de firma, derechos, privacidad y conservación deberán validarse conforme a la normativa aplicable en Ecuador, incluida la LOPDP cuando corresponda.
