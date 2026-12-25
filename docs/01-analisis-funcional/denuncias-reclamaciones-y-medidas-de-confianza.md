@@ -557,3 +557,253 @@ Los títulos de 1210–1224 y 1229–1244, así como algunos detalles de 1246–
 - Aplicar minimización de datos y controles proporcionales; evitar que los metadatos expongan datos personales, rutas internas o información sensible.
 - Los mecanismos criptográficos, estándares, proveedores, plazos, responsables, periodicidades, formatos, criterios de clasificación y procedimientos concretos quedan pendientes de análisis y diseño.
 - Los aspectos de firma, derechos, privacidad y conservación deberán validarse conforme a la normativa aplicable en Ecuador, incluida la LOPDP cuando corresponda.
+
+
+## Conciliación del historial funcional — puntos 1276–1381 (2026-12-24)
+
+El historial de análisis confirma que los puntos 1276–1381 fueron aprobados conceptualmente. En esta consolidación no se recuperó el contenido individual de los puntos 1276–1344; por tanto, no se reconstruyen sus títulos ni requisitos por inferencia.
+
+Se recuperaron los siguientes títulos del tramo 1345–1381:
+
+- 1345. Gestión de metadatos de clasificación por ámbito de aprobación documental.
+- 1346. Gestión de metadatos de clasificación por ámbito de revisión documental.
+- 1347. Gestión de metadatos de clasificación por ámbito de validación documental.
+- 1348. Gestión de metadatos de clasificación por ámbito de verificación documental.
+- 1349. Gestión de metadatos de clasificación por ámbito de evaluación documental.
+- 1350. Gestión de metadatos de clasificación por ámbito de valoración documental.
+- 1351. Gestión de metadatos de clasificación por ámbito de conservación documental.
+- 1352. Gestión de metadatos de clasificación por ámbito de disposición documental.
+- 1353. Gestión de metadatos de clasificación por ámbito de acceso documental.
+- 1354. Gestión de metadatos de clasificación por ámbito de distribución documental.
+- 1355. Gestión de metadatos de clasificación por ámbito de publicación documental.
+- 1356. Gestión de metadatos de clasificación por ámbito de comunicación documental.
+- 1357. Gestión de metadatos de clasificación por ámbito de capacitación documental.
+- 1358. Gestión de metadatos de clasificación por ámbito de soporte documental.
+- 1359. Gestión de metadatos de clasificación por ámbito de investigación documental.
+- 1360. Gestión de metadatos de clasificación por ámbito de innovación documental.
+- 1361. Gestión de metadatos de clasificación por ámbito de planificación documental.
+- 1362. Gestión de metadatos de clasificación por ámbito de seguimiento documental.
+- 1363. Gestión de metadatos de clasificación por ámbito de control documental.
+- 1364. Gestión de metadatos de clasificación por ámbito de supervisión documental.
+- 1365. Gestión de metadatos de clasificación por ámbito de auditoría documental.
+- 1366. Gestión de metadatos de clasificación por ámbito de cumplimiento documental.
+- 1367. Gestión de metadatos de clasificación por ámbito de riesgo documental.
+- 1368. Gestión de metadatos de clasificación por ámbito de continuidad documental.
+- 1369. Gestión de metadatos de clasificación por ámbito de recuperación documental.
+- 1370. Gestión de metadatos de clasificación por ámbito de migración documental.
+- 1371. Gestión de metadatos de clasificación por ámbito de importación documental.
+- 1372. Gestión de metadatos de clasificación por ámbito de exportación documental.
+- 1373. Gestión de metadatos de clasificación por ámbito de interoperabilidad documental.
+- 1374. Gestión de metadatos de clasificación por ámbito de búsqueda documental.
+- 1375. Gestión de metadatos de clasificación por ámbito de recuperación de información documental.
+- 1376. Gestión de metadatos de clasificación por ámbito de consulta documental.
+- 1377. Gestión de metadatos de clasificación por ámbito de referencia documental.
+- 1378. Gestión de metadatos de clasificación por ámbito de evidencia documental.
+- 1379. Gestión de metadatos de clasificación por ámbito de procedencia documental.
+- 1380. Gestión de metadatos de clasificación por ámbito de autenticidad documental.
+- 1381. Gestión de metadatos de clasificación por ámbito de integridad documental.
+
+## Consolidación funcional — puntos 1382–1400 (2026-12-24)
+
+Los puntos 1382–1400 fueron aprobados conceptualmente por el usuario durante el análisis funcional. Se documentan sus objetivos, funciones, criterios y asuntos pendientes:
+
+### 1382. Gestión de metadatos de clasificación por ámbito de confidencialidad documental
+
+**Objetivo:** identificar documentos con información reservada o sensible y protegerlos frente a consultas, divulgaciones o usos no autorizados.
+
+**Funciones:** identificar documentos confidenciales; clasificarlos como públicos, internos, reservados o confidenciales; identificar datos personales y comerciales protegidos; registrar custodios; relacionar documentos con perfiles y permisos; establecer restricciones de consulta, descarga y distribución; registrar accesos relevantes e intentos no autorizados; conservar historial de clasificación; alertar sobre posibles divulgaciones y facilitar revisiones periódicas.
+
+**Criterio:** la etiqueta de confidencialidad no protege por sí sola el documento; se requieren controles efectivos de acceso, almacenamiento, transmisión y auditoría.
+
+**Pendiente:** niveles, reglas para datos personales, permisos, cifrado, conservación y excepciones legales.
+
+### 1383. Gestión de metadatos de clasificación por ámbito de privacidad documental
+
+**Objetivo:** identificar documentos con información relacionada con personas y proteger su privacidad durante el tratamiento en ROSLYNDER.
+
+**Funciones:** identificar datos personales y sus categorías; clasificar documentos por impacto en privacidad; registrar finalidades y responsables; establecer restricciones de acceso y uso; identificar conservación, anonimización y seudonimización; relacionar documentos con solicitudes de derechos de titulares; mantener trazabilidad y alertar sobre riesgos o incumplimientos.
+
+**Criterio:** privacidad y confidencialidad no son equivalentes. Un documento comercial puede ser confidencial sin contener datos personales, y un documento con datos personales requiere protección aunque no sea confidencial.
+
+**Pendiente:** categorías, finalidades, bases de legitimación, conservación, derechos y medidas conforme a la LOPDP de Ecuador.
+
+### 1384. Gestión de metadatos de clasificación por ámbito de disponibilidad documental
+
+**Objetivo:** determinar cuándo y bajo qué condiciones un documento está disponible para consulta, utilización o recuperación.
+
+**Funciones:** registrar estados disponible, restringido, suspendido y no disponible; fechas de inicio y fin; condiciones de habilitación o suspensión; relación con aprobación; disponibilidad pública o interna; responsables; disponibilidad de versiones anteriores; inaccesibilidad temporal; historial, búsquedas y alertas.
+
+**Criterio:** disponibilidad no significa acceso irrestricto; deben respetarse permisos, confidencialidad y privacidad.
+
+**Pendiente:** estados oficiales, reglas, períodos, responsables y relación con permisos.
+
+### 1385. Gestión de metadatos de clasificación por ámbito de vigencia documental
+
+**Objetivo:** determinar durante qué período un documento, política, procedimiento o versión mantiene validez para su aplicación.
+
+**Funciones:** registrar inicio y fin de vigencia; estados vigente, próximo a vencer, vencido o sin vigencia definida; acto o decisión que establece la vigencia; relación con versiones; documentos sustituidos; responsables; prevención de uso como referencia vigente cuando esté vencido; acceso histórico; alertas e historial de cambios.
+
+**Criterio:** vigencia no equivale a disponibilidad; un documento puede seguir disponible para consulta histórica sin ser válido para aplicar.
+
+**Pendiente:** reglas por tipo documental, fechas, responsables, renovaciones y tratamiento de documentos sustituidos.
+
+### 1386. Gestión de metadatos de clasificación por ámbito de obsolescencia documental
+
+**Objetivo:** identificar documentos cuyo contenido, estructura o información está desactualizada y evitar su uso como referencia vigente.
+
+**Funciones:** identificar documentos sujetos a obsolescencia; registrar estados actual, desactualizado, obsoleto o sustituido; causas; versiones sucesoras; revisiones por antigüedad; responsables; restricciones para presentarlos como vigentes; acceso histórico; fecha de declaración; alertas e historial.
+
+**Criterio:** antigüedad no implica obsolescencia; esta depende del contenido y su aplicabilidad.
+
+**Pendiente:** criterios, periodicidad de revisión, responsables, aprobación del cambio de estado y relación con conservación.
+
+### 1387. Gestión de metadatos de clasificación por ámbito de aplicabilidad documental
+
+**Objetivo:** determinar en qué procesos, áreas, actividades o situaciones debe utilizarse cada documento.
+
+**Funciones:** registrar ámbito general o específico; relacionar documentos con módulos, procesos, roles y funcionalidades; establecer condiciones de aplicación; identificar ámbitos donde ya no aplica; registrar excepciones; facilitar búsquedas; mantener trazabilidad y alertar cuando cambios funcionales requieran revisar documentos relacionados.
+
+**Criterio:** la aplicabilidad no concede permisos de consulta o modificación.
+
+**Pendiente:** catálogo de ámbitos, relaciones, responsables, excepciones y reglas ante cambios funcionales.
+
+### 1388. Gestión de metadatos de clasificación por ámbito de obligatoriedad documental
+
+**Objetivo:** determinar si el uso, cumplimiento, presentación o conservación de un documento es obligatorio, recomendado u opcional.
+
+**Funciones:** registrar nivel y motivo de obligatoriedad; relacionar el requisito con reglas de negocio, procesos y operaciones; establecer circunstancias de exigencia; registrar excepciones autorizadas y responsables; impedir avances solo cuando una regla válida lo requiera; registrar incumplimientos, pendientes e historial.
+
+**Criterio:** la obligatoriedad debe derivarse de una regla funcional, contractual o legal válida; no debe bloquearse una operación sin justificación.
+
+**Pendiente:** niveles, reglas por proceso, excepciones, responsables y consecuencias.
+
+### 1389. Gestión de metadatos de clasificación por ámbito de criticidad documental
+
+**Objetivo:** identificar documentos cuya pérdida, alteración, indisponibilidad o divulgación podría afectar significativamente operaciones, seguridad o cumplimiento.
+
+**Funciones:** clasificar niveles de criticidad; registrar impactos potenciales; identificar documentos esenciales y dependencias; relacionarlos con procesos y módulos; asignar custodia y recuperación; priorizar respaldos; registrar incidentes; facilitar recuperación prioritaria; generar alertas e historial de evaluaciones.
+
+**Criterio:** criticidad no equivale a confidencialidad; un documento crítico puede ser público o interno.
+
+**Pendiente:** niveles, impacto, prioridades de respaldo, tiempos de recuperación y responsables.
+
+### 1390. Gestión de metadatos de clasificación por ámbito de trazabilidad documental
+
+**Objetivo:** mantener un historial verificable del origen, creación, modificaciones, revisiones, aprobaciones, uso y destino de cada documento.
+
+**Funciones:** registrar origen, creador y fechas; mantener versiones; identificar revisores y aprobadores; registrar cambios y motivos; relacionar documentos con procesos y operaciones; conservar evidencias de acciones relevantes; identificar documentos derivados; reconstruir historial y proteger los registros frente a modificaciones no autorizadas.
+
+**Criterio:** la trazabilidad documental permite reconstruir acontecimientos relevantes, sin sustituir la auditoría general del sistema.
+
+**Pendiente:** eventos, conservación, nivel de detalle, protección y permisos de consulta.
+
+### 1391. Gestión de metadatos de clasificación por ámbito de responsabilidad documental
+
+**Objetivo:** identificar responsables de crear, mantener, revisar, aprobar, custodiar y actualizar documentos.
+
+**Funciones:** registrar responsables y funciones diferenciadas; relacionar responsabilidades con roles y permisos; mantener asignaciones, sustituciones, fechas e historial; detectar documentos sin responsable; permitir sustitutos autorizados; identificar responsabilidades compartidas y alertar sobre revisiones pendientes; aplicar separación de funciones cuando corresponda.
+
+**Criterio:** ser responsable no concede automáticamente permisos de consulta, modificación o aprobación.
+
+**Pendiente:** catálogo de responsabilidades, asignaciones, sustituciones y separación de funciones.
+
+### 1392. Gestión de metadatos de clasificación por ámbito de titularidad documental
+
+**Objetivo:** identificar a quién pertenece un documento, quién conserva sus derechos y bajo qué condiciones ROSLYNDER puede utilizarlo, almacenarlo o distribuirlo.
+
+**Funciones:** identificar titular y autor; diferenciar titularidad, autoría y responsabilidad; registrar procedencia, pertenencia a usuarios, empresas o ROSLYNDER; conservar condiciones de uso y autorización; relacionar licencias y restricciones; registrar transferencias, evidencias, titularidad desconocida, consultas e historial.
+
+**Criterio:** almacenar un documento no convierte a ROSLYNDER en su propietario ni concede autorización ilimitada de uso.
+
+**Pendiente:** titularidad, licencias, autorizaciones, contenidos de usuarios, derechos de terceros y reclamaciones.
+
+### 1393. Gestión de metadatos de clasificación por ámbito de licenciamiento documental
+
+**Objetivo:** registrar las condiciones bajo las cuales ROSLYNDER puede almacenar, reproducir, modificar, mostrar o distribuir documentos y contenidos digitales.
+
+**Funciones:** identificar documentos sujetos a licencia; registrar tipo, titular concedente, alcance, permisos, fechas, vencimientos y restricciones; relacionar licencias con documentos; conservar evidencias; identificar licencias vencidas o insuficientes; generar alertas e historial.
+
+**Criterio:** una licencia no transfiere automáticamente la titularidad; titular, autor y permisos concedidos deben mantenerse separados.
+
+**Pendiente:** catálogo, evidencias, alcance, renovaciones, vencimientos y reclamaciones.
+
+### 1394. Gestión de metadatos de clasificación por ámbito de autorización documental
+
+**Objetivo:** registrar y controlar autorizaciones para realizar acciones determinadas sobre documentos.
+
+**Funciones:** identificar documentos sujetos a autorización; registrar quién autoriza, destinatario, acciones permitidas (consulta, descarga, modificación o distribución), fechas, condiciones, restricciones, revocaciones, modificaciones, evidencias, alertas e historial.
+
+**Criterio:** la autorización documental no sustituye permisos de usuario ni licencias de propiedad intelectual.
+
+**Pendiente:** tipos, aceptación, evidencias, revocaciones, plazos y efectos sobre documentos ya utilizados.
+
+### 1395. Gestión de metadatos de clasificación por ámbito de consentimiento documental
+
+**Objetivo:** registrar consentimientos de personas cuando el tratamiento de datos personales o el uso de contenidos requiera consentimiento.
+
+**Funciones:** identificar titular y finalidad; registrar fecha, medio, alcance y versión del texto aceptado; diferenciar consentimientos otorgados, pendientes, rechazados y retirados; relacionarlos con tratamientos; registrar modificaciones y retiros; identificar tratamientos que pierdan esa base jurídica; generar alertas y mantener trazabilidad.
+
+**Criterio:** el consentimiento no es la única base de legitimación. No debe solicitarse cuando corresponda otra base jurídica ni interpretarse como autorización ilimitada.
+
+**Pendiente:** finalidades, aceptación, evidencias, retiros, menores de edad y relación con las bases legales de la LOPDP.
+
+### 1396. Gestión de metadatos de clasificación por ámbito de legitimidad documental
+
+**Objetivo:** identificar y documentar el fundamento jurídico que permite tratar información contenida en documentos.
+
+**Funciones:** registrar bases jurídicas aplicables; diferenciar consentimiento, obligación legal, ejecución contractual y otras bases reconocidas; relacionarlas con finalidades y categorías de datos; justificar la selección; identificar responsables; registrar cambios, documentos sin fundamento definido, revisiones, evidencias y alertas.
+
+**Criterio:** la existencia de un documento no demuestra por sí sola la legitimidad de su tratamiento; deben evaluarse finalidad, base jurídica y condiciones aplicables.
+
+**Pendiente:** catálogo conforme a la LOPDP de Ecuador, criterios, responsables, evidencias y revisión.
+
+### 1397. Gestión de metadatos de clasificación por ámbito de procedencia documental externa
+
+**Objetivo:** identificar documentos y contenidos originados fuera de ROSLYNDER y registrar su fuente y condiciones de incorporación.
+
+**Funciones:** registrar fuente, proveedor, emisor o persona que lo entrega; fechas de recepción e incorporación; clasificar fuentes oficiales, comerciales, particulares o desconocidas; guardar referencias originales; identificar importaciones externas; registrar condiciones de uso; detectar procedencia no verificable; relacionar originales y versiones incorporadas; mantener historial.
+
+**Criterio:** registrar una fuente no significa que ROSLYNDER haya comprobado autenticidad o confiabilidad.
+
+**Pendiente:** catálogo de fuentes, evidencias, niveles de verificación y reglas de importación.
+
+### 1398. Gestión de metadatos de clasificación por ámbito de autenticidad documental externa
+
+**Objetivo:** verificar si documentos externos son auténticos y corresponden a la persona, empresa u organización emisora declarada.
+
+**Funciones:** identificar documentos sujetos a validación; registrar emisor y mecanismos de comprobación; conservar resultados y evidencias; diferenciar verificados, no verificados, rechazados y pendientes; registrar fechas y responsables; detectar modificaciones posteriores; generar alertas; permitir nuevas verificaciones e historial.
+
+**Criterio:** logotipos, firmas escaneadas o apariencia oficial no demuestran por sí solos autenticidad; se requieren evidencias apropiadas y fuentes confiables.
+
+**Pendiente:** métodos, fuentes oficiales, niveles, responsables y tratamiento de documentos sospechosos.
+
+### 1399. Gestión de metadatos de clasificación por ámbito de integridad documental externa
+
+**Objetivo:** verificar que los documentos externos no hayan sufrido modificaciones no autorizadas desde su recepción o validación.
+
+**Funciones:** registrar integridad inicial y referencia verificable del original; detectar modificaciones; diferenciar íntegros, modificados, dañados y pendientes; registrar fechas y evidencias; relacionar comprobaciones con versiones; alertar sobre cambios inesperados; identificar responsables; permitir nuevas comprobaciones e historial.
+
+**Criterio:** la integridad permite detectar cambios, pero no demuestra que el contenido original sea verdadero o legítimo.
+
+**Pendiente:** mecanismos, algoritmos de huella digital, almacenamiento de originales, versionado y tratamiento de archivos dañados.
+
+### 1400. Gestión de metadatos de clasificación por ámbito de confiabilidad documental
+
+**Objetivo:** evaluar y registrar el nivel de confianza de un documento según su fuente, autenticidad, integridad, actualidad y evidencias disponibles.
+
+**Funciones:** registrar criterios y niveles; diferenciar documentos confiables, condicionados, no verificados y no confiables; relacionar evaluación con procedencia, autenticidad e integridad; conservar evidencias, responsables y fechas; actualizar evaluaciones; identificar contradicciones; generar alertas y mantener historial y justificaciones.
+
+**Criterio:** la confiabilidad debe basarse en evidencias verificables, no solo en reputación de la fuente, y no equivale a exactitud absoluta.
+
+**Pendiente:** criterios, niveles, ponderaciones, responsables, revisiones y tratamiento de documentos contradictorios.
+
+### Criterios transversales y pendientes
+
+- Los puntos 1382–1400 son requisitos funcionales aprobados conceptualmente, no funcionalidades implementadas ni compromiso automático de MVP.
+- Mantener separados confidencialidad, privacidad, disponibilidad, vigencia, obsolescencia, aplicabilidad, obligatoriedad, criticidad, trazabilidad, responsabilidad, titularidad, licenciamiento, autorización, consentimiento y legitimidad.
+- Mantener separados procedencia, autenticidad, integridad y confiabilidad: se relacionan, pero no son equivalentes.
+- Los catálogos, niveles, reglas, responsables, plazos, permisos, estándares, algoritmos, proveedores y mecanismos técnicos no definidos permanecen pendientes.
+- Los aspectos de privacidad, legitimidad, titularidad, licencias y autorizaciones deberán validarse conforme a la normativa aplicable en Ecuador, incluida la LOPDP cuando corresponda.
+- No se asigna automáticamente ningún punto al MVP ni se presume implementación técnica.
+
+**Fuente:** análisis funcional de ROSLYNDER y aprobaciones expresas del usuario en la conversación del 2026-12-24. GitHub es la fuente principal; Notion conserva la copia de consulta y memoria compartida.
