@@ -337,3 +337,82 @@ ROSLYNDER contempla una capa propia de integración de IA para desacoplar los as
 **819. Marca e identidad corporativa.** Gestionar nombre, logotipo, colores, tipografías, lineamientos, usos, protección e historial; distinguir marca registrada y dominio.
 
 **Pendiente de aprobación:** el punto 793, gestión de proveedores de servicios de pago, sigue propuesto porque no se recuperó confirmación explícita. Los puntos 791–792 y 794–819 fueron aprobados conceptualmente.
+
+
+## Consolidación funcional — puntos 1545–1574 (2026-12-26)
+
+Los puntos 1545–1574 fueron aprobados conceptualmente por el usuario. Amplían la importación e integración de sistemas empresariales, la gestión de proveedores tecnológicos y el ciclo de vida de los servicios contratados.
+
+### 1545–1551. Importación, integración y administración
+
+**1545. Importación de información comercial desde archivos externos.** Permitir importar Excel/CSV de productos, inventarios, listas de precios, proveedores, clientes y operaciones externas autorizadas. Incluir mapeo de columnas, vista previa, detección de errores y duplicados, corrección o exclusión de registros, procedencia y fecha. La empresa revisa y confirma; no se sobrescribe información sin autorización.
+
+**1546. Sincronización de información con sistemas externos.** Conectar ERP, contabilidad, inventario y otros sistemas, con sincronización unidireccional o bidireccional de datos autorizados. Configurar tipos de datos, frecuencia, historial y resolución de conflictos. Las integraciones son opcionales y no alteran automáticamente pedidos confirmados ni históricos.
+
+**1547. Gestión de conexiones e integraciones empresariales.** Ofrecer un panel para consultar conexiones activas, inactivas, pendientes o con errores; administrar permisos por información, sucursal y actividad; activar, pausar o desconectar; renovar autorizaciones y consultar responsables e historial. Desconectar no elimina los datos ya registrados.
+
+**1548. Gestión de errores y recuperación de sincronizaciones.** Detectar y clasificar errores, mostrar registros procesados y fallidos, permitir reintentos seguros sin duplicados y registrar conflictos y recuperaciones. La reversión solo será controlada y segura; no se revertirán automáticamente pedidos, pagos o documentos confirmados.
+
+**1549. Centro de actividad e integración empresarial.** Centralizar la consulta de integraciones, importaciones, exportaciones, sincronizaciones, errores y conflictos, con filtros, responsables, reportes y acceso al detalle. Es una vista informativa; no sustituye inventario, contabilidad, pedidos ni auditoría y respeta permisos.
+
+**1550. Gestión de límites y consumo de integraciones empresariales.** Controlar solicitudes, consumo y frecuencia por integración o plan, con métricas, alertas, historial y posibles restricciones temporales ante consumo anormal. Los límites deben ser transparentes y no bloquear el marketplace ni operaciones confirmadas.
+
+**1551. Catálogo de integraciones y servicios compatibles.** Publicar integraciones y servicios de contabilidad, ERP, inventario, facturación, logística, pagos y otros, indicando funciones, costos, requisitos, versiones y estado (oficial, tercero o en evaluación). La inclusión en el catálogo no constituye garantía de calidad o compatibilidad absoluta.
+
+### 1552–1556. Proveedores, desarrolladores y calidad
+
+**1552. Registro y administración de proveedores tecnológicos.** Permitir a proveedores y desarrolladores registrar sus sistemas, servicios, documentación, condiciones y contactos. Evaluar aspectos técnicos y de seguridad, versiones e incidencias; suspender integraciones riesgosas. El registro no concede acceso automático a datos empresariales.
+
+**1553. Portal de desarrolladores e integradores externos.** Proporcionar documentación API, autenticación y autorización, entorno de pruebas separado, credenciales de prueba, versiones, ejemplos, diagnóstico y registro de aplicaciones con permisos y límites. No habilitar acceso libre a datos reales.
+
+**1554. Gestión del ciclo de vida de las integraciones.** Administrar estados desde solicitud, desarrollo y pruebas hasta evaluación, aprobación, activación, suspensión y retiro. Registrar versiones, compatibilidad, mantenimiento, avisos y transición. El desarrollo no accede a operaciones reales; suspender bloquea nuevas operaciones de la integración y retirar no elimina datos existentes.
+
+**1555. Evaluación y seguimiento de la calidad de las integraciones.** Medir disponibilidad, tiempos de respuesta, errores, interrupciones, sincronización y seguridad. Conservar historial, alertas y acciones correctivas, distinguiendo fallos de ROSLYNDER, proveedor o conexión. Los indicadores no atribuyen responsabilidad automáticamente.
+
+**1556. Gestión de incidentes de seguridad en integraciones.** Detectar accesos anormales o credenciales comprometidas, registrar incidentes, revocar permisos, suspender conexiones proporcionalmente, notificar, conservar evidencias, investigar y gestionar recuperación/reactivación. Una alerta no confirma por sí sola un ataque; aplicar la normativa de protección de datos.
+
+### 1557–1564. Acuerdos, costos, conflictos y continuidad
+
+**1557. Responsabilidades y acuerdos de servicio de integraciones externas.** Documentar responsabilidades, disponibilidad, soporte, tiempos de respuesta, mantenimientos, seguridad, datos, continuidad, suspensión y terminación. Registrar acuerdos e incumplimientos; ROSLYNDER no asume automáticamente la responsabilidad por fallos de terceros.
+
+**1558. Gestión de costos y facturación de integraciones externas.** Mostrar costos de ROSLYNDER y de terceros, tarifas fijas o variables, consumo y transacciones, acumulados, facturas, renovaciones, vencimientos y cambios. No ejecutar cobros externos sin autorización; cada proveedor responde por sus cobros y documentos.
+
+**1559. Valoraciones y opiniones sobre proveedores tecnológicos.** Permitir valoraciones de usuarios que hayan utilizado el servicio, comentarios, evidencias y respuestas del proveedor. Mantener historial, reportes y revisión contra manipulación. Una opinión no demuestra por sí sola incumplimiento.
+
+**1560. Resolución de conflictos entre empresas y proveedores tecnológicos.** Registrar reclamaciones sobre servicios, integraciones, cobros, interrupciones o incumplimientos; incluir partes, motivos, evidencias, respuestas, comunicaciones, acuerdos, revisión y estado. ROSLYNDER facilita el proceso, pero no actúa automáticamente como juez o árbitro ni modifica pagos, facturas o contratos por sí mismo.
+
+**1561. Protección y portabilidad de los datos al finalizar una integración.** Permitir exportar datos empresariales en formatos utilizables, consultar intercambios y pendientes, transferir información a otra integración y conservar los registros propios de ROSLYNDER. Respetar derechos de terceros, permisos, obligaciones legales y trazabilidad de exportaciones.
+
+**1562. Continuidad operativa cuando una integración externa deja de funcionar.** Permitir operar directamente en ROSLYNDER, indicar datos desactualizados y pendientes, registrar cambios manuales con origen y responsable, mantener colas de sincronización y evitar sobrescrituras al reanudar. Las operaciones independientes del sistema no deben bloquearse; la sincronización posterior requiere controles.
+
+**1563. Gestión de respaldos y recuperación de información de integraciones.** Respaldar datos y configuraciones relevantes, mantener versiones, permitir recuperación controlada y probar restauraciones. Proteger respaldos, limitar accesos y evitar duplicar operaciones al recuperar.
+
+**1564. Monitoreo de disponibilidad y continuidad de servicios externos.** Supervisar disponibilidad, lentitud, intermitencia, interrupciones y mantenimientos; registrar duración, frecuencia, avisos y origen cuando sea comprobable. No atribuir responsabilidad sin evidencia ni bloquear funciones independientes.
+
+### 1565–1571. Dependencias, continuidad y gobierno del ecosistema
+
+**1565. Gestión de dependencias tecnológicas empresariales.** Identificar sistemas externos y procesos que dependen de ellos, criticidad, impacto, alternativas y dependencia de un único proveedor. Cada empresa define criticidad y confidencialidad; ROSLYNDER no cambia conexiones automáticamente.
+
+**1566. Planificación y pruebas de continuidad de integraciones.** Registrar planes, procedimientos alternativos, pruebas controladas, recuperación, sincronización posterior, resultados, tiempos, errores y mejoras. Evitar interrumpir producción sin autorización; una prueba exitosa no garantiza ausencia futura de incidentes.
+
+**1567. Indicadores globales de salud del ecosistema de integraciones.** Ofrecer a la administración métricas de integraciones activas, suspendidas o retiradas, disponibilidad, rendimiento, incidencias, consumo, incidentes de seguridad y tendencias. No revelar datos privados ni imponer sanciones automáticas; distinguir métricas reales, estimadas y alertas.
+
+**1568. Gestión de auditorías de integraciones y proveedores tecnológicos.** Registrar alcance, permisos, accesos, credenciales, acuerdos, incidentes, cumplimiento, hallazgos, evidencias, respuestas, acciones correctivas y seguimiento. Aplicar acceso mínimo y confidencialidad; un hallazgo no implica incumplimiento confirmado.
+
+**1569. Gestión de certificaciones y acreditaciones tecnológicas.** Registrar entidad emisora, alcance, documentos, vigencia y renovación de certificaciones. Distinguir declaraciones de verificaciones; no mostrar certificaciones vencidas como vigentes ni presentar evaluaciones internas como acreditaciones oficiales.
+
+**1570. Transparencia y ficha pública de proveedores tecnológicos.** Mostrar proveedor, servicios e integraciones, estado de evaluación/habilitación, certificaciones, valoraciones, indicadores disponibles, condiciones y soporte. Publicar solo información autorizada y suficientemente sustentada; los indicadores no son garantía absoluta.
+
+**1571. Gestión de categorías y especialidades de proveedores tecnológicos.** Clasificar proveedores por especialidad —ERP, contabilidad, inventario, facturación, logística, pagos, seguridad y otras—, sectores y tamaños de empresa. Permitir múltiples especialidades y filtros; distinguir categorías declaradas de verificadas. La clasificación no equivale a certificación.
+
+### 1572–1574. Contratación y ciclo de vida de servicios tecnológicos
+
+**1572. Solicitudes y contratación de servicios tecnológicos.** Permitir que las empresas soliciten información y cotizaciones, describan necesidades, reciban y comparen propuestas, acepten o rechacen y documenten acuerdos o contratos. Una solicitud no es contratación; la aceptación debe ser expresa. Los contratos y pagos pueden realizarse fuera de ROSLYNDER.
+
+**1573. Gestión del ciclo de vida de los servicios tecnológicos contratados.** Registrar proveedor, servicio, alcance, precio, condiciones, inicio, vigencia y renovación; seguir implementación, soporte, mantenimiento, cambios, suspensiones, cancelaciones y finalización. Contratar no significa que el servicio esté implementado o funcionando. Las modificaciones relevantes requieren aceptación y el cierre no elimina automáticamente registros ni documentos.
+
+**1574. Gestión de entregables y aceptación de servicios tecnológicos.** Registrar entregables acordados —instalación, configuración, migración, capacitación o módulos—, responsables, fechas, avances y evidencias. Permitir revisión y pruebas, aceptación expresa, rechazo justificado o solicitud de correcciones; conservar versiones e historial. Una entrega realizada no equivale a aceptación y ROSLYNDER no certifica técnicamente el resultado por defecto.
+
+**Pendientes transversales:** renovaciones automáticas, garantías, niveles de soporte, plazos de aceptación, plantillas de entregables, criterios de pruebas y procedimientos de suspensión quedan para definición posterior.
+
+**Estado:** puntos 1545–1574 aprobados conceptualmente al 2026-12-26; no implican implementación ni inclusión automática en el MVP.
