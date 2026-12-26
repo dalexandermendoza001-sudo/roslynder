@@ -207,3 +207,44 @@ Aprobados conceptualmente; herramientas, métricas, estructura física y arquite
 - No se aprueban aquí microservicios, balanceadores, alta disponibilidad, autoescalado, proveedores, herramientas, presupuestos ni objetivos cuantitativos.
 - RTO, RPO, disponibilidad, capacidad, límites de gasto, métricas y criterios de separación de servicios requieren análisis posterior.
 - Los eventos internos, APIs y mensajería se aplicarán de forma gradual; no deben introducir complejidad distribuida antes de que exista una necesidad demostrable.
+
+
+## Consolidación funcional — puntos 1634–1658 (2026-12-26)
+
+Se incorporan los puntos 1634–1658, aprobados conceptualmente por el usuario, relativos a protección operativa, resiliencia, conectividad y gestión del contenido multimedia:
+
+- **1634. Protección contra abusos y consumo automatizado:** detectar solicitudes repetitivas, automatización abusiva y extracción masiva; aplicar límites proporcionales y temporales, distinguir robots autorizados y conservar trazabilidad y revisión administrativa.
+- **1635. Reputación y confiabilidad de clientes e integraciones:** mantener indicadores internos basados en historial técnico, cumplimiento de cuotas y errores; permitir revisión y recuperación de la clasificación. No es una calificación comercial pública.
+- **1636. Aislamiento de fallos entre clientes:** contener errores de un cliente o integración, limitar recursos y evitar que afecten a otros; registrar y revisar las medidas aplicadas.
+- **1637. Resiliencia y tolerancia a fallos:** mantener servicios esenciales ante fallos parciales, usar reintentos controlados y recuperación segura, evitar operaciones duplicadas y comprobar integridad.
+- **1638. Consistencia e integridad de datos distribuidos:** coordinar cambios entre módulos y sistemas externos, detectar discrepancias y conciliar información, con atención especial a inventarios, pedidos, precios y transacciones.
+- **1639. Mensajería y comunicación entre servicios:** gestionar colas, mensajes pendientes, reintentos, prioridades, estados e idempotencia para desacoplar tareas secundarias de las operaciones principales.
+- **1640. Eventos y trazabilidad de operaciones:** definir acontecimientos del sistema, su origen e identificador, y permitir que módulos reaccionen de forma desacoplada, diferenciando eventos operativos de auditoría y seguridad.
+- **1641. Experiencia offline y contenido disponible sin conexión:** permitir consultar contenido previamente descargado y sincronizar al recuperar conectividad; identificar información posiblemente desactualizada y limitar operaciones que requieren validación del servidor.
+- **1642. Almacenamiento inteligente y caché por dispositivo:** priorizar contenido útil, controlar duplicados, vigencia, calidad y espacio local, y permitir al usuario administrar la caché.
+- **1643. Sincronización inteligente entre dispositivos:** coordinar preferencias, favoritos, tiendas y publicaciones guardadas, resolver conflictos y proteger la información de cada cuenta.
+- **1644. Ahorro de datos y conectividad adaptativa:** adaptar calidad, reproducción, precarga y descargas a la conexión y preferencias, reduciendo consumo móvil y transferencia innecesaria.
+- **1645. Continuidad de navegación y recuperación de sesiones:** restaurar filtros, posición y formularios seguros tras interrupciones, sin mantener autenticaciones indefinidamente ni debilitar la seguridad.
+- **1646. Sincronización de operaciones pendientes:** conservar acciones offline en una cola local, validar vigencia y disponibilidad al reconectar y evitar duplicados. Ninguna compra, reserva o transacción se confirma antes de la validación del servidor.
+- **1647. Actualización de contenido en tiempo real:** actualizar precios, disponibilidad, pedidos y publicaciones según criticidad, distinguiendo datos que requieren validación inmediata de contenido que puede actualizarse después.
+- **1648. Notificaciones inteligentes y adaptativas:** clasificar, priorizar, agrupar y entregar notificaciones pendientes sin duplicados, respetando preferencias y canales autorizados.
+- **1649. Distribución eficiente de contenido multimedia:** utilizar CDN y optimización de archivos para mejorar entrega, reducir carga del origen y medir transferencia; la CDN complementa, pero no sustituye, el almacenamiento ni la caché local.
+- **1650. Almacenamiento de objetos y archivos multimedia:** separar archivos originales y derivados de la base de datos; MySQL/MariaDB conserva metadatos y referencias, Object Storage conserva archivos y CDN los distribuye. Evaluar compatibilidad S3 API para reducir dependencia de proveedor.
+- **1651. Ciclo de vida de archivos multimedia:** registrar titularidad y relaciones, conservar originales y derivados, gestionar archivos huérfanos, retención, recuperación y eliminación sin romper referencias ni obligaciones de trazabilidad.
+- **1652. Seguridad y validación de archivos cargados:** verificar formato real, extensión, tamaño e integridad; analizar contenido malicioso, asignar identificadores internos y controlar acceso y descargas.
+- **1653. Procesamiento multimedia automatizado:** generar miniaturas y variantes optimizadas, procesar videos y resoluciones en segundo plano, controlar errores y conservar originales.
+- **1654. Moderación de contenido multimedia:** combinar detección automática, reportes y revisión humana; registrar decisiones y permitir revisión o apelación. Una alerta automática no prueba incumplimiento.
+- **1655. Derechos de uso y propiedad intelectual de archivos:** exigir autorización para publicar, recibir reclamaciones, gestionar evidencias y solicitudes de retiro, y conservar trazabilidad de decisiones.
+- **1656. Accesibilidad del contenido multimedia:** incorporar textos alternativos, subtítulos, transcripciones y controles accesibles; extender accesibilidad a formularios, botones, catálogos y navegación.
+- **1657. Analítica de consumo multimedia:** medir visualizaciones, carga, transferencia, formatos, caché/CDN y reproducción, priorizando métricas agregadas y minimización de datos personales.
+- **1658. Búsqueda e indexación multimedia:** relacionar archivos con productos, tiendas y publicaciones; indexar descripciones y etiquetas, actualizar índices y contemplar búsqueda visual como evolución futura.
+
+### Criterios transversales y pendientes
+
+- Los puntos son requisitos funcionales aprobados conceptualmente, no funcionalidades implementadas ni compromiso automático de MVP.
+- El funcionamiento offline permite consultar contenido almacenado, pero no sustituye validaciones del servidor para inventario, precios, pedidos, reservas o pagos.
+- La arquitectura inicial no obliga a adoptar microservicios ni a contratar inmediatamente CDN o almacenamiento externo. La selección de proveedor, regiones, costos, cuotas, formatos, límites y retenciones permanece pendiente.
+- Los controles automáticos deben ser proporcionales, explicables cuando corresponda y sujetos a revisión; las alertas no constituyen por sí solas prueba de abuso o infracción.
+- Se mantienen pendientes las políticas concretas de caché, sincronización, seguridad de archivos, moderación, accesibilidad, analítica, indexación y recuperación.
+
+**Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-26.
