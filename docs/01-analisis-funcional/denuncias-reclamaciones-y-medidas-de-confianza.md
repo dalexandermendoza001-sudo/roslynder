@@ -807,3 +807,62 @@ Los puntos 1382–1400 fueron aprobados conceptualmente por el usuario durante e
 - No se asigna automáticamente ningún punto al MVP ni se presume implementación técnica.
 
 **Fuente:** análisis funcional de ROSLYNDER y aprobaciones expresas del usuario en la conversación del 2026-12-24. GitHub es la fuente principal; Notion conserva la copia de consulta y memoria compartida.
+
+
+## Consolidación funcional — puntos 1401–1488 (2026-12-25)
+
+**Fase:** análisis funcional. **Estado general:** el usuario aprobó conceptualmente los puntos 1401–1488. Esta consolidación conserva únicamente los títulos y detalles recuperados de la conversación y señala expresamente las brechas de recuperación; no completa por inferencia los puntos cuyo contenido individual no está disponible. **Fuente:** conversaciones de análisis funcional ROSLYNDER del 2026-12-25.
+
+### Evidencias y confiabilidad documental (1401–1415)
+
+- **1401. Gestión de evidencias que sustentan la confiabilidad documental — aprobado conceptualmente.** Considerar evidencias que respalden la confiabilidad de documentos. Pendientes recuperados: formatos, validación, responsables, conservación y tratamiento de evidencias contradictorias.
+- **1402. Gestión de evaluación de pertinencia y suficiencia de evidencias documentales — aprobado conceptualmente.** Evaluar si las evidencias son pertinentes y suficientes, sin exigir todavía un conjunto universal de documentos obligatorios. Distinguir identidad personal, actividad económica y relación o autorización respecto del negocio. Pendientes: criterios, niveles, evaluadores, contradicciones e iteración de la evaluación.
+- **1403. Gestión de resultados y estados de verificación documental — aprobado conceptualmente.** Registrar resultados y estados de la verificación. Pendientes: estados exactos, transiciones, facultades para modificarlos y comunicación.
+- **1404. Gestión de comunicación de resultados de verificación — aprobado conceptualmente.** Comunicar recepción, revisión, verificación, solicitudes, rechazos, actualizaciones y cambios. Pendientes: canales, frecuencia, plazos, recordatorios y tratamiento de fallos de comunicación.
+- **1405. Gestión de actualización y renovación de evidencias documentales — aprobado conceptualmente.** Permitir actualizar o renovar evidencias y conservar su historial; puede requerirse una nueva evaluación. Pendientes: plazos, alertas y reglas de vencimiento.
+- **1406–1410 — aprobados conceptualmente; detalle parcial recuperado.** El historial identifica gestión de revocación o pérdida de vigencia; impugnación y revisión; auditoría; acceso y consulta; y protección y confidencialidad de evidencias/documentos. Pendientes recuperados en conjunto: responsables, procedimientos, plazos, efectos, conflictos de interés, eventos auditables, permisos, conservación, cifrado, filtraciones y eliminación.
+- **1411–1415 — aprobados conceptualmente; detalle parcial recuperado.** El historial identifica disposición final, portabilidad, interoperabilidad y validación externa, evidencias aportadas por terceros e inconsistencias documentales. Los títulos formales y criterios individuales no se recuperaron completamente; no se completan por inferencia.
+
+### Brecha de recuperación (1416–1458)
+
+El historial disponible confirma la aprobación conceptual del tramo 1401–1488, pero no contiene los títulos ni las descripciones individuales de los puntos **1416–1458**. Se deja constancia de esta brecha para recuperarlos desde la conversación fuente antes de cerrar la documentación detallada. No se asignan títulos ni reglas por suposición.
+
+### Expedientes, incidencias, cuentas y perfiles (1459–1463)
+
+- **1459. Clasificación y categorización de expedientes disciplinarios — aprobado conceptualmente.** Separar la clasificación del expediente del historial de incidencias y de la evaluación de cumplimiento.
+- **1460. Historial consolidado de incidencias por usuario — aprobado conceptualmente.** Relacionar expedientes, resultados y medidas; diferenciar denuncias de incumplimientos confirmados. Pendiente: tratamiento de varios perfiles económicos e incidencias personales frente a comerciales.
+- **1461. Relación entre incidencias, cuentas y perfiles económicos — aprobado conceptualmente.** Atribuir cada incidencia al sujeto y contexto correctos; distinguir cuenta, perfil y representante, sin trasladar automáticamente responsabilidades. Pendiente: casos de una persona que opera en varios perfiles.
+- **1462. Identificación de incidencias que afectan a múltiples perfiles económicos — aprobado conceptualmente.** Relacionar perfiles afectados sin duplicar innecesariamente la investigación; conservar expedientes individuales, distinguir evidencias compartidas y particulares y permitir decisiones por perfil. Pendiente: cuándo mantener expedientes independientes y cuándo coordinar investigaciones y evidencias.
+- **1463 — aprobado conceptualmente según el estado general del tramo; título y descripción individual no recuperados.** No se reconstruye por inferencia.
+
+### Identidad, confianza y reputación comercial (1464–1488)
+
+- **1464. Verificación de identidad del comprador y confirmación segura de operaciones — aprobado conceptualmente.** Distinguir identidad de la cuenta de identidad o autorización de quien recibe; aplicar verificación progresiva y códigos únicos vinculados al pedido para retiro o entrega.
+- **1465. Niveles de confianza y verificación progresiva del comprador — aprobado conceptualmente.** Diferenciar cuenta registrada, identidad verificada, historial comercial y comprador de confianza, sin tratar a usuarios nuevos como sospechosos por defecto.
+- **1466. Prevención de fraude e incumplimientos en operaciones de compra — aprobado conceptualmente.** Detectar patrones sospechosos y aplicar alertas, revisión y medidas proporcionales.
+- **1467. Sistema de calificaciones recíprocas, reputación por actividad económica y trazabilidad de evaluadores — aprobado conceptualmente.** Separar reputación general y por actividad; conservar la trazabilidad de la operación y evitar que varios perfiles del mismo titular aparenten evaluadores independientes.
+- **1468. Prevención de manipulación, represalias y calificaciones fraudulentas — aprobado conceptualmente.** Vincular calificaciones a operaciones reales; permitir impugnación y revisión; no confundir una valoración negativa legítima con fraude.
+- **1469. Gestión, conservación y acceso controlado a evidencias de operaciones comerciales — aprobado conceptualmente.** Conservar registros de pedidos, fotografías, códigos de entrega, comprobantes, mensajes y evidencias de recepción e incidencias. Las grabaciones de audio no se incorporan como práctica predeterminada; cualquier consideración futura requiere evaluación jurídica y controles de privacidad.
+- **1470. Integridad, autenticidad y cadena de custodia de evidencias — aprobado conceptualmente.** Registrar procedencia, operación, fecha, tipo, integridad, accesos y estado; conservar originales e historial. La integridad no demuestra por sí sola la veracidad del contenido.
+- **1471. Derecho de respuesta y contradicción de evidencias — aprobado conceptualmente.** Notificar, permitir respuestas y aportación o cuestionamiento de evidencias, y diferenciar medidas preventivas de sanciones definitivas.
+- **1472. Resolución imparcial de reclamaciones y apelaciones — aprobado conceptualmente.** Resolver con criterios objetivos, motivación, registro, revisión y escalamiento, evitando favoritismos por reputación, tamaño o antigüedad.
+- **1473. Transparencia y explicación de decisiones sobre reputación y confianza — aprobado conceptualmente.** Explicar criterios, intervención humana o automática, vigencia y mecanismos de apelación, sin divulgar controles antifraude sensibles.
+- **1474. Supervisión y auditoría del sistema de reputación — aprobado conceptualmente.** Revisar patrones, perfiles relacionados, cambios, reclamaciones, insignias, sesgos y decisiones automatizadas.
+- **1475. Protección contra discriminación y uso indebido de la reputación — aprobado conceptualmente.** No penalizar automáticamente cuentas nuevas ni por una sola valoración; no usar datos sensibles ni confundir capacidad económica con confiabilidad.
+- **1476. Recuperación y reconstrucción de la reputación comercial — aprobado conceptualmente.** Permitir evolución de la reputación considerando incidentes y operaciones posteriores, sin borrar automáticamente antecedentes legítimos.
+- **1477. Gestión de reputación ante cambios de titularidad de perfiles económicos — aprobado conceptualmente.** Separar reputación personal, del titular y del negocio; conservar trayectoria del establecimiento y registrar cambios verificables.
+- **1478. Reputación de establecimientos con múltiples responsables — aprobado conceptualmente.** Distinguir propietario, administrador, encargado y empleados; atribuir acciones y responsabilidades al nivel correspondiente.
+- **1479. Reputación de perfiles económicos con sucursales o establecimientos asociados — aprobado conceptualmente.** Conservar historial propio por sucursal y evitar atribuciones injustas entre establecimientos.
+- **1480. Consolidación de reputación entre sucursales y empresa matriz — aprobado conceptualmente.** Permitir una vista consolidada sin sustituir el historial individual de cada sucursal; fórmula y tratamiento de franquicias quedan pendientes.
+- **1481. Reputación de franquicias y establecimientos que comparten una marca — aprobado conceptualmente.** Compartir marca no transfiere automáticamente reputación ni responsabilidad; identificar cada operador y mostrar consolidados con contexto.
+- **1482. Reputación de vendedores que operan en varias plataformas — aprobado conceptualmente.** Construir reputación ROSLYNDER con operaciones verificadas dentro de la plataforma; referencias externas no se convierten automáticamente en calificaciones.
+- **1483. Portabilidad y conservación de la reputación comercial — aprobado conceptualmente.** Cambios de nombre o cuenta no borran historial legítimo; la sucesión comercial debe verificarse y no transfiere automáticamente reputación personal.
+- **1484. Protección de la reputación ante el cierre definitivo de un negocio — aprobado conceptualmente.** Distinguir cierres temporales y definitivos, conservar historial legítimo y no atribuir la reputación del negocio cerrado a otro que ocupe el mismo local.
+- **1485. Reactivación de negocios y recuperación de perfiles comerciales — aprobado conceptualmente.** Verificar autorización, conservar historial y revisar sanciones, pedidos y reclamaciones pendientes antes de reactivar.
+- **1486. Gestión de negocios abandonados y perfiles comerciales sin responsable activo — aprobado conceptualmente.** Distinguir abandono de pérdida de acceso, prevenir operaciones sin atención y habilitar recuperación controlada sin borrar obligaciones.
+- **1487. Transferencia controlada de la administración de negocios — aprobado conceptualmente.** Verificar la transferencia, diferenciar roles, revocar permisos anteriores y conservar historial y obligaciones; no transferir credenciales ni reputaciones personales.
+- **1488. Protección ante disputas por la propiedad de un negocio — aprobado conceptualmente.** Registrar reclamaciones y documentación, restringir cambios sensibles cuando exista disputa relevante, permitir pruebas y respuestas y no sustituir a la autoridad competente en controversias legales.
+
+### Alcance y pendientes comunes (1401–1488)
+
+Estos puntos son decisiones funcionales aprobadas conceptualmente; no representan funcionalidades implementadas ni compromiso automático de MVP. Los criterios probatorios, formatos, estados, responsables, permisos, plazos, conservación, reglas de sucesión y mecanismos técnicos permanecen pendientes cuando no fueron definidos. Los aspectos legales y el tratamiento de datos deberán validarse conforme a la normativa aplicable, incluida la LOPDP de Ecuador. Los puntos 1416–1458 y el detalle individual del 1463 deberán recuperarse de la fuente original antes de cerrar su documentación.
