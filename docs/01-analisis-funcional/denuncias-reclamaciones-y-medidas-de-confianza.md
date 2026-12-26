@@ -878,7 +878,19 @@ Los puntos 1382–1400 fueron aprobados conceptualmente por el usuario durante e
 - **1450. Gestión de excepciones a políticas disciplinarias — aprobado conceptualmente.** Admitir excepciones justificadas, delimitadas y autorizadas, con alcance, vigencia, responsable, condiciones y revisión; no borrar incumplimientos ni evidencias.
 - **1451. Registro y trazabilidad de excepciones disciplinarias — aprobado conceptualmente.** Registrar política afectada, solicitud, justificación, evidencia, persona solicitante, responsable que autoriza, alcance, duración y condiciones. Mantener historial de cambios y permitir revisión por personal autorizado. La excepción no elimina el expediente ni oculta el incumplimiento original.
 
-**Pendientes transversales:** plazos, criterios probatorios, niveles de autorización, responsables, matrices de gravedad, permisos, conservación, notificaciones y validación jurídica.
+## Consolidación funcional — puntos 1452–1458 (2026-12-25)
+
+**Estado:** los siete puntos fueron aprobados conceptualmente por el usuario. Esta actualización recupera y documenta el tramo inmediatamente posterior al punto 1451. Los detalles operativos no definidos permanecen pendientes; no implica implementación ni inclusión automática en el MVP.
+
+- **1452. Revisión y revocación de excepciones disciplinarias — aprobado conceptualmente.** Revisar las excepciones durante su vigencia o cuando cambien las circunstancias; modificarlas o revocarlas si dejan de estar justificadas o no se cumplen sus condiciones. Registrar fundamento, responsable, fecha, efectos y comunicación, conservando el historial y sin borrar actuaciones previas.
+- **1453. Prevención del abuso de excepciones disciplinarias — aprobado conceptualmente.** Detectar patrones de uso reiterado, concentraciones o solicitudes que puedan eludir políticas. Aplicar controles, revisión y límites proporcionales; una alerta no demuestra por sí sola abuso ni constituye una sanción.
+- **1454. Conflictos de interés en decisiones disciplinarias — aprobado conceptualmente.** Identificar, declarar y gestionar relaciones o intereses que puedan comprometer la imparcialidad. Prever abstención o sustitución del responsable y registrar la gestión adoptada.
+- **1455. Separación de funciones en procedimientos disciplinarios — aprobado conceptualmente.** Diferenciar, según el caso y los recursos disponibles, recepción, investigación, supervisión, decisión y revisión. Evitar que una sola persona controle indebidamente todo el procedimiento y documentar excepciones justificadas.
+- **1456. Control de acceso a expedientes disciplinarios — aprobado conceptualmente.** Limitar el acceso por función, necesidad y alcance; proteger evidencias y datos confidenciales, revisar permisos y retirar accesos cuando ya no sean necesarios.
+- **1457. Registro de consultas y actividades sobre expedientes — aprobado conceptualmente.** Registrar accesos, consultas, descargas, incorporaciones, modificaciones y otras acciones relevantes, identificando actor, fecha, expediente y acción. Proteger los registros y restringir su consulta.
+- **1458. Detección de accesos anómalos a expedientes disciplinarios — aprobado conceptualmente.** Identificar patrones inusuales de acceso o actividad y generar alertas para revisión. Aplicar medidas preventivas proporcionales, verificar posibles falsos positivos y no convertir automáticamente una alerta en una conclusión disciplinaria.
+
+**Pendientes transversales:** definir periodicidad y responsables de revisión, umbrales de alerta, matriz de conflictos, permisos por rol, excepciones operativas, conservación de registros, notificaciones y validación jurídica.
 
 ### Expedientes, incidencias, cuentas y perfiles (1459–1463)
 
