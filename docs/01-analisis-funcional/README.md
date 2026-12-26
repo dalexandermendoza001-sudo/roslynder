@@ -213,3 +213,15 @@ Se actualizaron los documentos temáticos con los requisitos aprobados conceptua
 - [SaaS, suscripciones, costos, integraciones y proveedores externos](./saas-suscripciones-integraciones-y-proveedores.md) — puntos 1545–1574: importación y sincronización, integraciones empresariales, proveedores tecnológicos, desarrolladores, calidad y seguridad, costos, conflictos, continuidad, auditorías, certificaciones, solicitudes y contratación de servicios, ciclo de vida y aceptación de entregables.
 
 Los puntos 1522–1574 son decisiones funcionales conceptuales, no funcionalidades implementadas ni compromiso automático de MVP. Se mantienen opcionales las integraciones, las pasarelas de pago y el registro/documentación de operaciones externas. Se distinguen operaciones realizadas en ROSLYNDER, operaciones externas declaradas y operaciones externas no registradas. GitHub es la fuente principal; Notion conserva la memoria compartida y el índice.
+
+
+## Consolidación funcional — puntos 1575–1600 (2026-12-26)
+
+Se amplió [SaaS, suscripciones, costos, integraciones y proveedores externos](./saas-suscripciones-integraciones-y-proveedores.md) con los puntos 1575–1600, todos aprobados conceptualmente por el usuario:
+
+- **1575–1582:** garantías de servicios y entregables; niveles de servicio (SLA); soporte técnico y mesa de ayuda; mantenimiento preventivo/correctivo; cambios y actualizaciones; activos tecnológicos; licencias de software; inventario de repuestos y suministros.
+- **1583–1593:** proyectos de implementación; riesgos; presupuestos y costos; equipos de trabajo; comunicaciones y reuniones; pruebas y calidad; capacitación y transferencia de conocimientos; documentación técnica; propiedad intelectual; confidencialidad y NDA; continuidad y transferencia al finalizar contratos.
+- **1594–1599:** evaluación y selección de proveedores; licitaciones y concursos privados; contratos con múltiples proveedores; subcontratación; conflictos de interés; cumplimiento normativo y regulatorio.
+- **1600:** panel integral para supervisar proyectos, costos, tareas, responsables, riesgos, proveedores, soporte, entregables, pruebas, garantías y SLA.
+
+Los puntos son decisiones funcionales conceptuales, no funcionalidades implementadas ni compromiso automático de MVP. Se mantienen pendientes los parámetros, permisos, plazos, criterios de aceptación, metodologías, indicadores, requisitos legales y mecanismos técnicos no definidos. GitHub es la fuente principal; Notion conserva el índice y la memoria compartida. Fuente: conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-26.
