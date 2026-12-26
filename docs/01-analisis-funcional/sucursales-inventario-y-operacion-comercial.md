@@ -171,3 +171,71 @@ Este documento reúne reglas funcionales relacionadas con la disponibilidad de p
 ## Alcance y pendientes comunes
 
 Los puntos 1492–1501 son decisiones funcionales aprobadas conceptualmente. No representan funcionalidades implementadas ni compromiso automático de MVP. Permanecen pendientes los parámetros, plazos, categorías, responsables, permisos, fórmulas de selección, procedimientos, requisitos regulatorios y mecanismos técnicos. Las exigencias legales y sanitarias deberán validarse para cada categoría y jurisdicción antes de su implementación.
+
+
+## 1502. Inspecciones periódicas de las condiciones de almacenamiento
+
+**Objetivo:** comprobar que las áreas de almacenamiento mantienen condiciones adecuadas para los productos que contienen.
+
+- Registrar fecha, establecimiento, área inspeccionada y responsable.
+- Verificar limpieza, ventilación, humedad, temperatura y otros factores cuando correspondan.
+- Identificar productos o lotes afectados.
+- Adjuntar observaciones y evidencias.
+- Registrar alertas, medidas correctivas, responsables y reinspecciones.
+- Aplicar controles según la naturaleza y riesgo de cada categoría.
+
+**Pendientes:** periodicidad, listas de comprobación, umbrales, responsables y controles manuales o automatizados.
+
+## 1503. Gestión de productos afectados por condiciones inadecuadas de almacenamiento
+
+**Objetivo:** evitar que productos posiblemente deteriorados continúen disponibles para comercialización sin evaluación.
+
+- Identificar productos y lotes expuestos a condiciones inadecuadas.
+- Retirar temporalmente de disponibilidad las unidades cuestionadas.
+- Registrar la incidencia, período de exposición, ubicación y evidencias.
+- Evaluar si corresponde liberar, mantener retenido, devolver o descartar el producto.
+- Justificar y autorizar la decisión.
+- No devolver automáticamente los productos a disponibilidad solo porque se haya corregido la condición del almacén.
+
+## 1504. Trazabilidad de condiciones de almacenamiento por lote
+
+**Objetivo:** relacionar cada lote con las ubicaciones y condiciones a las que estuvo expuesto.
+
+- Relacionar lotes con establecimientos, áreas y períodos de almacenamiento.
+- Vincular inspecciones, incidencias, alertas y cambios de ubicación.
+- Conservar fechas, responsables y evidencias.
+- Permitir identificar qué lotes pudieron verse afectados por una incidencia.
+- Facilitar consultas y retiros selectivos sin afectar innecesariamente otros lotes.
+
+## 1505. Gestión de retiros preventivos de productos del mercado
+
+**Objetivo:** coordinar el retiro de productos que puedan representar riesgos o que deban dejar de comercializarse por una alerta o decisión competente.
+
+- Identificar producto, fabricante, proveedor, vendedor, sucursales y lotes afectados.
+- Suspender o restringir su comercialización según el alcance de la medida.
+- Localizar unidades disponibles, reservadas, vendidas y entregadas.
+- Identificar pedidos y compradores relacionados cuando corresponda y sea legítimo.
+- Registrar notificaciones, devoluciones, reposiciones, reembolsos y otras medidas.
+- Conservar autorización, motivo, alcance, responsables, evidencias y seguimiento.
+- Diferenciar retiro preventivo, retiro confirmado y cierre de la medida.
+
+**Pendientes:** quién puede ordenar o autorizar cada tipo de retiro, tratamiento de urgencias y coordinación con autoridades ecuatorianas competentes.
+
+## 1506. Comunicación y seguimiento de alertas de seguridad de productos
+
+**Objetivo:** comunicar alertas y dar seguimiento a las acciones necesarias para proteger a compradores y participantes de la cadena comercial.
+
+- Admitir alertas originadas por vendedores, fabricantes, proveedores, compradores o autoridades.
+- Clasificar gravedad, alcance y riesgo, sin presentar una alerta como hecho confirmado cuando aún esté en evaluación.
+- Relacionar la alerta con productos, lotes, establecimientos y retiros.
+- Notificar a los participantes pertinentes según su relación con el producto.
+- Registrar envío, entrega o lectura cuando técnicamente sea posible, sin confundirlos con cumplimiento.
+- Permitir actualizar, cerrar o rectificar la alerta conservando su historial.
+- Minimizar los datos personales compartidos y limitar el acceso a quienes deban actuar.
+
+**Relaciones:** puntos 1497–1505; inventario, almacenamiento, lotes, trazabilidad, reclamaciones y notificaciones.
+
+
+## Alcance actualizado
+
+Los puntos 1492–1506 son decisiones funcionales aprobadas conceptualmente. No representan funcionalidades implementadas ni compromiso automático de MVP. Los parámetros, periodicidades, umbrales, responsables, procedimientos, requisitos por categoría y mecanismos técnicos no definidos permanecen pendientes. Los controles deben adaptarse a la naturaleza del producto y a la normativa aplicable.
