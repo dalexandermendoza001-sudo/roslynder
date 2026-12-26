@@ -225,3 +225,17 @@ Se amplió [SaaS, suscripciones, costos, integraciones y proveedores externos](.
 - **1600:** panel integral para supervisar proyectos, costos, tareas, responsables, riesgos, proveedores, soporte, entregables, pruebas, garantías y SLA.
 
 Los puntos son decisiones funcionales conceptuales, no funcionalidades implementadas ni compromiso automático de MVP. Se mantienen pendientes los parámetros, permisos, plazos, criterios de aceptación, metodologías, indicadores, requisitos legales y mecanismos técnicos no definidos. GitHub es la fuente principal; Notion conserva el índice y la memoria compartida. Fuente: conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-26.
+
+
+## Consolidación funcional — puntos 1601–1633 (2026-12-26)
+
+Se amplió [SaaS, suscripciones, costos, integraciones y proveedores externos](./saas-suscripciones-integraciones-y-proveedores.md) con los puntos 1601–1633, aprobados conceptualmente:
+
+- **1601–1605:** cierre y evaluación de proyectos; seguimiento de beneficios; auditoría y trazabilidad; indicadores de desempeño; mejora y evolución tecnológica.
+- **1606–1614:** versiones y actualizaciones; ambientes; infraestructura; monitoreo y observabilidad; incidentes; problemas y causa raíz; continuidad; recuperación ante desastres; respaldos y restauración.
+- **1615–1624:** capacidad y crecimiento; costos y optimización; proveedores de infraestructura; dependencia y portabilidad; licencias; arquitectura y estándares; documentación y conocimiento; automatización; CI/CD; calidad y deuda técnica.
+- **1625–1633:** pruebas de seguridad; protección de datos; cadena de suministro de software; identidad y acceso técnico; secretos y credenciales; certificados y cifrado; seguridad de APIs e integraciones; aislamiento multi-tenant; límites de consumo y cuotas por cliente.
+
+Se mantiene la distinción entre ROSLYNDER, los sistemas externos de los clientes y las integraciones opcionales. Las cuotas no implican cobro automático ni eliminación de información. Los puntos son requisitos funcionales conceptuales, no funcionalidades implementadas ni compromiso automático de MVP. Parámetros, umbrales, permisos, herramientas y mecanismos no definidos permanecen pendientes.
+
+**Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-26. GitHub es la fuente principal; Notion conserva el índice y la memoria compartida.
