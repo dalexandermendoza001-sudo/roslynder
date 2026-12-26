@@ -255,3 +255,70 @@ Una solicitud no equivale a devolución autorizada. Diferenciar devolución fís
 Los puntos 1507–1521 son decisiones funcionales aprobadas conceptualmente. No representan funcionalidades implementadas ni compromiso automático de MVP. Permanecen pendientes los parámetros, indicadores, permisos, responsables, plazos, criterios de evaluación, condiciones comerciales, requisitos sectoriales, aspectos legales y mecanismos técnicos no definidos. No se presume custodia de fondos, generación tributaria ni integración obligatoria con sistemas externos.
 
 **Fuente:** conversación de análisis funcional ROSLYNDER y aprobación explícita del usuario, 2026-12-25 y 2026-12-26.
+
+
+## Consolidación funcional — puntos 1522–1544 (2026-12-26)
+
+Los puntos 1522–1544 fueron aprobados conceptualmente por el usuario. Amplían el abastecimiento comercial e industrial, la relación entre empresas y el control voluntario de operaciones externas.
+
+### 1522–1528. Homologación, continuidad y planificación del abastecimiento
+
+**1522. Homologación y evaluación de proveedores.** Permitir que cada comprador defina requisitos y evalúe capacidades, documentación, condiciones técnicas y comerciales de sus proveedores. La habilitación es específica para la empresa que evalúa; no constituye una certificación universal ni garantiza reputación o cumplimiento futuro. Se conservan criterios, resultados, vigencia e historial.
+
+**1523. Registro y seguimiento documental opcional de relaciones comerciales.** Permitir documentar relaciones comerciales con o sin contrato formal. El registro, los documentos y el seguimiento son voluntarios; su ausencia no impide operar. La documentación registrada no equivale automáticamente a un contrato legal ni sustituye la validación de su validez.
+
+**1524. Gestión de proveedores alternativos y sustitutos.** Identificar proveedores alternativos y productos o servicios sustitutos para reducir dependencia y responder ante falta de disponibilidad. Comparar equivalencia, calidad, precio, capacidad, condiciones y requisitos; la sustitución requiere revisión del comprador y no modifica pedidos o acuerdos confirmados por sí sola.
+
+**1525. Gestión de dependencia y continuidad del abastecimiento.** Identificar dependencias críticas, proveedores únicos, riesgos de interrupción y alternativas. Registrar impactos, medidas preventivas, responsables y seguimiento; la información sensible se limita a participantes autorizados. Los niveles de riesgo, alertas e indicadores quedan pendientes de definición.
+
+**1526. Planificación de necesidades de abastecimiento.** Registrar necesidades futuras, períodos, cantidades, existencias y proyecciones para preparar solicitudes y priorizar compras. Una proyección no es una orden de compra; se distinguen datos estimados y confirmados y se evita duplicar pedidos.
+
+**1527. Gestión de presupuestos de abastecimiento.** Definir presupuestos por período, área, sucursal, actividad o categoría; comparar previsto y ejecutado, registrar compromisos, desviaciones y autorizaciones. El presupuesto no constituye por sí solo una compra ni una obligación de pago.
+
+**1528. Aprobaciones internas de compras y abastecimiento.** Permitir que cada organización defina responsables, niveles y flujos de autorización según importe, categoría, sucursal o tipo de compra. Registrar solicitud, revisión, aprobación, rechazo, observaciones y cambios. Una aprobación interna no sustituye la aceptación del proveedor ni crea automáticamente un pedido o pago.
+
+### 1529–1533. Costos, historial y evaluación de proveedores
+
+**1529. Gestión de gastos asociados al abastecimiento.** Registrar gastos vinculados a compras y entregas —por ejemplo, transporte, carga, seguros, almacenamiento u otros conceptos—, asociarlos con pedidos, productos, proveedores o sucursales y distinguir valores estimados, declarados y confirmados. Evitar duplicidades y conservar origen y responsable.
+
+**1530. Análisis del costo real de adquisición.** Calcular el costo total y unitario incorporando el precio del producto y los gastos asociados, para comparar proveedores, compras e históricos. Mostrar los conceptos incluidos y separar costos estimados de reales; no confundir costo de adquisición con precio de venta ni margen comercial. Integración y tratamiento contable detallado quedan pendientes.
+
+**1531. Historial de precios y condiciones de compra.** Conservar precios, descuentos, cantidades, condiciones, proveedor, fecha y vigencia por producto o servicio. Permitir comparar cambios históricos sin aplicar retroactivamente condiciones nuevas a operaciones confirmadas.
+
+**1532. Indicadores de desempeño del abastecimiento.** Ofrecer métricas de cumplimiento, entregas, calidad, costos, tiempos, incidencias y continuidad, con filtros por proveedor, período, producto, sucursal o actividad. Distinguir datos confirmados, estimados y pendientes; los indicadores no producen sanciones automáticas.
+
+**1533. Comparación y selección estratégica de proveedores.** Comparar alternativas según costo total, calidad, capacidad, disponibilidad, cumplimiento, ubicación, condiciones y riesgos. Permitir ponderaciones y criterios propios del comprador, conservando la justificación de la selección. Una puntuación no reemplaza la evaluación ni garantiza resultados futuros.
+
+### 1534–1537. Relaciones y oportunidades entre empresas
+
+**1534. Gestión de relaciones comerciales a largo plazo.** Mantener historial de relaciones, acuerdos, contactos, desempeño, compromisos, renovaciones y cambios, con acceso según autorización. La relación puede continuar sin contrato formal y no obliga a realizar compras.
+
+**1535. Gestión de contactos y comunicación entre empresas.** Administrar contactos y representantes vinculados a cada organización, canales y conversaciones comerciales, solicitudes, respuestas y seguimiento. Distinguir comunicaciones privadas e información compartida; respetar permisos y preferencias de contacto.
+
+**1536. Gestión de oportunidades comerciales entre empresas.** Registrar oportunidades de compra, suministro, distribución, colaboración o prestación de servicios, con necesidades, participantes, etapa, propuestas, tareas y resultado. Una oportunidad no equivale a oferta aceptada, contrato ni pedido.
+
+**1537. Directorio empresarial y catálogo de capacidades comerciales.** Permitir que empresas presenten actividades, productos, servicios, capacidades, zonas atendidas y datos de contacto que decidan publicar. Incorporar búsqueda y filtros, con información declarada diferenciada de la verificada y visibilidad controlada.
+
+**Decisión transversal aprobada:** ROSLYNDER mantendrá un único marketplace. Cada empresa o proveedor podrá disponer de un stand comercial y atender tanto compradores particulares como empresariales, según sus productos, servicios, condiciones y permisos. No se crearán marketplaces separados por tipo de comprador.
+
+### 1538–1543. Modalidades, precios, crédito y control financiero
+
+**1538. Gestión de modalidades de venta y precios por volumen.** Admitir venta minorista y mayorista, escalas de cantidades, descuentos y cotizaciones especiales para clientes empresariales. Definir unidades y condiciones sin duplicar inventario ni confundir modalidades de precio con existencias físicas.
+
+**1539. Gestión de listas de precios comerciales.** Administrar listas por segmento, canal, cliente, sucursal o modalidad, con productos incluidos, vigencia, historial, permisos y relación con cotizaciones. Los cambios respetan la vigencia y no alteran operaciones ya confirmadas.
+
+**1540. Gestión de condiciones comerciales por cliente.** Registrar condiciones personalizadas de precio, descuentos, crédito, plazos, límites, entrega y vigencia, con autorizaciones e historial. Las condiciones se aplican solo a los clientes y operaciones correspondientes.
+
+**1541. Gestión de crédito comercial y cuentas por cobrar entre empresas.** Registrar ventas a crédito, vencimientos, abonos, saldos, estados y compromisos de pago entre comprador y proveedor. Es control comercial entre las partes; no convierte a ROSLYNDER en entidad financiera ni implica otorgamiento de crédito por la plataforma.
+
+**1542. Gestión de comprobantes y documentos de operaciones comerciales.** Asociar comprobantes, facturas, documentos de compra/venta, despacho y entrega con sus operaciones; controlar acceso, versiones, procedencia y trazabilidad. Los documentos tributarios y su conservación deberán cumplir las obligaciones aplicables en Ecuador; validación, SRI y períodos legales requieren definición especializada.
+
+**1543. Conciliación financiera entre compradores y proveedores.** Comparar importes, pagos, abonos, saldos, documentos y condiciones de operaciones realizadas dentro de ROSLYNDER. Las pasarelas son opcionales. Se permiten niveles de control comercial, administrativo-financiero y contable/tributario según necesidad. Las compras externas y su documentación pueden registrarse voluntariamente; no se exige a todos los clientes registrar toda su actividad. Debe identificarse el origen de los datos y distinguir operaciones internas, externas declaradas y no registradas. Conciliación bancaria, estados de cuenta e integraciones contables quedan pendientes.
+
+**Criterio común:** estos puntos son requisitos funcionales aprobados conceptualmente; no implican implementación ni inclusión automática en el MVP. Se respetan la autonomía de cada empresa, sus permisos, la trazabilidad y la separación entre operaciones confirmadas, estimaciones y declaraciones.
+
+## 1544. Registro voluntario de operaciones comerciales externas
+
+Permitir que una empresa registre compras, ventas y gastos efectuados fuera de ROSLYNDER, incluso con contrapartes que no tengan cuenta. El registro es opcional y nunca constituye requisito para utilizar el marketplace. Se podrán asociar productos, inventario, pagos parciales o pendientes y documentos voluntarios, identificando el origen manual, responsable y fecha. Los informes distinguirán operaciones realizadas en ROSLYNDER de operaciones externas declaradas, y pagos verificados de pagos reportados. No se presentarán registros manuales como transacciones realizadas o verificadas por la plataforma.
+
+**Aprobación:** puntos 1522–1544 aprobados conceptualmente por el usuario al 2026-12-26.
