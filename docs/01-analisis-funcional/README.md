@@ -182,3 +182,14 @@ Se amplió [Denuncias, reclamaciones y medidas de confianza](./denuncias-reclama
 Los puntos 1382–1400 desarrollan los ámbitos de confidencialidad, privacidad, disponibilidad, vigencia, obsolescencia, aplicabilidad, obligatoriedad, criticidad, trazabilidad, responsabilidad, titularidad, licenciamiento, autorización, consentimiento, legitimidad, procedencia externa, autenticidad externa, integridad externa y confiabilidad documental.
 
 Los puntos 1276–1400 son requisitos aprobados conceptualmente, no funcionalidades implementadas ni compromiso automático de MVP. Permanecen pendientes los parámetros, reglas, responsables, plazos, permisos, estándares, mecanismos técnicos y aspectos legales no definidos. Fuente principal: [documento funcional en GitHub](https://github.com/dalexandermendoza001-sudo/roslynder/blob/main/docs/01-analisis-funcional/denuncias-reclamaciones-y-medidas-de-confianza.md).
+
+
+## Consolidación funcional — puntos 1401–1501 (2026-12-25)
+
+Se actualizan los documentos temáticos con los puntos aprobados conceptualmente hasta el **1501**:
+
+- **1401–1488:** [Denuncias, reclamaciones y medidas de confianza](./denuncias-reclamaciones-y-medidas-de-confianza.md). Se documentan los detalles recuperados sobre evidencias, confiabilidad documental, expedientes, incidencias, identidad y reputación. El historial disponible no permite reconstruir los detalles individuales de 1416–1458 ni el título y descripción del 1463; se deja constancia de esas brechas sin inferir contenido.
+- **1489–1491:** [Gobernanza, auditoría, riesgos y continuidad](./gobernanza-auditoria-riesgos-y-continuidad.md). Continuidad ante cambios de titularidad, interrupciones de establecimientos y emergencias/fuerza mayor.
+- **1492–1501:** [Sucursales, inventario y operación comercial](./sucursales-inventario-y-operacion-comercial.md). Disponibilidad por establecimiento, selección de sucursal, coordinación y traslados de inventario, daños, calidad, conservación, vencimientos, clasificación y almacenamiento.
+
+Los puntos aprobados son decisiones funcionales, no funcionalidades implementadas ni compromiso automático de MVP. Los parámetros, procedimientos, responsables, plazos, requisitos por categoría y mecanismos técnicos no definidos permanecen pendientes. Fuente: conversaciones de análisis funcional ROSLYNDER del 2026-12-25.
