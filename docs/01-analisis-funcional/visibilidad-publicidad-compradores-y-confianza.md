@@ -177,3 +177,16 @@ Este documento registra decisiones funcionales aprobadas; no sustituye la revisi
 **790. Tarifas publicitarias.** Configurar cobro por espacio, CPM, CPC o presupuesto; mostrar consumo, límites, saldo, pausas, cancelaciones e historial. Presupuesto no equivale a precio por clic.
 
 Aprobados conceptualmente; precios y umbrales cuantitativos quedan pendientes.
+
+
+## Consolidación funcional — puntos 1659–1661 (2026-12-26)
+
+Se incorporan tres requisitos aprobados conceptualmente para personalización y recomendaciones del marketplace:
+
+- **1659. Recomendaciones personalizadas de productos:** sugerir productos y tiendas a partir de intereses e interacciones permitidas; considerar vigencia y disponibilidad, evitar repetición y distinguir recomendaciones orgánicas de publicaciones promocionadas.
+- **1660. Transparencia y control de recomendaciones:** explicar los motivos generales de recomendación, permitir ocultar contenidos o categorías y ajustar/desactivar personalización, evitar uso de información sensible y revisar sesgos. La publicidad pagada debe identificarse por separado.
+- **1661. Personalización de la experiencia comercial:** adaptar categorías, página principal, filtros y preferencias de visualización, sincronizarlas entre dispositivos y permitir restablecerlas, sin limitar indebidamente el descubrimiento de nuevos productos y tiendas.
+
+**Criterios y pendientes:** las recomendaciones no deben favorecer exclusivamente a vendedores que pagan publicidad ni encerrar al comprador en un catálogo reducido. Los datos, señales, reglas de ranking, controles de privacidad y métricas concretas permanecen pendientes de definición. Son requisitos conceptuales, no funcionalidades implementadas ni compromiso automático de MVP.
+
+**Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-26.
