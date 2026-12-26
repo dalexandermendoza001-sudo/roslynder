@@ -416,3 +416,74 @@ Los puntos 1545–1574 fueron aprobados conceptualmente por el usuario. Amplían
 **Pendientes transversales:** renovaciones automáticas, garantías, niveles de soporte, plazos de aceptación, plantillas de entregables, criterios de pruebas y procedimientos de suspensión quedan para definición posterior.
 
 **Estado:** puntos 1545–1574 aprobados conceptualmente al 2026-12-26; no implican implementación ni inclusión automática en el MVP.
+
+
+## Consolidación funcional — puntos 1575–1600 (2026-12-26)
+
+Los puntos **1575–1600** fueron aprobados conceptualmente por el usuario el 2026-12-26. Amplían la gestión de servicios tecnológicos contratados hacia garantías, soporte, mantenimiento, activos, licencias y proyectos de implementación tecnológica.
+
+### 1575–1582. Garantías, soporte, mantenimiento y activos
+
+**1575. Gestión de garantías de servicios y entregables tecnológicos.** Registrar garantías ofrecidas por proveedores y asociarlas con contratos, servicios o entregables; documentar inicio, vencimiento, cobertura, exclusiones, solicitudes, evidencias, respuestas, correcciones y resolución. No todos los servicios incluyen garantía; las condiciones proceden del acuerdo. Solicitar atención no significa que la garantía haya sido aceptada. El vencimiento no elimina el historial de reclamaciones anteriores.
+
+**1576. Gestión de niveles de servicio y tiempos de atención (SLA).** Registrar tiempos comprometidos de respuesta y resolución, horarios, prioridades, gravedad, interrupciones y solicitudes; medir resultados frente a los acuerdos y generar alertas. Deben distinguirse respuesta y resolución, y considerar calendarios y condiciones pactadas. Una alerta no determina por sí sola responsabilidad.
+
+**1577. Gestión de soporte técnico y mesa de ayuda empresarial.** Crear solicitudes, clasificarlas, asociarlas con contratos, servicios, integraciones o entregables, asignar responsables, registrar conversaciones, evidencias, diagnósticos, soluciones y estados, y permitir reapertura cuando persista el problema. Una solicitud no implica soporte gratuito; se respetan permisos y condiciones comerciales.
+
+**1578. Gestión de mantenimiento preventivo y correctivo de sistemas tecnológicos.** Planificar intervenciones preventivas y registrar mantenimientos correctivos, activos o servicios afectados, responsables, actividades, resultados, evidencias, recomendaciones e interrupciones. Programar no equivale a ejecutar; los cambios en producción requieren las autorizaciones acordadas.
+
+**1579. Gestión de cambios y actualizaciones de sistemas tecnológicos.** Registrar solicitudes, sistemas afectados, motivo, impacto, riesgos, responsables, autorizaciones, fechas, versiones, pruebas, resultados y reversión. Una actualización disponible no debe instalarse automáticamente. Los cambios fallidos se documentan y los sistemas productivos se protegen mediante controles y autorizaciones.
+
+**1580. Gestión de activos tecnológicos empresariales.** Registrar equipos, servidores, redes, software y otros activos; identificar características, ubicación, sucursal, responsable, estado, adquisición, contratos y garantías; controlar asignaciones, movimientos, mantenimiento y bajas. El registro no certifica existencia física ni propiedad. Los activos por sucursal permanecen identificados individualmente.
+
+**1581. Gestión de licencias y derechos de uso de software.** Controlar fabricante, producto, modalidad, cantidad disponible y asignada, usuarios/equipos, condiciones, vigencia, renovación y documentos. Distinguir licencias adquiridas, gratuitas, abiertas y de prueba. Registrar no valida automáticamente autenticidad ni sustituye el cumplimiento de los términos del fabricante.
+
+**1582. Gestión de inventario de repuestos y suministros tecnológicos.** Registrar repuestos y suministros, compatibilidad, ubicación, existencias, reservas, entradas, salidas, devoluciones, ajustes, proveedores, costos y niveles mínimos. Distinguir físico, reservado y disponible; los elementos dañados o retenidos no están disponibles. Mantener separado este inventario del comercial, aunque puedan coexistir en una empresa.
+
+### 1583–1593. Administración de proyectos e implementación
+
+**1583. Gestión de proyectos de implementación tecnológica.** Crear proyectos vinculados a contratos o servicios; definir alcance, objetivos, fases, tareas, responsables, fechas, dependencias, avances, bloqueos, evidencias, entregables, reuniones y aceptación por etapas. Los cambios de alcance requieren autorización y una tarea completada no equivale a aceptación de fase.
+
+**1584. Gestión de riesgos en proyectos tecnológicos.** Identificar riesgos técnicos, económicos, operativos, de seguridad, legales y de planificación; evaluar probabilidad e impacto, asignar responsables y medidas preventivas/correctivas, registrar incidentes y planes de contingencia. Un riesgo no significa que el evento haya ocurrido ni que necesariamente ocurrirá.
+
+**1585. Gestión de presupuesto y costos de proyectos tecnológicos.** Registrar presupuestos iniciales, costos por fase y categoría, importes estimados, aprobados y ejecutados, cambios, gastos adicionales, documentos y desviaciones. Diferenciar costos de ROSLYNDER y de terceros, así como operaciones internas y externas. No sustituye la contabilidad oficial y los cambios requieren autorización.
+
+**1586. Gestión de recursos humanos y equipos de trabajo en proyectos tecnológicos.** Registrar participantes internos y externos, roles, funciones, competencias declaradas, disponibilidad, tareas, horas, sustituciones y asignaciones. La participación no concede acceso general; las horas no constituyen nómina ni comprobante laboral, y las competencias declaradas no son certificaciones verificadas.
+
+**1587. Gestión de comunicaciones y reuniones de proyectos tecnológicos.** Programar reuniones, participantes y agendas; registrar actas, decisiones, acuerdos, responsables, fechas, documentos y conversaciones vinculadas a tareas. Una conversación no modifica automáticamente contratos o presupuestos; los cambios importantes requieren aceptación expresa de representantes autorizados.
+
+**1588. Gestión de pruebas y control de calidad de proyectos tecnológicos.** Crear planes y casos de prueba, definir resultados esperados, asignar responsables, registrar estados, evidencias, defectos, gravedad, correcciones y nuevas pruebas. Distinguir pruebas técnicas del proveedor y aceptación funcional de la empresa. Una prueba aprobada no garantiza ausencia total de errores.
+
+**1589. Gestión de capacitación y transferencia de conocimientos tecnológicos.** Registrar planes, contenidos, instructores, participantes, sesiones, asistencia, materiales, evaluaciones y transferencia de conocimientos. Programar no significa impartir; asistencia no acredita automáticamente competencia. Distinguir certificados de constancias y respetar derechos de autor de los materiales.
+
+**1590. Gestión de documentación técnica y manuales de sistemas.** Organizar manuales y documentos por sistema, módulo, equipo y proyecto; registrar autor, proveedor, fecha, versión, permisos, revisiones, entregas pendientes e historial. Una entrega no equivale a aceptación y ROSLYNDER no certifica la exactitud técnica del contenido.
+
+**1591. Gestión de propiedad intelectual y titularidad de desarrollos tecnológicos.** Documentar desarrollos, autores, titulares declarados, acuerdos, derechos de uso, componentes propios/de terceros/abiertos, restricciones, entregas de código fuente y cambios de titularidad. Autoría y titularidad pueden diferir; pagar un desarrollo no transfiere automáticamente todos los derechos. La titularidad legal no la determina ROSLYNDER.
+
+**1592. Gestión de confidencialidad y acuerdos de no divulgación (NDA).** Registrar partes, participantes autorizados, vigencia, condiciones, información protegida, documentos firmados, accesos, incidentes y modificaciones. Un acuerdo registrado no equivale a validación legal. La confidencialidad no elimina derechos ni obligaciones legales.
+
+**1593. Gestión de continuidad y transferencia tecnológica al finalizar contratos.** Planificar transición, documentación, respaldos, configuraciones, conocimientos, código fuente cuando corresponda, accesos, responsables, fechas y aceptación. Respetar contratos, licencias y propiedad intelectual; no transferir credenciales en documentos públicos. La finalización no elimina automáticamente información que deba conservarse.
+
+### 1594–1599. Selección, contratación y cumplimiento de proveedores
+
+**1594. Gestión de evaluación y selección de proveedores tecnológicos para proyectos.** Definir necesidades y requisitos; buscar y comparar proveedores, propuestas, experiencia, certificaciones, valoraciones, soporte, garantías y SLA; registrar criterios, ponderaciones, preselección y decisión. La selección corresponde a la empresa y no constituye por sí sola contratación.
+
+**1595. Gestión de licitaciones y concursos privados de servicios tecnológicos.** Publicar necesidades y requisitos, establecer fechas, invitar proveedores o admitir postulaciones, recibir propuestas, preguntas y aclaraciones, evaluar y comunicar resultados, conservando trazabilidad. Participar no garantiza adjudicación. No sustituye procedimientos de contratación pública.
+
+**1596. Gestión de contratos tecnológicos con múltiples proveedores.** Asociar varios proveedores a un proyecto, documentar contratos, alcances, responsabilidades, dependencias, hitos, entregables, cambios, riesgos y coordinación. La participación conjunta no crea automáticamente relaciones contractuales entre proveedores; las responsabilidades compartidas deben documentarse.
+
+**1597. Gestión de subcontratación de servicios tecnológicos.** Identificar subcontratistas, actividades, responsables, autorizaciones, acuerdos, entregables y accesos a sistemas o información. Respetar contrato principal y normativa. La subcontratación no crea automáticamente relación contractual directa entre subcontratista y cliente; el proveedor principal conserva las responsabilidades que le correspondan.
+
+**1598. Gestión de conflictos de interés de proveedores tecnológicos.** Registrar declaraciones, relaciones relevantes, concursos, contratos, proyectos, medidas preventivas, revisiones y decisiones. Un posible conflicto no demuestra conducta indebida; la información debe tratarse confidencialmente y las medidas deben ser proporcionales.
+
+**1599. Gestión de cumplimiento normativo y regulatorio de servicios tecnológicos.** Registrar requisitos aplicables por jurisdicción y actividad, responsables, evidencias, fechas de revisión, observaciones, posibles incumplimientos, acciones correctivas y alertas. Una declaración o documento no prueba por sí solo cumplimiento. ROSLYNDER no sustituye auditoría ni asesoría jurídica.
+
+### 1600. Supervisión consolidada
+
+**1600. Panel integral de administración de proyectos tecnológicos.** Reunir en un dashboard proyectos activos, pendientes, suspendidos y finalizados; fases, tareas, cronogramas, costos, responsables, riesgos, soporte, proveedores, contratos, subcontratistas, entregables, pruebas, garantías y SLA. Respetar permisos, diferenciar datos registrados, estimados y verificados, y conservar históricos. El panel no sustituye los módulos especializados ni modifica contratos o presupuestos.
+
+**Relaciones y alcance transversal:** estos puntos se conectan con los requisitos previos de integraciones, proveedores tecnológicos, contratación, servicios y entregables (1545–1574), y amplían la coordinación de proyectos empresariales. Las garantías, SLA, soporte, mantenimiento, activos y licencias pueden relacionarse con los servicios contratados sin convertirse en obligaciones automáticas para todos los proveedores.
+
+**Pendientes transversales:** calendarios y pausas de SLA; compensaciones; canales de soporte remoto/presencial; ventanas de mantenimiento; pruebas automatizadas y de seguridad; QR e inventario físico; auditorías de licencias; presupuestos por etapas y monedas; Gantt y metodologías; firma electrónica; criterios de transferencia; RFP y subastas; límites de subcontratación; biblioteca normativa por país; y KPI ejecutivos. No se completan por inferencia.
+
+**Estado:** puntos 1575–1600 aprobados conceptualmente el 2026-12-26. Son requisitos funcionales, no funcionalidades implementadas ni compromiso automático de MVP. GitHub es la fuente principal; Notion conserva la copia de consulta y memoria compartida.
