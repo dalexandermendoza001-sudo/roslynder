@@ -203,3 +203,13 @@ Se ampliaron los documentos temáticos con los puntos 1502–1521, aprobados con
 - **1507–1521:** [Abastecimiento comercial e industrial](./abastecimiento-comercial-e-industrial.md). Pedidos de abastecimiento, búsqueda y vinculación con proveedores, rutas y visitas, proveedores formales e independientes, compras industriales, cotizaciones, negociación, suministro recurrente, cumplimiento, dashboards, notificaciones, documentación, recepción, conciliación y devoluciones.
 
 Los puntos aprobados son decisiones funcionales, no funcionalidades implementadas ni compromiso automático de MVP. Se mantienen pendientes los parámetros, responsables, plazos, indicadores, permisos, criterios, requisitos sectoriales y mecanismos técnicos no definidos. GitHub es la fuente principal; Notion conserva la copia de consulta y memoria compartida. Fuente: conversación de análisis funcional ROSLYNDER del 2026-12-25 y 2026-12-26.
+
+
+## Consolidación funcional — puntos 1522–1574 (2026-12-26)
+
+Se actualizaron los documentos temáticos con los requisitos aprobados conceptualmente hasta el punto 1574:
+
+- [Abastecimiento comercial e industrial](./abastecimiento-comercial-e-industrial.md) — puntos 1522–1544: homologación y continuidad de proveedores, planificación y presupuestos, costos de adquisición, desempeño, relaciones entre empresas, marketplace único con stands comerciales, modalidades y condiciones de venta, crédito, documentos, conciliación y registro voluntario de operaciones externas.
+- [SaaS, suscripciones, costos, integraciones y proveedores externos](./saas-suscripciones-integraciones-y-proveedores.md) — puntos 1545–1574: importación y sincronización, integraciones empresariales, proveedores tecnológicos, desarrolladores, calidad y seguridad, costos, conflictos, continuidad, auditorías, certificaciones, solicitudes y contratación de servicios, ciclo de vida y aceptación de entregables.
+
+Los puntos 1522–1574 son decisiones funcionales conceptuales, no funcionalidades implementadas ni compromiso automático de MVP. Se mantienen opcionales las integraciones, las pasarelas de pago y el registro/documentación de operaciones externas. Se distinguen operaciones realizadas en ROSLYNDER, operaciones externas declaradas y operaciones externas no registradas. GitHub es la fuente principal; Notion conserva la memoria compartida y el índice.
