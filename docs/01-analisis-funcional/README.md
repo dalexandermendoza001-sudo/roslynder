@@ -193,3 +193,13 @@ Se actualizan los documentos temáticos con los puntos aprobados conceptualmente
 - **1492–1501:** [Sucursales, inventario y operación comercial](./sucursales-inventario-y-operacion-comercial.md). Disponibilidad por establecimiento, selección de sucursal, coordinación y traslados de inventario, daños, calidad, conservación, vencimientos, clasificación y almacenamiento.
 
 Los puntos aprobados son decisiones funcionales, no funcionalidades implementadas ni compromiso automático de MVP. Los parámetros, procedimientos, responsables, plazos, requisitos por categoría y mecanismos técnicos no definidos permanecen pendientes. Fuente: conversaciones de análisis funcional ROSLYNDER del 2026-12-25.
+
+
+## Consolidación funcional — puntos 1502–1521 (2026-12-26)
+
+Se ampliaron los documentos temáticos con los puntos 1502–1521, aprobados conceptualmente:
+
+- **1502–1506:** [Sucursales, inventario y operación comercial](./sucursales-inventario-y-operacion-comercial.md). Inspecciones de almacenamiento, productos afectados, trazabilidad por lote, retiros preventivos y alertas de seguridad.
+- **1507–1521:** [Abastecimiento comercial e industrial](./abastecimiento-comercial-e-industrial.md). Pedidos de abastecimiento, búsqueda y vinculación con proveedores, rutas y visitas, proveedores formales e independientes, compras industriales, cotizaciones, negociación, suministro recurrente, cumplimiento, dashboards, notificaciones, documentación, recepción, conciliación y devoluciones.
+
+Los puntos aprobados son decisiones funcionales, no funcionalidades implementadas ni compromiso automático de MVP. Se mantienen pendientes los parámetros, responsables, plazos, indicadores, permisos, criterios, requisitos sectoriales y mecanismos técnicos no definidos. GitHub es la fuente principal; Notion conserva la copia de consulta y memoria compartida. Fuente: conversación de análisis funcional ROSLYNDER del 2026-12-25 y 2026-12-26.
