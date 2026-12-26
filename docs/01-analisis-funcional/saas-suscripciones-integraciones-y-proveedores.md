@@ -487,3 +487,83 @@ Los puntos **1575–1600** fueron aprobados conceptualmente por el usuario el 20
 **Pendientes transversales:** calendarios y pausas de SLA; compensaciones; canales de soporte remoto/presencial; ventanas de mantenimiento; pruebas automatizadas y de seguridad; QR e inventario físico; auditorías de licencias; presupuestos por etapas y monedas; Gantt y metodologías; firma electrónica; criterios de transferencia; RFP y subastas; límites de subcontratación; biblioteca normativa por país; y KPI ejecutivos. No se completan por inferencia.
 
 **Estado:** puntos 1575–1600 aprobados conceptualmente el 2026-12-26. Son requisitos funcionales, no funcionalidades implementadas ni compromiso automático de MVP. GitHub es la fuente principal; Notion conserva la copia de consulta y memoria compartida.
+
+
+## 1601–1633. Gobierno, operación, evolución y seguridad tecnológica
+
+**1601. Gestión de cierre y evaluación posterior de proyectos tecnológicos.** Registrar cierre, entregables, aceptación, incidencias abiertas, lecciones aprendidas y evaluación final. El cierre administrativo no elimina obligaciones pendientes.
+
+**1602. Seguimiento de beneficios y resultados posteriores a la implementación.** Comparar objetivos y beneficios esperados con resultados observados, usando períodos y fuentes identificados. Distinguir resultados medidos de estimaciones.
+
+**1603. Gestión de auditoría y trazabilidad de proyectos tecnológicos.** Conservar quién realizó o autorizó acciones, cambios, decisiones, entregables y evidencias, con fechas e historial protegido según permisos.
+
+**1604. Gestión de indicadores de desempeño de proyectos tecnológicos.** Definir y consultar indicadores de avance, calidad, costo, plazo, riesgos y resultados. Distinguir el desempeño de ROSLYNDER, el de servicios externos y el de las integraciones.
+
+**1605. Gestión de mejoras y evolución tecnológica de ROSLYNDER.** Recibir, evaluar, priorizar y dar seguimiento a mejoras del sistema, justificando impacto, riesgos, dependencias y resultados.
+
+**1606. Gestión de versiones y actualizaciones de software.** Identificar versiones, cambios, compatibilidad, pruebas, autorizaciones, despliegues y posibilidad de reversión. Una versión disponible no se instala automáticamente.
+
+**1607. Gestión de ambientes tecnológicos.** Diferenciar ambientes de desarrollo, pruebas, preproducción y producción, con configuraciones, accesos y datos adecuados a cada uno. Evitar que pruebas afecten operaciones reales.
+
+**1608. Gestión de infraestructura tecnológica.** Inventariar y administrar los recursos de cómputo, red, almacenamiento y servicios que sostienen ROSLYNDER, sus responsables, configuraciones y dependencias.
+
+**1609. Gestión de monitoreo y observabilidad del sistema.** Observar disponibilidad, rendimiento, errores, capacidad y comportamiento de servicios mediante métricas, registros y alertas, respetando privacidad y retención.
+
+**1610. Gestión de incidentes tecnológicos.** Registrar, clasificar, priorizar, atender y cerrar interrupciones o degradaciones, documentando impacto, comunicación, responsables y recuperación.
+
+**1611. Gestión de problemas y análisis de causa raíz.** Investigar incidentes recurrentes o relevantes, identificar causas y acciones preventivas, y comprobar si las correcciones reducen su recurrencia.
+
+**1612. Gestión de continuidad operativa tecnológica.** Preparar medidas para mantener o restablecer servicios esenciales ante interrupciones, definiendo dependencias, responsables y prioridades.
+
+**1613. Gestión de recuperación ante desastres tecnológicos (DRP).** Establecer escenarios, procedimientos, responsables y pruebas de recuperación ante eventos graves que afecten infraestructura o información.
+
+**1614. Gestión de respaldos y restauración de información.** Definir políticas de respaldo, protección, retención y pruebas de restauración; conservar evidencia de ejecuciones y resultados. Un respaldo no se considera válido hasta comprobar su recuperabilidad.
+
+**1615. Gestión de capacidad y planificación de crecimiento tecnológico.** Medir demanda y utilización de recursos, identificar tendencias y planificar ampliaciones para sostener el crecimiento sin degradar el servicio.
+
+**1616. Gestión de costos tecnológicos y optimización de recursos.** Medir costos de infraestructura y servicios, analizar consumo global y por cliente, identificar oportunidades de optimización y relacionar costos con ingresos y planes cuando corresponda. Medir consumo no genera por sí solo un cobro automático.
+
+**1617. Gestión de proveedores de infraestructura y servicios tecnológicos.** Registrar proveedores, servicios, contratos, niveles de servicio, costos, dependencias, soporte, riesgos y desempeño. Diferenciar los proveedores de ROSLYNDER de los sistemas externos que pertenecen a los clientes.
+
+**1618. Gestión de dependencia y portabilidad tecnológica.** Identificar dependencias de proveedores, plataformas y tecnologías, y evaluar alternativas de migración, exportación y sustitución. Las integraciones externas son opcionales y ROSLYNDER debe poder operar sin que el cliente disponga de un ERP.
+
+**1619. Gestión de licencias y cumplimiento tecnológico.** Controlar licencias, condiciones de uso, vigencias, renovaciones y evidencias de cumplimiento de los componentes tecnológicos utilizados.
+
+**1620. Gestión de arquitectura tecnológica y estándares de diseño.** Mantener principios, decisiones, patrones y estándares de arquitectura, registrando sus justificaciones, alcance y excepciones autorizadas.
+
+**1621. Gestión de documentación y conocimiento técnico operativo.** Mantener documentación técnica y procedimientos operativos versionados, con responsables, fechas de revisión y acceso controlado.
+
+**1622. Gestión de automatización de operaciones tecnológicas.** Identificar y controlar tareas automatizables, sus permisos, disparadores, resultados, errores y mecanismos de intervención o reversión.
+
+**1623. Gestión de integración y entrega continua (CI/CD).** Controlar compilación, pruebas, validaciones y despliegues automatizados, con autorizaciones y trazabilidad entre cambios y versiones.
+
+**1624. Gestión de calidad del software y deuda técnica.** Registrar defectos, estándares de calidad, mantenibilidad y deuda técnica; priorizar correcciones y evaluar sus riesgos e impacto.
+
+**1625. Gestión de pruebas de seguridad tecnológica.** Planificar y documentar evaluaciones de seguridad, hallazgos, severidad, correcciones y verificaciones posteriores, sin asumir que una prueba garantiza seguridad absoluta.
+
+**1626. Gestión de protección de datos en operaciones tecnológicas.** Aplicar controles de acceso, minimización, retención, eliminación o anonimización según las reglas aprobadas y obligaciones aplicables; registrar operaciones relevantes sobre datos.
+
+**1627. Gestión de seguridad de la cadena de suministro de software.** Evaluar dependencias, bibliotecas, paquetes, herramientas y proveedores de software, sus versiones, vulnerabilidades y procedencia.
+
+**1628. Gestión de identidad y acceso de personal técnico.** Asignar accesos individuales según funciones y mínimo privilegio, con altas, cambios, revisiones y revocaciones trazables.
+
+**1629. Gestión de secretos y credenciales tecnológicas.** Proteger claves, tokens, contraseñas y credenciales de servicios; controlar almacenamiento, acceso, rotación y revocación, evitando su exposición en código o documentación pública.
+
+**1630. Gestión de certificados digitales y cifrado tecnológico.** Controlar certificados, vigencias, renovaciones y configuración de cifrado para proteger comunicaciones y datos según su sensibilidad.
+
+**1631. Gestión de seguridad de APIs e integraciones externas.** Proteger interfaces y conectores mediante autenticación, autorización, validación, límites, registro y gestión de errores. Cada integración requiere autorización y configuración; no debe acceder a datos fuera de su alcance.
+
+**1632. Gestión de aislamiento y seguridad entre clientes (Multi-tenant).** Mantener separados los datos, perfiles, productos, publicaciones, inventarios, pedidos, configuraciones e integraciones de cada cliente. Aplicar controles en backend y consultas de datos, registrar intentos de acceso indebido y permitir supervisión administrativa solo según permisos. La información pública del marketplace se muestra conforme a sus reglas sin exponer datos privados.
+
+**1633. Gestión de límites de consumo y cuotas por cliente.** Medir y limitar almacenamiento, imágenes y videos, transferencia, solicitudes API, publicaciones y procesos automatizados según las cuotas aplicables. Avisar al aproximarse a los límites y aplicar restricciones controladas ante excesos; superar una cuota no implica borrar información ni cobrar automáticamente.
+
+### Criterios transversales y estado
+
+- Los puntos 1601–1633 son decisiones y requisitos funcionales aprobados conceptualmente; no representan funcionalidades implementadas ni compromiso automático de MVP.
+- Se distinguen los servicios y la infraestructura propios de ROSLYNDER, los sistemas externos que pertenecen a cada cliente (por ejemplo, ERP) y las integraciones opcionales entre ellos.
+- ROSLYNDER debe seguir funcionando aunque un cliente no utilice ERP o no contrate integraciones. Toda conexión externa requiere autorización, alcance y controles de seguridad.
+- El aislamiento entre clientes debe proteger la información privada sin impedir la visualización de contenido que cada usuario haya publicado como público.
+- Medir consumo, asignar cuotas y notificar excesos no equivale a facturar automáticamente. No se elimina información por superar una cuota.
+- Permanecen pendientes los parámetros, umbrales, períodos de retención, objetivos de recuperación, indicadores, permisos detallados, responsables, herramientas, proveedores y mecanismos técnicos que no hayan sido definidos expresamente.
+
+**Fuente de aprobación:** conversaciones de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-26. GitHub es la fuente documental principal; Notion conserva el índice y la memoria compartida.
