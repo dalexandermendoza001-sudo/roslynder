@@ -303,3 +303,18 @@ Los valores concretos, responsables, niveles de autorización, interfaces y meca
 - Los valores alternativos, jerarquías, responsables, permisos, plazos, umbrales, criterios de gravedad, procedimientos y mecanismos técnicos quedan pendientes de análisis y diseño.
 - Las condiciones comerciales, pedidos, pagos, liquidaciones y acuerdos confirmados no deben alterarse retroactivamente por cambios de configuración o medidas administrativas.
 - Los procedimientos deberán revisarse conforme a la legislación aplicable, incluida la protección de datos y los derechos de los usuarios.
+
+
+## Consolidación funcional — puntos 1489–1491 (2026-12-25)
+
+**Fase:** análisis funcional. **Estado:** aprobados conceptualmente por el usuario. **Fuente:** conversación de análisis funcional ROSLYNDER del 2026-12-25.
+
+- **1489. Continuidad de las operaciones comerciales ante cambios de propiedad o administración — aprobado conceptualmente.** Mantener pedidos confirmados y en proceso, reclamaciones, devoluciones y obligaciones pendientes cuando cambie el propietario o administrador. Identificar responsables anteriores y posteriores, proteger a compradores y registrar interrupciones y justificaciones. Pendientes: responsabilidad contractual, documentos que acrediten sucesión y operaciones que no puedan continuar.
+- **1490. Protección de compradores y vendedores ante la interrupción de un establecimiento — aprobado conceptualmente.** Distinguir cierres temporales, definitivos e imprevistos; identificar pedidos confirmados, informar retrasos o cancelaciones, evitar que una interrupción justificada se interprete automáticamente como fraude, conservar obligaciones y suspender nuevos pedidos cuando no exista capacidad de atención. Pendientes: plazos de interrupción, condiciones de cancelación y obligaciones imposibles de cumplir.
+- **1491. Gestión de establecimientos afectados por emergencias o situaciones de fuerza mayor — aprobado conceptualmente.** Registrar emergencias, clasificar afectación parcial o total, identificar pedidos afectados, comunicar la situación, admitir evidencias, evaluar proporcionalmente y permitir reanudación cuando existan condiciones adecuadas. Una declaración de emergencia no debe servir para evadir obligaciones. Pendientes: evidencias aceptables, evaluación y condiciones de imposibilidad de cumplimiento.
+
+### Regla transversal de disponibilidad y obligaciones
+
+Los cierres planificados (feriados, fiestas, vacaciones, mantenimiento) deben distinguirse de emergencias imprevistas. El calendario de disponibilidad debe permitir configurar días laborables, descansos, feriados nacionales o locales, horarios especiales, cierres programados y suspensiones extraordinarias, con independencia por sucursal. No se deben generar pedidos para períodos sin atención; los pedidos ya confirmados se gestionan según su estado y las condiciones acordadas, sin cancelación automática indiscriminada. El cierre no elimina pedidos, devoluciones, garantías ni reclamaciones pendientes.
+
+Estos requisitos son decisiones funcionales aprobadas conceptualmente; no implican implementación ni inclusión automática en el MVP. Los plazos, estados, responsables, evidencias y procedimientos concretos permanecen pendientes.
