@@ -239,3 +239,14 @@ Se amplió [SaaS, suscripciones, costos, integraciones y proveedores externos](.
 Se mantiene la distinción entre ROSLYNDER, los sistemas externos de los clientes y las integraciones opcionales. Las cuotas no implican cobro automático ni eliminación de información. Los puntos son requisitos funcionales conceptuales, no funcionalidades implementadas ni compromiso automático de MVP. Parámetros, umbrales, permisos, herramientas y mecanismos no definidos permanecen pendientes.
 
 **Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-26. GitHub es la fuente principal; Notion conserva el índice y la memoria compartida.
+
+
+## Consolidación funcional — puntos 1634–1661 (2026-12-26)
+
+Se amplió la documentación con los puntos 1634–1661, todos aprobados conceptualmente por el usuario:
+
+- **1634–1648:** [Infraestructura, arquitectura y operación tecnológica](./infraestructura-arquitectura-y-operacion-tecnologica.md). Protección contra abusos, confiabilidad de clientes e integraciones, aislamiento de fallos, resiliencia, consistencia de datos, mensajería, eventos, experiencia offline, caché, sincronización multidispositivo, ahorro de datos, recuperación de navegación, operaciones pendientes, actualización en tiempo real y notificaciones adaptativas.
+- **1649–1658:** [Infraestructura, arquitectura y operación tecnológica](./infraestructura-arquitectura-y-operacion-tecnologica.md). Distribución CDN, almacenamiento de objetos, ciclo de vida y seguridad de archivos, procesamiento y moderación multimedia, propiedad intelectual, accesibilidad, analítica y búsqueda/indexación multimedia.
+- **1659–1661:** [Visibilidad, publicidad, compradores y confianza](./visibilidad-publicidad-compradores-y-confianza.md). Recomendaciones personalizadas, transparencia y control de recomendaciones y personalización de la experiencia comercial.
+
+Los puntos son requisitos funcionales conceptuales, no funcionalidades implementadas ni compromiso automático de MVP. Se mantienen pendientes proveedores, costos, umbrales, políticas de conservación, reglas de personalización, métricas y detalles técnicos no definidos. El contenido offline no confirma operaciones comerciales: las transacciones deben validarse en el servidor. GitHub es la fuente principal; Notion conserva la copia de consulta y memoria compartida. Fuente: conversación y aprobaciones explícitas del usuario, 2026-12-26.
