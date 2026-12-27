@@ -345,3 +345,15 @@ Se incorporan 20 puntos aprobados conceptualmente en [Visibilidad, publicidad, c
 **Estado y límites:** requisitos de análisis funcional, no funcionalidades implementadas ni compromiso automático de MVP. Permanecen pendientes campos y fuentes CRM, etapas, canales, consentimientos, criterios, indicadores, fórmulas, metas, presupuestos, costos, responsables, permisos, retención, procedimientos y validaciones legales/contables ecuatorianas. No se aprueban herramientas externas, tarifas, programas concretos ni custodia de fondos por documentar estos requisitos.
 
 **Fuente:** conversación y aprobaciones explícitas del usuario, 2026-12-27. GitHub es la fuente documental principal; Notion conserva la copia de consulta y memoria compartida.
+
+
+## Consolidación funcional — planificación CRM y gestión de atención (puntos 2020–2039, 2026-12-27)
+
+Se incorporan 20 puntos aprobados conceptualmente por el usuario en documentos temáticos existentes:
+
+- **2020–2027:** [Visibilidad, publicidad, compradores y confianza](./visibilidad-publicidad-compradores-y-confianza.md). Planificación y objetivos CRM; indicadores y metas; seguimiento; acciones de mejora; coordinación entre áreas y responsables de las relaciones con clientes.
+- **2028–2039:** [Soporte, atención y asistentes de inteligencia artificial](./soporte-atencion-y-asistentes-ia.md). Protocolos y niveles de servicio; medición de calidad; capacitación, desempeño y retroalimentación del personal; prevención de sobrecarga; capacidad operativa; automatización; atención mediante IA; multicanalidad y continuidad.
+
+**Estado y límites:** requisitos aprobados conceptualmente en análisis funcional; no implican implementación ni inclusión automática en el MVP. Permanecen pendientes métricas, fórmulas, líneas base, metas, tiempos y horarios, canales, responsables, recursos, permisos, protocolos, proveedores y criterios operativos. La aprobación de automatización e IA no autoriza contratación de proveedores ni ejecución autónoma de operaciones sensibles.
+
+**Fuente:** conversación y aprobaciones explícitas del usuario, 2026-12-27. GitHub es la fuente documental principal; Notion conserva la copia de consulta y memoria compartida.
