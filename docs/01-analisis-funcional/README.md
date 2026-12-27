@@ -266,3 +266,24 @@ Se actualizaron los documentos temáticos existentes con los puntos aprobados co
 Los puntos son requisitos y decisiones conceptuales, no funcionalidades implementadas ni compromiso automático de MVP. Los proveedores, modelos, contratos detallados, permisos, parámetros, herramientas, métricas, protocolos y criterios de prueba permanecen pendientes. GitHub es la fuente principal; Notion conserva la copia de consulta y memoria compartida.
 
 **Fuente:** conversación y aprobaciones explícitas del usuario, 2026-12-26.
+
+
+## Consolidación funcional y tecnológica — puntos 1710–1763 (2026-12-26)
+
+Se actualizaron los documentos temáticos existentes con los requisitos y decisiones aprobados conceptualmente por el usuario:
+
+- **1710–1742:** [Soporte, atención y asistentes de inteligencia artificial](./soporte-atencion-y-asistentes-ia.md). Gestión de contexto, memoria y conocimiento; identidad y permisos; coordinación de agentes, tareas y eventos; continuidad, costos y evaluación; auditoría; segmentación y seguridad del conocimiento; datos y proveedores; privacidad; herramientas, aprobaciones humanas, sesiones y canales; experiencia conversacional, localización, accesibilidad, notificaciones, validación de respuestas y resolución de conflictos entre agentes.
+- **1743–1758:** [Infraestructura, arquitectura y operación tecnológica](./infraestructura-arquitectura-y-operacion-tecnologica.md). Observabilidad, configuración, Feature Flags, secretos, despliegues, dependencias, auditoría técnica, deuda técnica, documentación y aprendizaje asistidos, simulaciones, capacidad, eficiencia, interoperabilidad, portabilidad y recuperación ante desastres.
+- **1759–1763:** [Gobernanza, auditoría, riesgos y continuidad](./gobernanza-auditoria-riesgos-y-continuidad.md). Calidad integral, gobierno tecnológico y decisiones de arquitectura, cumplimiento normativo, repositorio principal privado y estrategia independiente de respaldo y recuperación.
+
+### Decisiones técnicas y criterios transversales
+
+- ROSLYNDER AI Core comenzará como módulos de un monolito Laravel; no se adoptan microservicios prematuramente.
+- La IA no tendrá autoridad autónoma para ejecutar operaciones sensibles: Laravel y sus servicios validan identidad, permisos, reglas y aprobaciones.
+- El marketplace debe mantener sus operaciones esenciales aunque AI Core o un proveedor de IA no esté disponible.
+- El repositorio principal será privado y de acceso restringido. Git no almacenará secretos ni datos personales o comerciales de producción.
+- La continuidad no dependerá exclusivamente de GitHub: se contempla repositorio alternativo en otro proveedor, copias históricas protegidas y respaldos cifrados e independientes de base de datos y archivos.
+
+Los puntos son requisitos y decisiones conceptuales, no funcionalidades implementadas ni compromiso automático de MVP. Permanecen pendientes proveedores, costos, responsables, frecuencias, umbrales, períodos de retención, RPO/RTO, objetivos de recuperación, herramientas, procedimientos y criterios de validación no definidos.
+
+**Fuente:** conversación y aprobaciones explícitas del usuario, 2026-12-26. GitHub es la fuente principal; Notion conserva el índice y la memoria compartida.
