@@ -451,3 +451,20 @@ Los puntos 1801–1900 son decisiones funcionales aprobadas conceptualmente. No 
 Estos requisitos describen capacidades de gobierno y gestión empresarial que podrán materializarse gradualmente. Permanecen pendientes el organigrama real, cargos y responsables nominales, métricas, periodicidades, umbrales de alertas, canales, herramientas, costos, procedimientos y permisos detallados. El Centro de Administración y Supervisión es una arquitectura funcional propuesta, no un dashboard ya construido ni una autorización para crear puestos o contratar personal.
 
 **Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-27.
+
+
+## Consolidación de estrategia, identidad y gobierno empresarial — puntos 1940–1946 (2026-12-27)
+
+**Fase:** análisis funcional. **Estado:** aprobados conceptualmente por el usuario; no implican implementación, contratación, certificación ni inclusión automática en el MVP. **Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-27.
+
+- **1940. Planificación estratégica empresarial.** Definir dirección, prioridades y etapas de ROSLYNDER a corto, medio y largo plazo; relacionar objetivos con acciones, responsables, recursos e indicadores; revisar resultados, ajustar ante cambios del mercado y documentar decisiones. La expansión debe respetar la sostenibilidad financiera y tecnológica.
+- **1941. Misión, visión y valores empresariales.** Establecer el propósito de ROSLYNDER, la aspiración de largo plazo y los principios que orientan sus decisiones. Traducir los valores a comportamientos observables y aplicarlos a compradores, vendedores, colaboradores y proveedores. La formulación institucional definitiva queda pendiente.
+- **1942. Cultura organizacional empresarial.** Promover ética, colaboración, comunicación respetuosa, responsabilidad, innovación, aprendizaje, atención y seguridad. Facilitar que se comuniquen errores y riesgos sin represalias por reportes de buena fe; revisar y mejorar las prácticas organizacionales. La cultura deberá evolucionar según el tamaño real de la empresa.
+- **1943. Ética empresarial y conducta profesional.** Definir un código de conducta que cubra honestidad comercial, imparcialidad, confidencialidad, protección de información, integridad financiera, uso responsable de recursos y relaciones con proveedores. Establecer consultas, denuncias protegidas, investigación imparcial y medidas proporcionales y documentadas.
+- **1944. Transparencia y responsabilidad social empresarial.** Identificar impactos económicos, sociales y ambientales de las operaciones; promover prácticas comerciales responsables, inclusión, accesibilidad y uso responsable de recursos. Establecer objetivos medibles cuando corresponda y comunicar únicamente resultados verificables, sin convertir declaraciones en afirmaciones publicitarias no demostradas.
+- **1945. Reputación e imagen corporativa.** Gestionar identidad visual, comunicación institucional, menciones públicas, reclamaciones, marca y respuesta ante crisis. Mantener coherencia entre mensajes y prácticas; no ocultar problemas legítimos ni manipular opiniones. Registrar incidentes reputacionales, respuestas y resultados.
+- **1946. Comunicación corporativa.** Definir canales oficiales, responsables autorizados y criterios para comunicaciones institucionales, comerciales, internas, operativas y de crisis. Emitir mensajes claros, verificables y oportunos; proteger datos y secretos, conservar comunicaciones relevantes y corregir información incorrecta con trazabilidad.
+
+### Límites y pendientes
+
+La misión, visión, valores, código de ética, objetivos sociales, identidad visual, responsables, canales, indicadores y procedimientos concretos deberán definirse posteriormente. Estos puntos son requisitos conceptuales y no prueban que ROSLYNDER ya tenga una estructura corporativa formal ni que las políticas estén implementadas. Se relacionan con los puntos 1897–1900 (responsabilidades, segregación, delegación y conflictos de interés) y 1901–1918 (dirección, supervisión y organización empresarial).
