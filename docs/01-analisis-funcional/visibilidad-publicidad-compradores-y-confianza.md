@@ -308,3 +308,45 @@ Estos puntos complementan CRM (1959), adquisición y activación (1963–1966), 
 **Estado:** aprobados conceptualmente en análisis funcional; no implican implementación ni inclusión automática en el MVP.
 
 **Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-27. GitHub es la fuente documental principal; Notion conserva la copia de consulta y memoria compartida.
+
+
+## Consolidación funcional — estrategia y gestión de relaciones con clientes (puntos 2000–2019, 2026-12-27)
+
+Los siguientes 20 puntos fueron aprobados conceptualmente por el usuario durante el análisis funcional de ROSLYNDER. Se documentan como requisitos funcionales; no representan funcionalidades implementadas ni compromiso automático de inclusión en el MVP.
+
+### Estrategia, información y atención CRM (2000–2007)
+
+- **2000. Gestión de la estrategia de relación con el cliente (CRM):** definir una estrategia integral para compradores y vendedores a lo largo de su ciclo de vida; coordinar atención, seguimiento, marketing, ventas, soporte y posventa; establecer objetivos, indicadores, permisos y protección de datos. No exige contratar un CRM externo ni centralizar indiscriminadamente datos personales.
+- **2001. Gestión de la información de clientes:** identificar la información necesaria por proceso; distinguir datos aportados de datos generados; mantener origen, actualización y calidad; evitar duplicados; permitir corrección; restringir acceso y aplicar conservación/eliminación justificadas.
+- **2002. Gestión de la clasificación de clientes:** clasificar por relación, necesidades y actividad comercial; permitir varias categorías y cuentas con actividad de comprador y vendedor; mantener criterios objetivos y revisables, sin inferir atributos sensibles ni convertir categorías en permisos.
+- **2003. Gestión del historial de relaciones con clientes:** registrar interacciones relevantes, canales, fechas, responsables y estados; vincularlas con pedidos, publicaciones y solicitudes cuando corresponda; diferenciar hechos de apreciaciones; permitir correcciones trazables y restringir acceso.
+- **2004. Gestión de la atención personalizada al cliente:** adaptar la atención al contexto y necesidades pertinentes; evitar pedir datos ya disponibles y autorizados; mantener criterios coherentes; respetar preferencias y privacidad, con intervención humana cuando sea necesaria.
+- **2005. Gestión de oportunidades comerciales:** identificar necesidades no atendidas, oportunidades de productos/servicios y continuidad comercial; facilitar contactos cuando exista interés; medir resultados sin confundir oportunidades con ventas y respetar preferencias de comunicación.
+- **2006. Gestión de la comunicación comercial con clientes:** distinguir mensajes operativos, comerciales, promocionales y de soporte; definir canales y preferencias; registrar comunicaciones relevantes; identificar remitentes, evitar duplicados y respetar consentimiento y opciones de baja.
+- **2007. Gestión de la satisfacción del cliente:** recoger opiniones tras interacciones pertinentes; evaluar por separado compradores y vendedores, servicios, procesos y canales; analizar causas de insatisfacción; evitar encuestas excesivas y verificar mejoras.
+
+### Adquisición, conversión y continuidad de clientes (2008–2013)
+
+- **2008. Gestión de clientes potenciales:** identificar personas o negocios que manifiestan interés; distinguir potenciales, registrados y activos; registrar procedencia e intereses; realizar seguimiento autorizado y cerrar oportunidades vencidas.
+- **2009. Gestión de la conversión de clientes potenciales:** definir etapas y requisitos de conversión; explicar servicios; detectar obstáculos; medir por canal/segmento y distinguir registros de clientes activos; evitar prácticas engañosas o insistentes.
+- **2010. Gestión de la retención de clientes:** comprender factores de continuidad; detectar señales de abandono; mejorar experiencia y recompra; evaluar beneficios y respetar la libertad de dejar servicios o cerrar cuentas sin obstáculos.
+- **2011. Gestión de la recuperación de clientes:** distinguir inactividad temporal de abandono; analizar causas y facilitar el regreso voluntario; realizar seguimiento solo con autorización y respetar negativas y bajas.
+- **2012. Gestión de la fidelización de clientes:** fortalecer preferencia y confianza con experiencias y beneficios sostenibles; definir reglas diferenciadas y transparentes; medir participación y satisfacción; prevenir abuso y manipulación.
+- **2013. Gestión de programas de beneficios para clientes:** administrar beneficios para compradores y vendedores con requisitos, vigencia, límites y condiciones claras; registrar otorgamiento, uso y vencimiento; controlar costos y prevenir duplicaciones o fraude.
+
+### Valor, conflictos, confianza y evaluación (2014–2019)
+
+- **2014. Gestión de la rentabilidad de las relaciones con clientes:** evaluar ingresos propios atribuibles, costos de adquisición/atención/soporte/retención y sostenibilidad por segmento; diferenciar ingresos reales, estimados y pendientes; nunca tratar fondos de vendedores como ingresos propios.
+- **2015. Gestión de la clasificación del valor de los clientes:** analizar valor comercial actual y potencial con criterios objetivos como recurrencia y volumen; diferenciar compradores y vendedores; proteger datos y no convertir la clasificación económica en permisos o derechos automáticos.
+- **2016. Gestión de la prevención de conflictos con clientes:** identificar riesgos de desacuerdo; aclarar condiciones y responsabilidades antes de operar; facilitar consultas; conservar evidencias pertinentes y aplicar reglas coherentes y revisables.
+- **2017. Gestión de la resolución de conflictos con clientes:** recibir y clasificar casos; identificar partes; recopilar evidencias y versiones; establecer responsables/plazos; registrar decisiones y permitir revisión o apelación; mantener independencia respecto de movimientos financieros.
+- **2018. Gestión de la confianza en las relaciones comerciales:** fortalecer transparencia, seguridad y cumplimiento; mostrar información comercial pública verificable; proteger datos; permitir reportes y aplicar medidas proporcionales, justificadas y revisables.
+- **2019. Gestión de la evaluación integral de las relaciones con clientes:** evaluar satisfacción, confianza, adquisición, conversión, retención, recuperación, atención, conflictos y rentabilidad; comparar períodos/segmentos; definir acciones, responsables y seguimiento.
+
+### Límites, relaciones y pendientes
+
+Estos requisitos amplían el CRM aprobado en el punto 1959 y complementan la experiencia y ciclo de vida (1980–1999), la segmentación y adquisición (1960–1969), la transparencia comercial (1978–1979), soporte, analítica y protección de datos. Permanecen pendientes los campos y fuentes CRM, etapas y criterios, canales, consentimientos, reglas de segmentación, indicadores y fórmulas, metas, presupuestos, costos, beneficios, responsables, plazos, permisos, retención, procedimientos de conflictos y validaciones legales/contables aplicables en Ecuador. No se aprueban herramientas externas, tarifas, programas concretos ni mecanismos de custodia de fondos por documentar estos requisitos.
+
+**Estado:** aprobados conceptualmente en análisis funcional; no implican implementación ni inclusión automática en el MVP.
+
+**Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-27. GitHub es la fuente documental principal; Notion conserva la copia de consulta y memoria compartida.
