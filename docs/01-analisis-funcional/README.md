@@ -336,3 +336,12 @@ Se incorporan 20 puntos aprobados conceptualmente por el usuario en el documento
 **Estado y límites:** requisitos aprobados conceptualmente en análisis funcional; no implican implementación ni inclusión automática en el MVP. Permanecen pendientes canales, instrumentos y fórmulas de medición, metas, umbrales, estándares, tiempos, responsables, políticas de comunicación, criterios de personalización y validaciones legales. La documentación no demuestra cumplimiento normativo.
 
 **Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-27. GitHub es la fuente documental principal; Notion conserva la copia de consulta y memoria compartida.
+
+
+## Consolidación funcional — estrategia y gestión de relaciones con clientes (puntos 2000–2019, 2026-12-27)
+
+Se incorporan 20 puntos aprobados conceptualmente en [Visibilidad, publicidad, compradores y confianza](./visibilidad-publicidad-compradores-y-confianza.md): estrategia CRM; información, clasificación e historial de clientes; atención personalizada, oportunidades y comunicación; satisfacción; clientes potenciales y conversión; retención, recuperación y fidelización; programas de beneficios; rentabilidad y valor de clientes; prevención y resolución de conflictos; confianza y evaluación integral de la relación.
+
+**Estado y límites:** requisitos de análisis funcional, no funcionalidades implementadas ni compromiso automático de MVP. Permanecen pendientes campos y fuentes CRM, etapas, canales, consentimientos, criterios, indicadores, fórmulas, metas, presupuestos, costos, responsables, permisos, retención, procedimientos y validaciones legales/contables ecuatorianas. No se aprueban herramientas externas, tarifas, programas concretos ni custodia de fondos por documentar estos requisitos.
+
+**Fuente:** conversación y aprobaciones explícitas del usuario, 2026-12-27. GitHub es la fuente documental principal; Notion conserva la copia de consulta y memoria compartida.
