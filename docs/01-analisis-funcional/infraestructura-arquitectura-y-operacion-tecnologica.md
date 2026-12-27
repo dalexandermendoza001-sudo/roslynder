@@ -248,3 +248,31 @@ Se incorporan los puntos 1634–1658, aprobados conceptualmente por el usuario, 
 - Se mantienen pendientes las políticas concretas de caché, sincronización, seguridad de archivos, moderación, accesibilidad, analítica, indexación y recuperación.
 
 **Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-26.
+
+
+## Consolidación funcional — puntos 1743–1758 (2026-12-26)
+
+Los siguientes requisitos fueron aprobados conceptualmente por el usuario. No representan funcionalidades implementadas ni compromiso automático de MVP.
+
+- **1743. Observabilidad y monitoreo integral:** reunir métricas, trazas distribuidas y registros estructurados en paneles y alertas; incluir monitoreo de seguridad y controlar retención y privacidad. No registrar indiscriminadamente conversaciones ni datos sensibles.
+- **1744. Configuración centralizada:** gestionar parámetros generales y por agente, separar desarrollo, pruebas y producción, controlar versiones, accesos, actualización y reversión. Distinguir configuración operativa de instrucciones.
+- **1745. Feature Flags:** activar o desactivar capacidades por módulo, entorno, grupo y permiso; mantener historial y mecanismos de emergencia. No deben eludir permisos ni controles de seguridad.
+- **1746. Gestión de secretos y credenciales:** mantener claves, tokens y contraseñas fuera del código; aplicar acceso mínimo, cifrado, rotación, revocación, auditoría sin secretos, separación de entornos y protección de respaldos. Utilizar un gestor especializado cuando corresponda, sin construir criptografía propia.
+- **1747. Despliegues y actualizaciones:** definir entornos, CI/CD, pruebas, despliegues graduales, compatibilidad, rollback, migraciones controladas, ventanas y trazabilidad. Git registra cambios de código; el despliegue es un proceso independiente.
+- **1748. Dependencias y componentes de terceros:** inventariar dependencias directas y transitivas, versiones, licencias, vulnerabilidades y mantenimiento; controlar actualizaciones, alternativas y SBOM.
+- **1749. Auditoría técnica inteligente y mejora continua:** permitir auditorías de bibliotecas, código, arquitectura, base de datos, funcionalidades, seguridad y pruebas, con evidencias, gravedad, seguimiento y propuestas. Combinar herramientas deterministas y agentes de IA. El auditor tendrá lectura por defecto; las correcciones se prueban en laboratorio y requieren aprobación humana.
+- **1750. Gestión de deuda técnica y evolución arquitectónica:** registrar, clasificar y priorizar deuda técnica; seguir su resolución, evolución arquitectónica y regresiones. La IA puede sugerir, pero no reestructurar automáticamente.
+- **1751. Documentación técnica inteligente:** inventariar documentos, detectar obsolescencia, contradicciones y vacíos; proponer documentación, diagramas y contratos; mantener trazabilidad entre requisitos, código, pruebas y documentos. Git es la fuente oficial de documentación técnica del repositorio; las propuestas de IA requieren revisión.
+- **1752. Conocimiento técnico y aprendizaje asistido:** mantener conocimiento autorizado, niveles de aprendizaje, relaciones entre conceptos, ejercicios y documentación de decisiones; separar documentación oficial, decisiones y recomendaciones. No requiere entrenar un modelo desde cero: pueden utilizarse modelos existentes y RAG.
+- **1753. Simulaciones y entornos de experimentación:** disponer de entornos aislados, datos ficticios o anonimizados y escenarios normales, excepcionales y adversariales reproducibles. Mantener separación de producción en redes, credenciales y almacenamiento; aprobar resultados antes de aplicarlos.
+- **1754. Capacidad y escalabilidad:** medir uso y capacidad; evaluar escalabilidad vertical y horizontal, distribución de carga, concurrencia, colas, límites, pruebas de carga y degradación controlada. Empezar con monolito modular y crecer según evidencia, sin sobredimensionar infraestructura.
+- **1755. Eficiencia energética y optimización:** invocar IA solo cuando aporte valor; optimizar consultas, memoria, lotes, caché y recursos; evaluar consumo energético y costo. Preferir SQL y reglas para operaciones sencillas.
+- **1756. Interoperabilidad externa:** mantener catálogo de integraciones y adaptadores, APIs JSON, autenticación segura, validación, errores, versionado, trazabilidad y alternativas. ROSLYNDER conserva autoridad sobre usuarios, pedidos, inventario y reglas comerciales.
+- **1757. Compatibilidad y portabilidad:** reducir dependencia de proveedores, permitir exportación de datos y evaluar compatibilidad tecnológica, Docker, migraciones, respaldos y pruebas de portabilidad. Documentar dependencias; considerar interfaces compatibles, como API S3 para almacenamiento de objetos.
+- **1758. Continuidad operativa y recuperación ante desastres:** definir planes, RPO y RTO, redundancia, recuperación, prioridades y pruebas de restauración; proteger respaldos. AI Core puede ayudar, pero no debe ser necesario para recuperar el servicio. Las operaciones comerciales esenciales deben sobrevivir a una caída de IA.
+
+### Criterios transversales y pendientes
+
+Se mantienen pendientes proveedores, herramientas, presupuestos, umbrales, responsables, periodicidades, objetivos RPO/RTO, capacidad, retención y procedimientos. Los requisitos no obligan a adoptar microservicios ni a contratar infraestructura sobredimensionada desde el inicio.
+
+**Fuente:** conversación y aprobaciones explícitas del usuario, 2026-12-26.
