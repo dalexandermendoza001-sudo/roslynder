@@ -354,3 +354,65 @@ Los siguientes requisitos fueron aprobados conceptualmente por el usuario. No co
 Quedan por definir escalas y criterios cuantitativos, responsables nominales, calendario de revisión, formatos de evidencia, retención, herramientas y procedimientos. El cumplimiento legal deberá validarse con asesoría competente conforme a la normativa aplicable en Ecuador, incluida la LOPDP.
 
 **Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-26.
+
+
+## Consolidación funcional y de gobierno — puntos 1801–1900 (2026-12-27)
+
+**Fase:** análisis funcional y definición de gobierno/operación. **Estado:** puntos 1801–1900 aprobados conceptualmente por el usuario; no implican implementación ni inclusión automática en el MVP. **Fuente:** conversaciones de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-27.
+
+### Activos, configuración y operación tecnológica (1801–1877)
+
+- **1801–1810.** Inventario y ciclo de vida de activos; licencias y propiedad intelectual; configuración tecnológica; capacidad y rendimiento; cambios y versiones; pruebas y calidad; defectos; documentación; despliegues; separación de ambientes DEV/TEST/STAGING/PROD.
+- **1811–1820.** Automatización; tareas programadas y procesos en segundo plano; colas y prioridades; idempotencia; concurrencia y transacciones; integridad y consistencia; calidad y validación; ciclo de vida y conservación; migración/transformación (incluida la transición del JSON antiguo a MySQL/MariaDB); interoperabilidad e intercambio de datos.
+- **1821–1830.** APIs y servicios; límites técnicos y protección contra abuso; monitoreo y observabilidad; disponibilidad y continuidad; mantenimiento preventivo/correctivo; proveedores tecnológicos; costos y optimización; KPI tecnológicos; alertas operativas; incidentes y recuperación.
+- **1831–1840.** Cambios de infraestructura/arquitectura; compatibilidad y obsolescencia; trazabilidad de decisiones arquitectónicas; estándares de desarrollo; reutilización; modularidad y límites de responsabilidad; dependencias; eventos internos; contratos entre módulos.
+- **1841–1850.** Integración entre módulos; tolerancia a fallos; aislamiento y Circuit Breakers; degradación controlada; recuperación automática/manual; pruebas de resiliencia y recuperación ante desastres; continuidad del negocio; comunicación durante incidentes; criticidad de servicios.
+- **1851–1860.** Análisis de impacto al negocio (BIA); objetivos de servicio SLA/SLO/SLI; ventanas de mantenimiento; capacidad operativa y escalabilidad; deuda técnica; refactorización; revisión de código; CI/CD; despliegues progresivos; Feature Management.
+- **1861–1865.** Configuración centralizada; configuración dinámica; auditoría de cambios de configuración; parámetros por ambiente; validación y consistencia de configuraciones.
+- **1866. Configuration as Code.** Versionar y revisar configuraciones técnicas reproducibles; excluir secretos y distinguirlas de la configuración comercial dinámica.
+- **1867. Infrastructure as Code.** Definir y reproducir infraestructura mediante archivos/procesos; evaluar herramientas posteriormente sin complejidad prematura.
+- **1868. Entornos tecnológicos aislados.** Separar datos, credenciales, permisos y operaciones por ambiente; no usar datos personales reales en pruebas.
+- **1869. Recursos tecnológicos compartidos.** Controlar almacenamiento, BD, caché, colas, proveedores, CPU, memoria y red mediante límites, permisos, aislamiento y supervisión.
+- **1870. Capacidad tecnológica y crecimiento.** Medir usuarios, datos, almacenamiento, procesamiento, red y costos; usar indicadores, alertas, pruebas de carga y ampliación gradual.
+- **1871. Límites técnicos del sistema.** Definir límites para autenticación, archivos, APIs, búsquedas, mensajes, procesamiento y conexiones; distinguirlos de límites comerciales y hacer cumplir la autoridad del backend.
+- **1872. Cuotas de consumo.** Establecer cuotas por usuario, rol, plan y módulo (incluidos IA, APIs y almacenamiento), con períodos, alertas, ampliaciones autorizadas y auditoría.
+- **1873. Presupuestos tecnológicos.** Controlar presupuestos por servicio/módulo, alertas, costos estimados/reales y límites de gasto, protegiendo servicios críticos.
+- **1874. Dependencia de proveedores.** Identificar dependencias críticas, portabilidad, alternativas, costos de migración y contingencias.
+- **1875. Contratos y compromisos tecnológicos.** Registrar SLA, disponibilidad, precios, privacidad, seguridad, facturación, renovaciones, terminación y recuperación de datos.
+- **1876. Selección de proveedores.** Evaluar seguridad, disponibilidad, rendimiento, costos, escalabilidad, compatibilidad, portabilidad, soporte, cumplimiento y reputación.
+- **1877. Desempeño de proveedores.** Medir disponibilidad, rendimiento, soporte, seguridad, costos, SLA y calidad; documentar incumplimientos y acciones correctivas.
+
+### Requisitos, procesos y reglas de negocio (1878–1895)
+
+- **1878. Trazabilidad de requisitos.** Asignar ID único y estados (propuesto, aprobado, pendiente, implementado y validado), relacionándolos con datos, diseño, código y pruebas.
+- **1879. Cambios en requisitos.** Registrar solicitud, justificación, impacto, dependencias, evaluación, aprobación, versión y validación; conservar historial.
+- **1880. Priorización de requisitos.** Considerar valor, necesidad operativa, seguridad, dependencias, complejidad, costo y urgencia; separar MVP y etapas posteriores.
+- **1881. Dependencias entre requisitos.** Identificar dependencias funcionales, de autorización, datos, procesos, seguridad, terceros y tecnología; detectar bloqueos/ciclos.
+- **1882. Requisitos no funcionales.** Definir criterios medibles de rendimiento, seguridad, disponibilidad, escalabilidad, usabilidad, accesibilidad, compatibilidad, privacidad, mantenibilidad, interoperabilidad y recuperación.
+- **1883. Criterios de aceptación.** Establecer condiciones previas, comportamiento esperado, errores, seguridad y evidencias; programar no equivale a completar el requisito.
+- **1884. Casos de uso.** Documentar actores, objetivos, precondiciones, flujos principales/alternativos, excepciones, resultados y reglas relacionadas.
+- **1885. Procesos de negocio (BPM).** Identificar participantes, actividades, decisiones, eventos, información, resultados y excepciones; usar BPMN cuando aporte claridad y considerar el proceso completo, incluso fuera del software.
+- **1886. Optimización de procesos.** Describir AS-IS, problemas y TO-BE; justificar automatización y medir resultados antes/después.
+- **1887. Reglas de negocio.** Identificar reglas, alcance, justificación, condiciones, consecuencias, excepciones, módulo autoridad y relaciones con requisitos/procesos.
+- **1888. Conflictos entre reglas.** Detectar contradicciones, duplicidades, incompatibilidades y ambigüedades; establecer fuente oficial y documentar resolución.
+- **1889. Políticas operativas del marketplace.** Cubrir cuentas, compradores, vendedores, publicaciones, productos, pedidos, reputación, moderación, privacidad y administración; distinguir políticas internas de condiciones públicas.
+- **1890. Cumplimiento de políticas.** Combinar verificaciones automáticas y humanas, evidencias, corrección y apelación; evitar sanciones automáticas sin revisión. El cumplimiento técnico no equivale a cumplimiento legal integral.
+- **1891. Excepciones a reglas.** Exigir justificación, alcance, autorización, vigencia, restricciones, auditoría y revocación; no exceptuar controles legales o de seguridad obligatorios.
+- **1892. Ciclo de vida de reglas.** Gestionar propuesta, evaluación, aprobación, vigencia, suspensión, revisión, sustitución y retiro con versiones, responsables, fechas e impactos.
+- **1893. Documentación normativa y operativa.** Mantener políticas, reglas, procedimientos, manuales, condiciones y normativa con identificadores, versiones, responsables, fuentes, alcance interno/público e historial.
+- **1894. Comunicación de cambios.** Identificar afectados, canal, momento, vigencia y aceptación cuando corresponda; conservar evidencia y evitar retroactividad indebida.
+- **1895. Capacitación sobre políticas y procedimientos.** Formar según perfiles con materiales versionados, registro y evaluación; la capacitación no concede privilegios administrativos.
+
+### Competencias, autoridad e imparcialidad (1896–1900)
+
+- **1896. Evaluación de conocimientos y competencias operativas.** Comprobar capacidades teóricas y prácticas según cada responsabilidad (administración, soporte, moderación, operaciones, seguridad, privacidad y equipo técnico). Definir criterios verificables, registrar resultados y necesidades de refuerzo, permitir reevaluación y no conceder privilegios automáticamente por aprobar.
+- **1897. Responsabilidades y rendición de cuentas.** Identificar responsables por proceso; distinguir ejecución, aprobación y supervisión; definir límites de autoridad, escalamiento, justificación de decisiones críticas y trazabilidad de actuaciones y delegaciones.
+- **1898. Segregación de funciones.** Identificar funciones incompatibles y separar solicitud, aprobación, ejecución, supervisión y auditoría cuando el riesgo lo justifique. Evitar autoaprobaciones; si el equipo reducido impide separar funciones, aplicar controles compensatorios, límites y revisiones independientes.
+- **1899. Delegación de autoridad.** Registrar delegante, delegado, alcance, vigencia, restricciones, supervisión y revocación. Nadie puede delegar facultades que no posee; no transferir privilegios excesivos ni convertir delegaciones temporales en permanentes.
+- **1900. Conflictos de interés.** Identificar conflictos reales, potenciales o aparentes entre intereses personales/comerciales/económicos y decisiones del marketplace. Habilitar declaración protegida, abstención o reasignación, revisión independiente, registro de medidas y protección frente a represalias por declaraciones de buena fe.
+
+### Límites y pendientes comunes
+
+Los puntos 1801–1900 son decisiones funcionales aprobadas conceptualmente. No prueban que los procesos, controles o herramientas estén implementados ni determinan por sí solos su inclusión en el MVP. Permanecen pendientes, según cada tema, métricas y umbrales, responsables nominales, permisos concretos, periodicidades, costos, proveedores, herramientas, procedimientos, criterios de aceptación, plazos, evidencias y mecanismos técnicos. La definición detallada deberá realizarse en las etapas de datos, diseño, implementación y pruebas, manteniendo trazabilidad y revisando duplicidades con los requisitos ya existentes. Las obligaciones legales, incluida la LOPDP de Ecuador, requieren validación competente.
+
+**Fuente:** conversaciones de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-27.
