@@ -318,3 +318,24 @@ Los valores concretos, responsables, niveles de autorización, interfaces y meca
 Los cierres planificados (feriados, fiestas, vacaciones, mantenimiento) deben distinguirse de emergencias imprevistas. El calendario de disponibilidad debe permitir configurar días laborables, descansos, feriados nacionales o locales, horarios especiales, cierres programados y suspensiones extraordinarias, con independencia por sucursal. No se deben generar pedidos para períodos sin atención; los pedidos ya confirmados se gestionan según su estado y las condiciones acordadas, sin cancelación automática indiscriminada. El cierre no elimina pedidos, devoluciones, garantías ni reclamaciones pendientes.
 
 Estos requisitos son decisiones funcionales aprobadas conceptualmente; no implican implementación ni inclusión automática en el MVP. Los plazos, estados, responsables, evidencias y procedimientos concretos permanecen pendientes.
+
+
+## Consolidación tecnológica — puntos 1759–1763 (2026-12-26)
+
+Los siguientes puntos fueron aprobados conceptualmente por el usuario. Son requisitos y decisiones de diseño; no significan que los controles estén implementados.
+
+- **1759. Calidad integral del software:** evaluar calidad funcional, código, arquitectura, datos, seguridad, rendimiento, accesibilidad y documentación mediante criterios y evidencias; utilizar ISO/IEC 25010 como referencia, sin asumir certificación obligatoria inicial.
+- **1760. Gobierno tecnológico y decisiones de arquitectura:** establecer principios, registro de decisiones, control de cambios, responsabilidades, excepciones, revisiones y estándares. Los cambios menores tendrán un flujo ligero; los intermodulares requerirán revisión y los cambios críticos de arquitectura o seguridad, aprobación humana. La autoridad final sobre decisiones arquitectónicas importantes permanece en personas autorizadas.
+- **1761. Cumplimiento normativo y regulatorio:** mantener inventario normativo y revisión de obligaciones aplicables, incluida la LOPDP de Ecuador; considerar privacidad por diseño, retención y eliminación, consentimientos, transferencias internacionales, trazabilidad y evaluación de proveedores. La IA puede identificar temas y preparar informes, pero no sustituye asesoría jurídica ni certifica cumplimiento.
+- **1762. Protección del repositorio oficial:** mantener el repositorio principal de ROSLYNDER privado, con acceso restringido, autenticación multifactor, permisos mínimos, protección de ramas, trazabilidad de cambios y controles para detectar secretos y vulnerabilidades. Git contendrá código, documentación técnica, pruebas y versiones; no contendrá secretos ni datos personales o comerciales de producción. La privacidad del repositorio no se considera garantía absoluta de seguridad.
+- **1763. Continuidad y recuperación independiente de Git:** disponer de una estrategia de respaldo y recuperación que no dependa exclusivamente de GitHub ni de una sola cuenta o proveedor. Contemplar un repositorio alternativo en proveedor distinto, copias históricas protegidas e independientes, respaldos cifrados de base de datos y archivos, credenciales separadas, control de acceso, retención protegida y pruebas periódicas de restauración. Una sincronización espejo por sí sola no basta: una eliminación o corrupción podría propagarse; se requieren versiones históricas y copias protegidas contra modificación o borrado durante un período definido.
+
+### Alcance y decisiones pendientes
+
+- La arquitectura de respaldo deberá separar código fuente, base de datos, archivos multimedia y documentación esencial; cada tipo requiere su procedimiento de recuperación.
+- El repositorio alternativo es una estrategia aprobada, pero no se ha elegido proveedor, ubicación, frecuencia de sincronización, modalidad de copia, responsable ni costo.
+- Los objetivos RPO/RTO, períodos de retención, cifrado, inmutabilidad, frecuencia de pruebas y procedimiento de respuesta a incidentes permanecen pendientes de diseño.
+- El plan deberá contemplar detección, aislamiento, evaluación de alcance, recuperación desde copias verificadas, validación de integridad, restablecimiento y comunicación cuando corresponda.
+- Git no sustituye los respaldos de la base de datos ni del almacenamiento de archivos. Los datos de usuarios y las operaciones comerciales se mantienen en los sistemas de producción y sus respaldos protegidos, no en el repositorio.
+
+**Fuente:** conversación y aprobaciones explícitas del usuario, 2026-12-26.
