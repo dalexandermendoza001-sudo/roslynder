@@ -269,3 +269,74 @@ Puntos 253–270 consolidados el 2026-12-14. Puntos 311–327 aprobados y consol
 **764. Comunicaciones entre compradores y vendedores.** Consultas o mensajería asociadas a productos/pedidos, historial, privacidad, bloqueo y denuncia. La elección entre chat completo y consultas sencillas queda pendiente.
 
 Aprobados conceptualmente; no implican chat ni mediación automatizada implementados.
+
+
+## Consolidación funcional — puntos 1677–1709 (2026-12-26)
+
+Los puntos siguientes fueron aprobados conceptualmente por el usuario. Se registran como requisitos y decisiones de arquitectura; no implican implementación, selección de proveedor ni inclusión automática en el MVP.
+
+### Mensajería y conversaciones (1677–1682)
+
+- **1677. Comunicación comprador-vendedor:** habilitar comunicación contextual y controlada entre las partes, asociada cuando corresponda a productos, publicaciones o pedidos.
+- **1678. Ciclo de vida de conversaciones:** definir creación, continuidad, cierre, reapertura, archivo y relación con tickets u operaciones, conservando el historial necesario.
+- **1679. Seguridad y privacidad de conversaciones:** controlar participantes y permisos, proteger contenido y adjuntos, prevenir accesos cruzados y aplicar retención conforme a finalidad y obligaciones.
+- **1680. Notificaciones de mensajería:** avisar sobre mensajes y cambios relevantes, respetando preferencias, prioridades, privacidad y prevención de duplicados.
+- **1681. Archivos adjuntos en conversaciones:** validar formatos y tamaños, analizar archivos, controlar descargas y conservar trazabilidad y derechos de uso.
+- **1682. Búsqueda en conversaciones:** permitir localizar mensajes y archivos dentro de conversaciones autorizadas, sin exponer contenido de otras cuentas o perfiles.
+
+### Soporte y conocimiento (1683–1689)
+
+- **1683. Atención y soporte al usuario:** ofrecer canales de ayuda para compradores, vendedores y otros actores, con seguimiento y continuidad.
+- **1684. Clasificación y asignación de solicitudes:** categorizar, priorizar y asignar tickets según tema, gravedad, capacidades y permisos.
+- **1685. Tiempos objetivo de soporte:** definir objetivos de primera respuesta, seguimiento y resolución; valores y horarios quedan pendientes de análisis.
+- **1686. Escalamiento de soporte:** derivar casos por gravedad, vencimiento, complejidad o falta de resolución, conservando responsables e historial.
+- **1687. Evaluación de calidad del soporte:** medir resolución, oportunidad, satisfacción, reincidencia y calidad, sin reducir el desempeño a velocidad.
+- **1688. Base de conocimientos y centro de ayuda:** mantener artículos, guías y preguntas frecuentes diferenciados entre contenido público e interno restringido.
+- **1689. Versionado y vigencia del conocimiento:** conservar autoría, revisión, aprobación, vigencia y retiro de artículos; los asistentes deben recuperar contenido autorizado y vigente.
+
+### Asistente virtual y gobierno de IA (1690–1700)
+
+- **1690. Asistente virtual ROSLYNDER:** comenzar como asistente informativo y orientador, con alcance limitado y derivación humana cuando no pueda resolver.
+- **1691. Fuentes de conocimiento de IA:** utilizar fuentes autorizadas y recuperación aumentada por generación (RAG); identificar procedencia y vigencia de la información recuperada.
+- **1692. Permisos y capacidades de IA:** tratar cada asistente como un actor técnico de privilegios mínimos; no otorgarle permisos administrativos generales.
+- **1693. Protección contra respuestas incorrectas:** reconocer incertidumbre, no inventar datos ni presentar inferencias como hechos y consultar fuentes oficiales para información operativa.
+- **1694. Evaluación y mejora continua:** evaluar calidad, utilidad, seguridad, sesgos, permisos, rendimiento y errores mediante pruebas y evidencia; las mejoras requieren revisión.
+- **1695. Costos y consumo de IA:** medir uso por proveedor, modelo, módulo y perfil; aplicar límites, presupuestos y alertas por definir.
+- **1696. Disponibilidad y continuidad de IA:** contemplar fallos de proveedores/modelos, alternativas previamente evaluadas y continuidad de funciones que no dependan de IA.
+- **1697. Protección de datos utilizados por IA:** aplicar minimización, aislamiento, controles de retención y evaluación de proveedores, conforme a la LOPDP y demás obligaciones aplicables.
+- **1698. Administración y supervisión de IA:** gestionar modelos, módulos, permisos, versiones, consumo, incidentes y auditorías mediante responsables autorizados.
+- **1699. Pruebas y validación de IA:** probar calidad, seguridad, privacidad, permisos, rendimiento, costos y recuperación antes de habilitar versiones.
+- **1700. Lanzamiento progresivo del asistente:** avanzar por pruebas internas, grupo limitado y disponibilidad pública gradual; ampliar capacidades únicamente después de evaluar resultados y riesgos.
+
+### Arquitectura reutilizable ROSLYNDER AI Core (1701–1709)
+
+- **1701. Núcleo modular y reutilizable:** diseñar ROSLYNDER AI Core como plataforma interna de coordinación, no solo como un asistente. Un núcleo administra solicitudes, contexto, permisos, módulos, conocimiento, adaptadores y supervisión. La orientación inicial es un monolito modular; separar servicios se evaluará cuando exista justificación.
+- **1702. Administración de modelos de IA:** gestionar modelos y proveedores por capacidades, calidad, latencia, privacidad, disponibilidad y costo. No se ha elegido proveedor ni se plantea entrenar un modelo fundacional propio desde cero.
+- **1703. Enrutamiento inteligente de solicitudes:** dirigir cada solicitud al módulo, modelo o servicio adecuado; contemplar fallos, demoras, alternativas aprobadas y derivación humana.
+- **1704. Clasificación y selección del mecanismo de respuesta:** utilizar reglas, búsqueda/recuperación, servicios internos o modelos de IA según la tarea. Las consultas operativas sencillas deben preferir servicios deterministas cuando no necesiten IA.
+- **1705. Herramientas y capacidades por módulo:** definir herramientas permitidas y privilegios mínimos para cada módulo. La IA puede interpretar o proponer, pero autorización y ejecución corresponden a servicios controlados que vuelven a validar permisos.
+- **1706. Comunicación e interoperabilidad entre módulos:** definir interfaces y eventos para coordinar módulos sin acoplar sus implementaciones. En la etapa Laravel se priorizarán servicios e interfaces internas y eventos cuando aporten desacoplamiento; no se impondrán microservicios prematuros.
+- **1707. Contratos de comunicación:** cada interfaz especificará entradas, salidas, errores, validaciones, permisos y comportamiento esperado, para permitir sustituir o evolucionar módulos.
+- **1708. Versionado y compatibilidad de APIs:** versionar interfaces externas e internas cuando corresponda, planificar cambios incompatibles, mantener migraciones controladas y probar compatibilidad.
+- **1709. Registro y trazabilidad de comunicaciones:** propagar un identificador de correlación por los módulos y registrar origen, destino, tiempos, resultado y errores. Los logs deben minimizar datos y excluir secretos, credenciales y contenido privado innecesario.
+
+### Decisiones técnicas aclaradas durante el análisis
+
+- **JSON** será el formato habitual de intercambio en las APIs; es una representación de datos, independiente del lenguaje.
+- **HTTP/HTTPS** será el protocolo habitual de comunicación web.
+- **Fetch API** será la opción inicial para solicitudes desde React; Axios podrá evaluarse como alternativa. AJAX no ha desaparecido: describe una técnica de comunicación asíncrona desde el navegador y puede utilizar JSON, aunque hoy se use Fetch o Axios.
+- La comunicación interna entre módulos Laravel no requiere AJAX: utilizará llamadas a servicios/interfaces y eventos internos según el caso. JSON se empleará en límites de API e integraciones donde resulte adecuado.
+- Los contratos definirán también formatos de error, autenticación/autorización, límites, idempotencia y correlación, con detalles pendientes de diseño.
+
+### Seguridad transversal y laboratorio previo al lanzamiento
+
+El usuario aprobó incorporar un **laboratorio de pruebas adversariales** como parte de las seguridades previas al lanzamiento. Será un entorno aislado, con datos ficticios o anonimizados y sin acceso a operaciones reales. Deberá probar, como mínimo, prompt injection y jailbreaks, instrucciones maliciosas dentro de documentos recuperados, intentos de revelar datos privados, abuso de herramientas/permisos, respuestas inventadas, acceso indebido entre módulos y consumo excesivo. Los hallazgos deberán registrarse, corregirse y volver a probarse antes de habilitar capacidades afectadas.
+
+### Alcance y pendientes
+
+- Todos los puntos 1677–1709 son requisitos y decisiones aprobados conceptualmente; no son funcionalidades implementadas ni compromiso automático de MVP.
+- Permanecen pendientes: selección y evaluación de proveedores/modelos; criterios de enrutamiento; catálogo de herramientas y permisos; contratos detallados; esquemas JSON; códigos de error; autenticación de servicios; estrategia de eventos; política de versiones y retiro; métricas, límites y umbrales; retención y privacidad; protocolo y casos de prueba adversarial; etapas y criterios de habilitación.
+- El laboratorio adversarial queda como requisito de validación previo al lanzamiento, pero su metodología, herramientas, responsables y umbrales aún deben diseñarse.
+- No se autoriza ejecución autónoma de operaciones sensibles por parte de la IA. Identidad, autorización y ejecución permanecen bajo control del backend.
+
+**Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-26.
