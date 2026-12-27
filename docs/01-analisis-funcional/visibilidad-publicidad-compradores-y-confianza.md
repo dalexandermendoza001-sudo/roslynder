@@ -350,3 +350,21 @@ Estos requisitos amplían el CRM aprobado en el punto 1959 y complementan la exp
 **Estado:** aprobados conceptualmente en análisis funcional; no implican implementación ni inclusión automática en el MVP.
 
 **Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-27. GitHub es la fuente documental principal; Notion conserva la copia de consulta y memoria compartida.
+
+
+## Consolidación funcional — planificación y seguimiento de relaciones con clientes (puntos 2020–2027, 2026-12-27)
+
+Se incorporan ocho puntos aprobados conceptualmente por el usuario:
+
+- **2020. Planificación de relaciones con clientes:** planes para compradores y vendedores con objetivos, acciones, responsables, recursos, plazos, riesgos e indicadores.
+- **2021. Objetivos de relación con clientes:** resultados estratégicos, operativos y de experiencia, con plazos, responsables y revisión periódica.
+- **2022. Indicadores de relación con clientes:** medición de satisfacción, confianza, retención, atención, adquisición, conversión, recuperación, costos y rentabilidad; cada indicador requiere fórmula, fuente y periodicidad.
+- **2023. Metas de relación con clientes:** metas cuantificables, líneas base, plazos, responsables y ajustes según capacidad y resultados.
+- **2024. Seguimiento de relaciones con clientes:** control de solicitudes, compromisos, responsables, fechas, retrasos, alertas e historial.
+- **2025. Acciones de mejora en las relaciones con clientes:** identificar y priorizar problemas, asignar responsables y plazos, verificar eficacia y documentar aprendizajes.
+- **2026. Coordinación entre áreas para la atención:** coordinar soporte, administración, operaciones y áreas comerciales, con derivación, escalamiento, trazabilidad y acceso mínimo a información.
+- **2027. Responsables de las relaciones con clientes:** definir responsables principales y sustitutos, funciones, límites de autoridad, transferencias y segregación de funciones sensibles.
+
+**Estado y límites:** requisitos aprobados conceptualmente en análisis funcional; no implican implementación ni inclusión automática en el MVP. Permanecen pendientes indicadores, fórmulas, líneas base, metas, periodicidad, responsables concretos, herramientas, canales, permisos, plazos y procedimientos. La coordinación no concede acceso general a datos ni amplía autoridad administrativa.
+
+**Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-27. GitHub es la fuente documental principal; Notion conserva la copia de consulta y memoria compartida.
