@@ -416,3 +416,38 @@ Quedan por definir escalas y criterios cuantitativos, responsables nominales, ca
 Los puntos 1801–1900 son decisiones funcionales aprobadas conceptualmente. No prueban que los procesos, controles o herramientas estén implementados ni determinan por sí solos su inclusión en el MVP. Permanecen pendientes, según cada tema, métricas y umbrales, responsables nominales, permisos concretos, periodicidades, costos, proveedores, herramientas, procedimientos, criterios de aceptación, plazos, evidencias y mecanismos técnicos. La definición detallada deberá realizarse en las etapas de datos, diseño, implementación y pruebas, manteniendo trazabilidad y revisando duplicidades con los requisitos ya existentes. Las obligaciones legales, incluida la LOPDP de Ecuador, requieren validación competente.
 
 **Fuente:** conversaciones de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-27.
+
+
+## Consolidación de gobierno empresarial y dirección — puntos 1901–1918 (2026-12-27)
+
+**Fase:** análisis funcional. **Estado:** aprobados conceptualmente por el usuario; no implican implementación, contratación de personal ni inclusión automática en el MVP. **Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-27.
+
+### Dirección, supervisión y decisiones empresariales (1901–1911)
+
+- **1901. Transparencia en decisiones administrativas.** Registrar motivo, criterios aplicados, responsable, fecha, política y evidencias, diferenciando decisiones automáticas y humanas. Informar al usuario afectado en la medida pertinente, sin revelar datos de terceros ni controles sensibles; habilitar revisión cuando corresponda.
+- **1902. Centro de Administración y Supervisión de ROSLYNDER.** Diseñar una arquitectura funcional modular que consolide información de áreas y operaciones. La vista global corresponde al propietario o autoridad autorizada; cada responsable consulta únicamente su ámbito y permisos.
+- **1903. Indicadores de dirección empresarial.** Definir métricas comerciales, operativas, financieras, de usuarios y tecnológicas, con fórmula, fuente, periodicidad y responsable. Distinguir resultados reales, estimaciones, proyecciones y objetivos.
+- **1904. Alertas ejecutivas y situaciones críticas.** Clasificar gravedad y prioridad, identificar destinatarios y responsables, definir respuesta y escalamiento, evitar alertas repetitivas y conservar el historial de atención.
+- **1905. Informes y reportes empresariales.** Preparar reportes diarios, semanales, mensuales y anuales con filtros, comparaciones, fuentes, fecha de corte y distinción entre datos verificados y estimaciones. Restringir consulta y exportación según permisos.
+- **1906. Planificación y objetivos empresariales.** Registrar objetivos por área, responsables, plazos, indicadores y recursos; revisar desviaciones y cambios justificados conservando historial.
+- **1907. Desempeño y evaluación de áreas.** Evaluar resultados verificables según las responsabilidades de cada área, considerando contexto, calidad y mejora. Evitar sanciones automáticas o conclusiones basadas en una sola métrica.
+- **1908. Planes de mejora empresarial.** Documentar problema, causa o hipótesis, acciones, responsable, plazo, indicador, resultado y verificación de eficacia.
+- **1909. Seguimiento de decisiones estratégicas.** Registrar decisión, autoridad que la aprobó, justificación, responsables, recursos, plazo, avances y resultado.
+- **1910. Reuniones y acuerdos de dirección.** Conservar fecha, participantes, agenda, acuerdos, responsables, plazos, seguimiento y evidencias, con acceso acorde a la confidencialidad.
+- **1911. Comunicación interna empresarial.** Definir canales según función y permisos, distinguir información de instrucciones oficiales, conservar confirmaciones e historial relevante y proteger información interna. En la etapa inicial pueden utilizarse canales externos autorizados.
+
+### Organización, personal y colaboración (1912–1918)
+
+- **1912. Estructura organizativa y departamentos.** Contemplar progresivamente dirección, administración, área comercial, operaciones, atención, seguridad/cumplimiento, finanzas y tecnología. La estructura podrá crecer con la empresa; pertenecer a un área no concede permisos automáticamente.
+- **1913. Puestos, cargos y funciones empresariales.** Describir funciones, competencias y límites de autoridad por puesto. Diferenciar cargo organizativo de rol y permiso tecnológico; una persona podrá desempeñar más de una función si se controlan incompatibilidades.
+- **1914. Asignación y sustitución de responsables.** Identificar responsables y suplentes, alcance y vigencia de la sustitución, transferencia de pendientes y permisos temporales con expiración y revocación.
+- **1915. Incorporación y salida del personal.** Controlar autorización, datos mínimos, capacitación, cambios de función, revocación de sesiones y accesos, transferencia de pendientes y conservación de registros conforme a obligaciones aplicables.
+- **1916. Evaluación y selección de personal.** Definir requisitos y criterios objetivos por puesto, considerando conocimientos, experiencia y competencias; proteger la privacidad y evitar discriminación. La selección no concede por sí sola privilegios administrativos.
+- **1917. Contratos y acuerdos de colaboración empresarial.** Registrar tipo de relación (laboral, profesional, tecnológica, comercial o de servicios), alcance, obligaciones, duración, costos, confidencialidad, propiedad intelectual, renovaciones, terminación y accesos autorizados.
+- **1918. Proveedores y colaboradores externos.** Mantener inventario y evaluación de terceros, dependencias, seguridad, disponibilidad, costos, calidad, contratos, permisos limitados, incidentes, alternativas, continuidad y revocación de accesos.
+
+### Alcance y pendientes
+
+Estos requisitos describen capacidades de gobierno y gestión empresarial que podrán materializarse gradualmente. Permanecen pendientes el organigrama real, cargos y responsables nominales, métricas, periodicidades, umbrales de alertas, canales, herramientas, costos, procedimientos y permisos detallados. El Centro de Administración y Supervisión es una arquitectura funcional propuesta, no un dashboard ya construido ni una autorización para crear puestos o contratar personal.
+
+**Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-27.
