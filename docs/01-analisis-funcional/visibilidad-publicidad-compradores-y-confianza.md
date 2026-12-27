@@ -263,3 +263,48 @@ Segmentos, campañas, presupuesto, fuentes de investigación, métricas, muestra
 ### Límites, relaciones y pendientes
 
 Estos puntos complementan marketing, publicidad, preferencias, reputación, experiencia, CRM, soporte y confianza ya documentados. Permanecen pendientes segmentos definitivos, criterios de clasificación, canales, presupuestos, campañas, incentivos, métricas, eventos, plazos, condiciones promocionales y validaciones legales. No se aprueban campañas, descuentos, presupuestos ni políticas comerciales concretas por el solo hecho de documentar estos requisitos.
+
+
+## Consolidación funcional — experiencia y ciclo de vida del cliente (puntos 1980–1999, 2026-12-27)
+
+Los siguientes puntos fueron aprobados conceptualmente por el usuario durante el análisis funcional de ROSLYNDER. Se documentan como requisitos; no representan funcionalidades implementadas ni compromiso automático de MVP.
+
+### Experiencia, calidad y recorrido del cliente (1980–1986)
+
+- **1980. Gestión de la experiencia integral del cliente:** evaluar y mejorar la experiencia de compradores y vendedores a lo largo de sus interacciones con ROSLYNDER: búsqueda, comparación, compra, publicación, inventario, pedidos, atención y posventa. Considerar web, aplicación futura, notificaciones, correo y asistentes; medir dificultades y proteger los datos usados para evaluar la experiencia.
+- **1981. Gestión de la voz del cliente (VoC):** recoger y analizar opiniones, necesidades y expectativas mediante encuestas, valoraciones, sugerencias y reclamaciones. Clasificar por tema y área, priorizar por impacto y frecuencia, comunicar mejoras y proteger identidad y privacidad.
+- **1982. Gestión de la calidad del servicio:** definir criterios por servicio y evaluar disponibilidad, rendimiento, tiempos de respuesta y resolución, atención e incidencias. Aplicar acciones correctivas y preventivas. Los estándares y objetivos cuantitativos quedan pendientes.
+- **1983. Gestión de la experiencia omnicanal:** mantener coherencia entre web, futuras aplicaciones y canales de atención; conservar el contexto necesario al cambiar de canal, evitar repeticiones innecesarias y respetar permisos y preferencias de comunicación.
+- **1984. Gestión del recorrido del cliente (Customer Journey):** documentar recorridos diferenciados de compradores y vendedores, desde el primer contacto hasta la actividad recurrente; identificar etapas, puntos de contacto, necesidades, barreras, abandonos e indicadores.
+- **1985. Gestión de momentos críticos de la experiencia:** identificar y controlar situaciones sensibles como registro, verificación, publicación, compras, pedidos, cancelaciones y movimientos económicos. Prevenir errores y duplicados, conservar información y establecer atención y escalamiento.
+- **1986. Gestión de la recuperación de la experiencia del cliente:** resolver experiencias negativas mediante registro, análisis de causas, comunicación, seguimiento y comprobación de resultados. Evitar compensaciones, devoluciones o ajustes duplicados o no autorizados.
+
+### Confianza, comunicación y personalización (1987–1990)
+
+- **1987. Gestión de la confianza y credibilidad del cliente:** fortalecer la confianza con información verificable, transparencia, trazabilidad, protección de cuentas y datos, comunicación de incidentes y gestión de denuncias. No presentar información no verificada como cierta.
+- **1988. Gestión de la comunicación con el cliente:** definir canales oficiales y diferenciar comunicaciones informativas, comerciales, operativas y de seguridad. Mantener mensajes claros, oportunos y trazables; evitar duplicados y respetar preferencias y autorizaciones.
+- **1989. Gestión de expectativas del cliente:** comunicar con precisión servicios disponibles, condiciones, restricciones, responsabilidades, tiempos estimados y limitaciones. Diferenciar estimaciones de garantías y evitar promesas comerciales o de resultados no demostradas.
+- **1990. Gestión de la personalización de la experiencia:** adaptar búsquedas, recomendaciones, información y notificaciones a preferencias legítimas; explicar criterios generales, permitir modificar o desactivar la personalización y evitar inferencias sensibles o restricciones injustificadas a la visibilidad de vendedores.
+
+### Accesibilidad, usabilidad, pruebas y mejora (1991–1995)
+
+- **1991. Gestión de la accesibilidad de la experiencia del cliente:** procurar interfaces utilizables con distintas capacidades, dispositivos y niveles de experiencia; contemplar teclado, lectores de pantalla, textos alternativos, contraste, tamaños, formularios y mensajes comprensibles.
+- **1992. Gestión de la usabilidad de ROSLYNDER:** facilitar tareas de compradores y vendedores, simplificar procesos, reducir pasos innecesarios, mantener navegación coherente, prevenir errores y evaluar dificultades reales sin debilitar controles importantes.
+- **1993. Gestión de pruebas de experiencia con usuarios:** probar escenarios representativos con compradores y vendedores; observar tareas, dudas, errores y abandonos; proteger a participantes, priorizar hallazgos y repetir pruebas después de las mejoras.
+- **1994. Gestión de indicadores de experiencia del cliente:** evaluar satisfacción (CSAT), esfuerzo (CES), disposición a recomendar (NPS), abandono, tiempos de atención, facilidad de uso y accesibilidad. Comparar por perfil y funcionalidad; no penalizar automáticamente a usuarios o vendedores ni interpretar métricas aisladamente.
+- **1995. Gestión de la mejora continua de la experiencia:** recopilar problemas y oportunidades, analizar evidencia, priorizar por impacto, urgencia y esfuerzo, asignar responsables, aplicar cambios controlados y comparar resultados antes/después, documentando decisiones y aprendizajes.
+
+### Retención, abandono y ciclo de vida (1996–1999)
+
+- **1996. Gestión de la retención y continuidad de clientes:** comprender factores de permanencia y recurrencia de compradores y vendedores; facilitar continuidad comercial, evaluar fidelización sostenible y respetar la decisión de dejar la plataforma.
+- **1997. Gestión de la prevención del abandono de clientes:** identificar causas de inactividad y abandono, dificultades de uso, confianza o atención; investigar motivos cuando sea posible y aplicar acciones proporcionales, no invasivas y evaluables.
+- **1998. Gestión de la recuperación de clientes inactivos:** facilitar el regreso voluntario mediante información relevante, campañas autorizadas y recuperación segura de cuentas; distinguir inactividad temporal de abandono definitivo y respetar bajas y preferencias.
+- **1999. Gestión del ciclo de vida de la relación con el cliente:** organizar adquisición, registro, activación, desarrollo, participación, retención, recuperación y finalización de la relación. Gestionar la baja con transparencia y tratar por separado la eliminación de cuenta y la conservación de registros que deban mantenerse por obligaciones aplicables.
+
+### Límites, relaciones y pendientes
+
+Estos puntos complementan CRM (1959), adquisición y activación (1963–1966), recuperación de usuarios (1967), protección al consumidor y transparencia comercial (1978–1979), además de requisitos previos de soporte, analítica, privacidad y calidad. Permanecen pendientes los canales definitivos, instrumentos de medición, fórmulas, muestras, metas, umbrales, estándares de accesibilidad, tiempos de servicio, responsables, políticas de comunicación, criterios de personalización y validaciones legales. La documentación no demuestra cumplimiento normativo ni implementación.
+
+**Estado:** aprobados conceptualmente en análisis funcional; no implican implementación ni inclusión automática en el MVP.
+
+**Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-27. GitHub es la fuente documental principal; Notion conserva la copia de consulta y memoria compartida.
