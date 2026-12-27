@@ -215,3 +215,24 @@ Se incorporan los siguientes requisitos, aprobados conceptualmente por el usuari
 **Criterios y pendientes:** los indicadores no sustituyen verificaciones ni prueban por sí solos confiabilidad; la reputación no debe manipularse ni comprarse. Permanecen pendientes los criterios de verificación, ponderaciones, plazos, evidencias, políticas por actividad y validación legal. Son requisitos conceptuales, no funcionalidades implementadas ni compromiso automático de MVP.
 
 **Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-26.
+
+
+## Consolidación comercial y relación con clientes — puntos 1947–1949 y 1957–1959 (2026-12-27)
+
+**Fase:** análisis funcional. **Estado:** aprobados conceptualmente por el usuario; no implican implementación ni inclusión automática en el MVP. **Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-27.
+
+### Marketing, investigación y validación de mercado (1947–1949)
+
+- **1947. Marketing y posicionamiento empresarial.** Definir segmentos, propuesta de valor y diferenciación de ROSLYNDER; planificar campañas para captar compradores y vendedores, establecer presupuestos y medir adquisición, conversión y retención. Evitar publicidad engañosa, prácticas invasivas y comunicaciones no autorizadas.
+- **1948. Investigación y análisis de mercado.** Investigar demanda, oferta, competencia, tendencias, segmentos, oportunidades y barreras por categoría y ubicación. Registrar fuentes y fechas, distinguir datos observados, estimaciones e hipótesis, proteger a participantes y documentar limitaciones e incertidumbre.
+- **1949. Validación de oportunidades de mercado.** Comprobar hipótesis comerciales mediante pruebas piloto de alcance controlado. Definir evidencias de aceptación, medir interés y comportamiento real de compradores y vendedores, registrar costos y resultados y decidir aprobar, modificar, aplazar o descartar sin basarse únicamente en opiniones favorables.
+
+### Experiencia, fidelización y gestión de relaciones (1957–1959)
+
+- **1957. Experiencia y satisfacción del cliente.** Medir por separado la experiencia de compradores y vendedores; analizar facilidad de compra y venta, atención, accesibilidad, satisfacción y resolución de problemas. Recopilar opiniones de forma transparente, identificar dificultades recurrentes, proteger datos y verificar si las mejoras producen resultados.
+- **1958. Fidelización y retención de clientes.** Diseñar estrategias diferenciadas para compradores y vendedores; evaluar beneficios y programas de fidelidad sostenibles, medir recurrencia, permanencia e inactividad y comprender causas de abandono. Comunicar condiciones con claridad, respetar preferencias y permitir abandonar programas sin obstáculos indebidos.
+- **1959. Gestión de relaciones con clientes (CRM).** Organizar interacciones y seguimientos relevantes con compradores y vendedores durante su ciclo de vida. Diferenciar perfiles y relaciones, admitir que una cuenta pueda actuar como comprador y vendedor, registrar solo información necesaria y autorizada, restringir accesos, respetar preferencias de comunicación y aplicar conservación y eliminación conforme a las reglas pertinentes. El CRM podrá evolucionar como módulo del Centro de Administración, sin exigir complejidad empresarial en el MVP.
+
+### Límites y pendientes
+
+Segmentos, campañas, presupuesto, fuentes de investigación, métricas, muestras piloto, incentivos, reglas de segmentación, campos CRM, permisos, retención y herramientas quedan pendientes de definición. La investigación no garantiza demanda; una prueba piloto no garantiza éxito general; satisfacción, fidelización y CRM deben respetar privacidad, derechos de consumidores y políticas comerciales. Estos puntos complementan los requisitos existentes de publicidad, preferencias, reputación, soporte, atención y confianza.
