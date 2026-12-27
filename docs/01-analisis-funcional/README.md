@@ -325,3 +325,14 @@ Se incorporan 20 puntos aprobados conceptualmente por el usuario en documentos t
 **Estado:** requisitos aprobados conceptualmente en la fase de análisis funcional. No implican implementación, inclusión automática en el MVP ni activación de cobros, comisiones, custodia o transferencia de fondos. El modelo comercial y financiero, las tarifas, proveedores, políticas, responsables, métricas y validaciones legales/contables en Ecuador permanecen pendientes. Los puntos se relacionan con requisitos previos de CRM, marketing, confianza, pedidos, soporte, finanzas y protección al consumidor.
 
 **Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-27. GitHub es la fuente documental principal; Notion conserva la copia de consulta y memoria compartida.
+
+
+## Consolidación funcional — experiencia y ciclo de vida del cliente (puntos 1980–1999, 2026-12-27)
+
+Se incorporan 20 puntos aprobados conceptualmente por el usuario en el documento temático existente:
+
+- **1980–1999:** [Visibilidad, publicidad, compradores y confianza](./visibilidad-publicidad-compradores-y-confianza.md). Experiencia integral y voz del cliente; calidad del servicio y experiencia omnicanal; recorrido y momentos críticos; recuperación de experiencias negativas; confianza, comunicación y expectativas; personalización; accesibilidad y usabilidad; pruebas e indicadores; mejora continua; retención, prevención del abandono, recuperación de usuarios inactivos y ciclo de vida de la relación.
+
+**Estado y límites:** requisitos aprobados conceptualmente en análisis funcional; no implican implementación ni inclusión automática en el MVP. Permanecen pendientes canales, instrumentos y fórmulas de medición, metas, umbrales, estándares, tiempos, responsables, políticas de comunicación, criterios de personalización y validaciones legales. La documentación no demuestra cumplimiento normativo.
+
+**Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-27. GitHub es la fuente documental principal; Notion conserva la copia de consulta y memoria compartida.
