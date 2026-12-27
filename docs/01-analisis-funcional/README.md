@@ -287,3 +287,16 @@ Se actualizaron los documentos temáticos existentes con los requisitos y decisi
 Los puntos son requisitos y decisiones conceptuales, no funcionalidades implementadas ni compromiso automático de MVP. Permanecen pendientes proveedores, costos, responsables, frecuencias, umbrales, períodos de retención, RPO/RTO, objetivos de recuperación, herramientas, procedimientos y criterios de validación no definidos.
 
 **Fuente:** conversación y aprobaciones explícitas del usuario, 2026-12-26. GitHub es la fuente principal; Notion conserva el índice y la memoria compartida.
+
+
+## Consolidación funcional y tecnológica — puntos 1764–1800 (2026-12-26)
+
+Se ampliaron los documentos temáticos existentes con los puntos 1764–1800, aprobados conceptualmente por el usuario:
+
+- **1764–1794, 1796 y 1799:** [Seguridad, privacidad y protección de datos](./seguridad-privacidad-y-proteccion-de-datos.md). Respuesta a incidentes, vulnerabilidades, accesos privilegiados, cadena de suministro, DoS/DDoS, bots, APIs, cifrado, secretos, sesiones, phishing, correo, servidores, base de datos, integridad, archivos, entornos, desarrollo seguro, integraciones, dispositivos, operaciones críticas, finanzas, IA/agentes, aislamiento de datos, privacidad en auditoría, pentesting, certificados, actualizaciones, proveedores, configuración, redes, seguridad de equipos y formación.
+- **1795:** [Infraestructura, arquitectura y operación tecnológica](./infraestructura-arquitectura-y-operacion-tecnologica.md). Seguridad física y continuidad de centros de datos y proveedores de infraestructura.
+- **1797, 1798 y 1800:** [Gobernanza, auditoría, riesgos y continuidad](./gobernanza-auditoria-riesgos-y-continuidad.md). Priorización de riesgos e inversiones, políticas y procedimientos de seguridad, y evidencias de controles y cumplimiento.
+
+Los puntos 1764–1800 son requisitos y decisiones aprobados conceptualmente, no funcionalidades implementadas, certificación ni compromiso automático de MVP. Permanecen pendientes herramientas, proveedores, costos, responsables, umbrales, periodicidades, retención, procedimientos, métricas y validaciones legales no definidos. La IA asiste, pero no sustituye las autorizaciones humanas ni puede declarar por sí sola cumplimiento o aceptación de riesgos críticos.
+
+**Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-26. GitHub es la fuente principal; Notion conserva la copia de consulta y memoria compartida.
