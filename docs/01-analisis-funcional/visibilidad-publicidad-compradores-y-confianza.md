@@ -190,3 +190,28 @@ Se incorporan tres requisitos aprobados conceptualmente para personalización y 
 **Criterios y pendientes:** las recomendaciones no deben favorecer exclusivamente a vendedores que pagan publicidad ni encerrar al comprador en un catálogo reducido. Los datos, señales, reglas de ranking, controles de privacidad y métricas concretas permanecen pendientes de definición. Son requisitos conceptuales, no funcionalidades implementadas ni compromiso automático de MVP.
 
 **Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-26.
+
+
+## Consolidación funcional — puntos 1662–1676 (2026-12-26)
+
+Se incorporan los siguientes requisitos, aprobados conceptualmente por el usuario:
+
+- **1662. Preferencias y configuración del comprador:** permitir administrar preferencias de navegación, comunicación, categorías, notificaciones y personalización, respetando privacidad y consentimiento.
+- **1663. Accesibilidad e interfaz del comprador:** mantener una experiencia comprensible, adaptable y accesible, con controles consistentes y opciones de presentación.
+- **1664. Experiencia diferenciada de visitante y usuario registrado:** ofrecer exploración pública sin cuenta y reservar funciones personales o transaccionales para usuarios autenticados y autorizados.
+- **1665. Transición de visitante a comprador:** facilitar registro e incorporación sin perder innecesariamente el contexto público de navegación; revalidar permisos y datos al iniciar sesión.
+- **1666. Protección contra abuso en modo visitante:** aplicar límites y controles proporcionales contra automatización, extracción masiva y abuso, sin bloquear injustificadamente la navegación legítima.
+- **1667. Reputación de compradores y vendedores:** evaluar comportamientos y cumplimiento a partir de operaciones verificables, distinguiendo ambos roles y evitando conclusiones basadas en señales aisladas.
+- **1668. Historial de reputación:** conservar evolución, valoraciones, incidencias confirmadas y revisiones con trazabilidad, protección de datos y posibilidad de corrección cuando proceda.
+- **1669. Gestión de conflictos comerciales:** registrar controversias, partes, operación relacionada, comunicaciones, evidencias, estados y resolución, diferenciando soporte de decisiones legales.
+- **1670. Protección contra fraude comercial:** detectar señales de riesgo en cuentas, publicaciones, interacciones y operaciones; una alerta no equivale a fraude probado.
+- **1671. Transparencia de vendedores y establecimientos:** mostrar información comercial relevante y estados comprensibles para que compradores puedan evaluar a quién compran.
+- **1672. Verificación de identidad y actividad comercial:** distinguir cuenta registrada, correo verificado, identidad comprobada y negocio/actividad verificados; cada estado debe indicar qué se comprobó.
+- **1673. Niveles e indicadores de confianza comercial:** presentar señales independientes —verificación, antigüedad, operaciones y valoraciones— sin permitir que el pago de un plan compre confianza.
+- **1674. Identificación de vendedores particulares y profesionales:** distinguir la condición declarada y verificada del vendedor, admitir perfiles con varias actividades y evitar presentar a particulares como empresas formalizadas.
+- **1675. Políticas comerciales de vendedores:** permitir informar condiciones de cambios, devoluciones, reservas, retiro, entrega, cancelación y horarios, respetando derechos del consumidor y normativa aplicable.
+- **1676. Versiones e historial de condiciones comerciales:** conservar autoría, fecha y versiones de políticas; aplicar las condiciones pertinentes a cada operación sin retroactividad indebida.
+
+**Criterios y pendientes:** los indicadores no sustituyen verificaciones ni prueban por sí solos confiabilidad; la reputación no debe manipularse ni comprarse. Permanecen pendientes los criterios de verificación, ponderaciones, plazos, evidencias, políticas por actividad y validación legal. Son requisitos conceptuales, no funcionalidades implementadas ni compromiso automático de MVP.
+
+**Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-26.
