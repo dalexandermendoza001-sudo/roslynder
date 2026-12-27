@@ -340,3 +340,65 @@ El usuario aprobó incorporar un **laboratorio de pruebas adversariales** como p
 - No se autoriza ejecución autónoma de operaciones sensibles por parte de la IA. Identidad, autorización y ejecución permanecen bajo control del backend.
 
 **Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-26.
+
+
+## Consolidación funcional — puntos 1710–1742 (2026-12-26)
+
+Los siguientes requisitos fueron aprobados conceptualmente por el usuario durante el análisis de ROSLYNDER AI Core. Son decisiones y requisitos de diseño; no representan funcionalidades implementadas ni compromiso automático de MVP.
+
+### Contexto, memoria, conocimiento e identidad (1710–1713)
+
+- **1710. Gestión del contexto de solicitudes:** preparar para cada solicitud únicamente la información pertinente; distinguir contexto temporal de memoria permanente; aplicar límites de tamaño y duración, permisos, minimización y separación entre datos, instrucciones y contenido recuperado.
+- **1711. Gestión de memoria de IA:** conservar solo información autorizada entre solicitudes; separar memoria de usuario, conocimiento general y memoria operativa; permitir consulta, corrección y exclusión de uso; controlar vigencia, trazabilidad y aislamiento por usuario. La memoria no equivale a entrenar automáticamente el modelo con las conversaciones.
+- **1712. Gestión del conocimiento:** administrar fuentes autorizadas, políticas, manuales y procedimientos aprobados; controlar versiones y vigencia; actualizar el conocimiento sin reentrenar el modelo; utilizar recuperación (RAG) con trazabilidad. El modelo no es autoridad de las políticas.
+- **1713. Identidad y permisos de agentes:** asignar identidad técnica propia a cada agente, con mínimo privilegio, permisos delimitados y revocables. Las operaciones sensibles pasan por servicios que revalidan permisos y registran auditoría.
+
+### Coordinación, tareas, eventos y continuidad (1714–1720)
+
+- **1714. Supervisión y coordinación de agentes:** coordinar agentes especializados, paralelismo seguro, verificación de resultados, tiempos límite, errores y trazabilidad. La implementación inicial será como módulos dentro del monolito modular Laravel.
+- **1715. Gestión de tareas y flujos:** descomponer tareas y controlar estados pendiente, en ejecución, completada, fallida o cancelada; gestionar prioridades, dependencias, reintentos seguros, límites y aprobaciones humanas.
+- **1716. Eventos y comunicación:** definir eventos estructurados con origen, suscripciones, deduplicación, persistencia y recuperación, manejo de errores y permisos. Inicialmente se evaluarán eventos y colas Laravel; un intermediario especializado dependerá de la escala.
+- **1717. Gestión de errores y recuperación:** detectar y clasificar fallos, aplicar reintentos seguros, alternativas aprobadas y degradación controlada; la IA no será dependencia de operaciones comerciales esenciales.
+- **1718. Disponibilidad y continuidad:** monitorear salud, aislar módulos, contemplar proveedores secundarios, límites y recuperación; evaluar Circuit Breaker. El marketplace esencial debe seguir funcionando aunque la IA no esté disponible.
+- **1719. Costos y presupuestos:** medir consumo por proveedor y módulo, definir presupuestos, optimizar según complejidad, utilizar caché segura y generar alertas y límites. Las consultas sencillas deben preferir servicios deterministas.
+- **1720. Evaluación de rendimiento y calidad:** evaluar precisión, fuentes, latencia, permisos, contratos, consistencia, seguridad y satisfacción; medir por agente y por núcleo.
+
+### Auditoría, segmentación y datos de IA (1721–1727)
+
+- **1721. Auditoría y explicabilidad:** registrar identificadores de ejecución, reglas o motivos operativos, fuentes y versiones de modelo, instrucciones y conocimiento. Ofrecer explicaciones comprensibles sin exponer razonamiento interno privado; aplicar autorización, minimización y retención.
+- **1722. Segmentación del conocimiento y control de acceso:** separar áreas de conocimiento, identificar fuentes y permisos de lectura/escritura por agente, aplicar permisos antes de recuperar información (RAG), clasificar contenido como público, interno, confidencial o restringido y aislar por usuario o establecimiento. Mantener versiones, responsables, estados y trazabilidad. Los documentos recuperados son información, no instrucciones; deben resistirse a prompt injection.
+- **1723. Conjuntos de datos para IA:** registrar origen, clasificación, limpieza, anonimización, versiones, calidad, representatividad y sesgos; exigir aprobación antes de evaluación o entrenamiento. Iniciar con datos ficticios o anonimizados.
+- **1724. Experimentación y pruebas de modelos:** utilizar entornos aislados y versiones identificables; comparar precisión, costo, latencia y seguridad; registrar metodología; exigir aprobación para producción y permitir rollback. No modificar automáticamente producción.
+- **1725. Ciclo de vida de modelos:** registrar modelos, proveedores y versiones; evaluar, aprobar, actualizar, comprobar compatibilidad, retirar y revertir de forma controlada. Los adaptadores reducen dependencia del proveedor.
+- **1726. Gestión de proveedores externos:** catalogar capacidades, evaluar seguridad y continuidad, integrar mediante adaptadores, controlar cuotas y presupuestos y mantener ROSLYNDER el control de usuarios, permisos, datos y operaciones.
+- **1727. Privacidad y transferencia de datos a proveedores:** aplicar minimización, anonimización o seudonimización cuando corresponda, clasificación, finalidad y base jurídica; revisar retención, uso para entrenamiento, eliminación, ubicación de procesamiento y auditoría, conforme a la LOPDP de Ecuador. No presumir privacidad por utilizar una API empresarial.
+
+### Seguridad, abuso y control de acciones (1728–1734)
+
+- **1728. Seguridad de integraciones de IA:** custodiar credenciales en un gestor seguro, utilizar autenticación y HTTPS/TLS, validar entradas y salidas, aplicar límites, rotación y revocación; auditar sin registrar secretos. Los proveedores no tendrán acceso directo a la base de datos.
+- **1729. Límites y protección contra abuso:** establecer cuotas por usuario, agente y proveedor; detectar anomalías y proteger herramientas. Diferenciar uso legítimo intensivo, automatización legítima, abuso y ataques. Una suscripción no exime de controles.
+- **1730. Versionado de instrucciones y políticas:** identificar versiones, separar instrucciones generales, específicas y políticas de seguridad; controlar aprobación, pruebas, compatibilidad, historial y rollback. Evitar instrucciones dispersas en el código.
+- **1731. Permisos de herramientas y acciones:** mantener catálogo de herramientas y permisos granulares para consultar, crear, modificar o eliminar; revalidar al ejecutar, exigir confirmación cuando corresponda y permitir límites y revocación. La IA interpreta o propone; Laravel autoriza y ejecuta.
+- **1732. Aprobaciones humanas:** clasificar riesgos, identificar al aprobador, exigir confirmación explícita, controlar caducidad y registrar la decisión. Los agentes no se autoaprueban acciones sensibles; la aprobación no sustituye las validaciones del backend.
+- **1733. Identidad y separación de agentes por usuario:** aislar contexto, memoria, propiedad, sesiones y permisos; cada ejecución debe conservar identidad, contexto, límites y autorización propios, incluso si los agentes son compartidos.
+- **1734. Sesiones y conversaciones:** asignar identificadores únicos, controlar continuidad y expiración, separar por usuario y establecimiento y definir ciclo de vida de creación, pausa, reanudación, cierre y eliminación. El historial no equivale al contexto activo ni a memoria permanente.
+
+### Canales, experiencia y calidad de respuestas (1735–1741)
+
+- **1735. Canales de interacción:** contemplar web, móvil futuro, panel administrativo, API y posibles canales de mensajería, voz y texto; mantener seguridad uniforme y lógica central en AI Core. Los canales son interfaces, no motores independientes.
+- **1736. Experiencia conversacional:** ofrecer lenguaje claro, contexto, transparencia sobre interacción con IA o persona, comunicación de incertidumbre, derivación humana y accesibilidad. Un agente no debe prometer decisiones que correspondan a una persona o vendedor.
+- **1737. Idiomas y localización:** iniciar en español y permitir evolución a otros idiomas; controlar formatos regionales y terminología. Idioma, moneda y país son configuraciones independientes.
+- **1738. Accesibilidad e inclusión:** contemplar lectores de pantalla, voz, lenguaje sencillo, teclado, descripciones alternativas y pruebas en web, móvil y componentes.
+- **1739. Notificaciones generadas por IA:** clasificar notificaciones informativas, preventivas, comerciales y de seguridad; respetar autorización por agente, preferencias, canales, frecuencia, prioridad y trazabilidad. La IA propone; el sistema central valida y distribuye.
+- **1740. Validación y filtrado de respuestas:** comprobar fuentes y vigencia de datos dinámicos, seguridad, coherencia con políticas, incertidumbre y abstención; filtrar datos sensibles e instrucciones peligrosas. No toda respuesta generada debe mostrarse.
+- **1741. Conflictos entre agentes:** resolver contradicciones según autoridad del dominio y fuentes oficiales; reconsultar, escalar y registrar. No se decide por votación: prevalecen las fuentes y reglas oficiales; prevenir escrituras concurrentes.
+
+### Seguridad del conocimiento recuperado (1742)
+
+- **1742. Seguridad del conocimiento y documentos recuperados:** validar formato, origen y contenido; clasificar confianza; detectar instrucciones maliciosas; aislar por usuario; aplicar permisos antes de recuperar; retirar documentos vencidos, comprometidos o sustituidos; mantener auditoría y alertas. Un documento válido para describir un producto no necesariamente es autoridad de políticas.
+
+### Criterios transversales y pendientes
+
+Los puntos 1710–1742 son requisitos aprobados conceptualmente, no funcionalidades implementadas ni compromiso automático de MVP. Permanecen pendientes los límites, tiempos, formatos, responsables, proveedores, modelos, políticas de retención, umbrales, métricas, permisos concretos, procedimientos de aprobación y protocolos de prueba. La arquitectura inicial mantiene AI Core como módulos de un monolito Laravel; no se adoptan microservicios prematuramente.
+
+**Fuente:** conversación y aprobaciones explícitas del usuario, 2026-12-26.
