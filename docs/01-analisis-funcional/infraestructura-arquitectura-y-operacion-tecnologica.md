@@ -276,3 +276,13 @@ Los siguientes requisitos fueron aprobados conceptualmente por el usuario. No re
 Se mantienen pendientes proveedores, herramientas, presupuestos, umbrales, responsables, periodicidades, objetivos RPO/RTO, capacidad, retención y procedimientos. Los requisitos no obligan a adoptar microservicios ni a contratar infraestructura sobredimensionada desde el inicio.
 
 **Fuente:** conversación y aprobaciones explícitas del usuario, 2026-12-26.
+
+
+## Consolidación de seguridad física — punto 1795 (2026-12-26)
+
+- **1795. Gestión de la seguridad física y de los centros de datos:** evaluar la seguridad física y la continuidad de los proveedores de infraestructura, incluyendo control de acceso, protección frente a robo o pérdida de equipos, incendios, inundaciones y otros desastres, redundancia eléctrica, refrigeración, protección de almacenamiento y respaldos, inventario de activos y destrucción segura de dispositivos. Considerar ubicaciones alternativas y evidencias de continuidad del proveedor.
+- ROSLYNDER no necesita operar centros de datos propios: puede contratar proveedores externos evaluados. La selección del proveedor y la protección de los datos y servicios siguen siendo responsabilidades de ROSLYNDER.
+- Permanecen pendientes la selección de proveedores y regiones, costos, controles contractuales, periodicidad de evaluación, evidencias exigidas y objetivos concretos de continuidad.
+
+**Estado:** aprobado conceptualmente por el usuario; no implica contratación ni implementación.  
+**Fuente:** conversación de análisis funcional ROSLYNDER y aprobación explícita del usuario, 2026-12-26.
