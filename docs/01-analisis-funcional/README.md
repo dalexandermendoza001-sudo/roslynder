@@ -300,3 +300,16 @@ Se ampliaron los documentos temáticos existentes con los puntos 1764–1800, ap
 Los puntos 1764–1800 son requisitos y decisiones aprobados conceptualmente, no funcionalidades implementadas, certificación ni compromiso automático de MVP. Permanecen pendientes herramientas, proveedores, costos, responsables, umbrales, periodicidades, retención, procedimientos, métricas y validaciones legales no definidos. La IA asiste, pero no sustituye las autorizaciones humanas ni puede declarar por sí sola cumplimiento o aceptación de riesgos críticos.
 
 **Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-26. GitHub es la fuente principal; Notion conserva la copia de consulta y memoria compartida.
+
+
+## Consolidación funcional empresarial y comercial — puntos 1940–1959 (2026-12-27)
+
+Se incorporan los 20 puntos aprobados conceptualmente por el usuario, distribuidos en documentos temáticos existentes:
+
+- **1940–1946:** [Gobernanza, auditoría, riesgos y continuidad](./gobernanza-auditoria-riesgos-y-continuidad.md). Planificación estratégica, misión/visión/valores, cultura organizacional, ética, responsabilidad social, reputación e imagen, y comunicación corporativa.
+- **1947–1949 y 1957–1959:** [Visibilidad, publicidad, compradores y confianza](./visibilidad-publicidad-compradores-y-confianza.md). Marketing y posicionamiento, investigación y validación de mercado, experiencia y satisfacción, fidelización/retención y CRM.
+- **1950–1956:** [SaaS, suscripciones, costos, integraciones y proveedores externos](./saas-suscripciones-integraciones-y-proveedores.md). Lanzamiento y ciclo de vida de servicios, innovación y modelos de negocio, alianzas, expansión territorial, internacionalización y competitividad.
+
+Los puntos son requisitos funcionales aprobados conceptualmente; no prueban implementación ni compromiso automático de MVP. Permanecen pendientes los objetivos institucionales definitivos, métricas, presupuestos, responsables, campañas, pilotos, condiciones comerciales, aliados, países, requisitos jurídicos y mecanismos técnicos no definidos. GitHub es la fuente documental principal; Notion conserva la copia de consulta y memoria compartida.
+
+**Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-27.
