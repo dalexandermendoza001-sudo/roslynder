@@ -250,3 +250,19 @@ Se amplió la documentación con los puntos 1634–1661, todos aprobados concept
 - **1659–1661:** [Visibilidad, publicidad, compradores y confianza](./visibilidad-publicidad-compradores-y-confianza.md). Recomendaciones personalizadas, transparencia y control de recomendaciones y personalización de la experiencia comercial.
 
 Los puntos son requisitos funcionales conceptuales, no funcionalidades implementadas ni compromiso automático de MVP. Se mantienen pendientes proveedores, costos, umbrales, políticas de conservación, reglas de personalización, métricas y detalles técnicos no definidos. El contenido offline no confirma operaciones comerciales: las transacciones deben validarse en el servidor. GitHub es la fuente principal; Notion conserva la copia de consulta y memoria compartida. Fuente: conversación y aprobaciones explícitas del usuario, 2026-12-26.
+
+
+## Consolidación funcional — puntos 1662–1709 (2026-12-26)
+
+Se actualizaron los documentos temáticos existentes con los puntos aprobados conceptualmente por el usuario:
+
+- **1662–1676:** [Visibilidad, publicidad, compradores y confianza](./visibilidad-publicidad-compradores-y-confianza.md). Preferencias y accesibilidad del comprador; experiencia de visitante y usuario registrado; transición y protección del visitante; reputación, conflictos y fraude; transparencia, verificación e indicadores de confianza de vendedores; políticas comerciales y su historial de versiones.
+- **1677–1700:** [Soporte, atención y asistentes de inteligencia artificial](./soporte-atencion-y-asistentes-ia.md). Mensajería y conversaciones; soporte y clasificación/escalamiento; base de conocimientos y control de vigencia; asistente virtual, RAG, permisos, calidad, costos, continuidad, privacidad, supervisión, pruebas y lanzamiento progresivo.
+- **1701–1709:** [Soporte, atención y asistentes de inteligencia artificial](./soporte-atencion-y-asistentes-ia.md). Arquitectura reutilizable ROSLYNDER AI Core; administración y enrutamiento de modelos; clasificación de solicitudes; herramientas y privilegios mínimos; interoperabilidad; contratos; versionado y compatibilidad de APIs; trazabilidad con identificadores de correlación.
+- Se registra además la aprobación de un laboratorio aislado de pruebas adversariales antes del lanzamiento, con datos ficticios o anonimizados y sin acceso a operaciones reales.
+
+**Criterios técnicos aclarados:** JSON como formato habitual de datos para APIs; HTTP/HTTPS como protocolo; Fetch API como opción inicial desde React (Axios como alternativa). AJAX sigue siendo una técnica vigente de comunicación asíncrona, no un formato de datos. La comunicación interna Laravel utilizará servicios/interfaces y eventos según necesidad, no AJAX.
+
+Los puntos son requisitos y decisiones conceptuales, no funcionalidades implementadas ni compromiso automático de MVP. Los proveedores, modelos, contratos detallados, permisos, parámetros, herramientas, métricas, protocolos y criterios de prueba permanecen pendientes. GitHub es la fuente principal; Notion conserva la copia de consulta y memoria compartida.
+
+**Fuente:** conversación y aprobaciones explícitas del usuario, 2026-12-26.
