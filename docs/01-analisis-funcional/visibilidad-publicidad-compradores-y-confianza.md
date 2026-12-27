@@ -236,3 +236,30 @@ Se incorporan los siguientes requisitos, aprobados conceptualmente por el usuari
 ### Límites y pendientes
 
 Segmentos, campañas, presupuesto, fuentes de investigación, métricas, muestras piloto, incentivos, reglas de segmentación, campos CRM, permisos, retención y herramientas quedan pendientes de definición. La investigación no garantiza demanda; una prueba piloto no garantiza éxito general; satisfacción, fidelización y CRM deben respetar privacidad, derechos de consumidores y políticas comerciales. Estos puntos complementan los requisitos existentes de publicidad, preferencias, reputación, soporte, atención y confianza.
+
+
+## Consolidación comercial, adquisición y protección de compradores — puntos 1960–1969 y 1978–1979 (2026-12-27)
+
+**Fase:** análisis funcional. **Estado:** aprobados conceptualmente por el usuario; no implican implementación ni inclusión automática en el MVP. **Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-27.
+
+### Segmentación, propuesta de valor y adquisición (1960–1969)
+
+- **1960. Gestión de segmentación y clasificación de clientes.** Clasificar compradores y vendedores según necesidades, actividad, comportamiento y relación con ROSLYNDER. Permitir que una misma cuenta pertenezca a más de un segmento y actúe como comprador y vendedor. Definir criterios transparentes, revisables y respetuosos de la privacidad; no inferir atributos sensibles ni convertir segmentos en permisos.
+- **1961. Gestión de perfiles y necesidades comerciales.** Identificar perfiles de compradores y vendedores, sus objetivos, necesidades, barreras y expectativas. Diferenciar necesidades por actividad y etapa del ciclo de vida; basar decisiones en información pertinente y distinguir datos observados de hipótesis.
+- **1962. Gestión de propuestas de valor para compradores y vendedores.** Definir beneficios concretos que ROSLYNDER ofrece a cada grupo, vinculándolos con funcionalidades, confianza, visibilidad, facilidad de uso y oportunidades comerciales. Evitar promesas no demostradas y validar las propuestas con evidencia.
+- **1963. Gestión de canales de adquisición de clientes.** Evaluar canales orgánicos, referidos, alianzas, contenido, campañas y publicidad para atraer compradores y vendedores. Registrar procedencia, costos, resultados y consentimiento cuando corresponda; respetar preferencias y normativa aplicable.
+- **1964. Gestión de conversión de visitantes en usuarios.** Facilitar que visitantes comprendan la propuesta de ROSLYNDER y puedan registrarse sin obstáculos innecesarios. Medir el recorrido y los abandonos, explicar el uso de datos y no exigir registro para funciones públicas que no lo necesiten.
+- **1965. Gestión de activación y primeros pasos del usuario.** Guiar a nuevos usuarios para completar acciones iniciales útiles según su perfil, como explorar productos o preparar su actividad comercial. Ofrecer ayuda contextual, accesibilidad y progreso comprensible sin forzar acciones ni conceder permisos por completar tutoriales.
+- **1966. Gestión de embudos de conversión comercial.** Medir etapas desde conocimiento y visita hasta registro, activación y actividad comercial. Definir eventos y métricas consistentes, analizar pérdidas por etapa y distinguir conversiones observadas de estimaciones; minimizar datos recopilados.
+- **1967. Gestión de abandono y recuperación de usuarios.** Identificar inactividad o abandono mediante criterios definidos y proporcionales. Analizar causas, ofrecer recuperación útil y comunicaciones permitidas, respetar bajas y preferencias y evitar mensajes insistentes o el uso de datos sin base válida.
+- **1968. Gestión de campañas comerciales y promocionales.** Planificar campañas con objetivo, público, vigencia, presupuesto, canal, condiciones, responsable e indicadores. Revisar contenido y cumplimiento antes de publicar, controlar cambios y medir resultados sin prácticas engañosas.
+- **1969. Gestión de promociones, descuentos y beneficios comerciales.** Administrar promociones con reglas claras de elegibilidad, vigencia, alcance, acumulación, límites y responsable del costo. Mostrar condiciones antes de la compra, evitar descuentos ficticios, prevenir abuso y conservar el registro de la promoción aplicada a cada operación.
+
+### Protección al consumidor y transparencia comercial (1978–1979)
+
+- **1978. Gestión de protección al consumidor y derechos comerciales.** Facilitar información clara y verificable sobre productos, precios, cargos, vendedores, condiciones de compra, garantías, devoluciones y reclamaciones. Diferenciar responsabilidades de ROSLYNDER y del vendedor, proteger datos y revisar los requisitos legales aplicables en Ecuador. La documentación funcional no equivale a certificación de cumplimiento legal.
+- **1979. Gestión de transparencia en las operaciones comerciales.** Mostrar precios, cargos y condiciones antes de confirmar operaciones; informar a vendedores las deducciones aplicables; conservar las condiciones vigentes al momento de cada compra; permitir consultar historial de pedidos y movimientos; comunicar ajustes y registrar decisiones administrativas. Evitar cambios retroactivos injustificados y restringir información confidencial según permisos.
+
+### Límites, relaciones y pendientes
+
+Estos puntos complementan marketing, publicidad, preferencias, reputación, experiencia, CRM, soporte y confianza ya documentados. Permanecen pendientes segmentos definitivos, criterios de clasificación, canales, presupuestos, campañas, incentivos, métricas, eventos, plazos, condiciones promocionales y validaciones legales. No se aprueban campañas, descuentos, presupuestos ni políticas comerciales concretas por el solo hecho de documentar estos requisitos.
