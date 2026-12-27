@@ -402,3 +402,25 @@ Los siguientes requisitos fueron aprobados conceptualmente por el usuario durant
 Los puntos 1710–1742 son requisitos aprobados conceptualmente, no funcionalidades implementadas ni compromiso automático de MVP. Permanecen pendientes los límites, tiempos, formatos, responsables, proveedores, modelos, políticas de retención, umbrales, métricas, permisos concretos, procedimientos de aprobación y protocolos de prueba. La arquitectura inicial mantiene AI Core como módulos de un monolito Laravel; no se adoptan microservicios prematuramente.
 
 **Fuente:** conversación y aprobaciones explícitas del usuario, 2026-12-26.
+
+
+## Consolidación funcional — protocolos, calidad y continuidad de atención (puntos 2028–2039, 2026-12-27)
+
+Se incorporan doce puntos aprobados conceptualmente por el usuario:
+
+- **2028. Protocolos de atención al cliente:** procedimientos por tipo de solicitud, pasos, tiempos objetivo, derivación, escalamiento, excepciones y revisión.
+- **2029. Niveles de servicio al cliente:** niveles por categoría, tiempos objetivo de primera respuesta y resolución, prioridades, horarios, medición y gestión de retrasos. Los tiempos y compromisos concretos siguen pendientes.
+- **2030. Medición de la calidad de atención:** criterios de claridad, precisión, utilidad, oportunidad y satisfacción; revisión de muestras, reclamaciones y acciones correctivas.
+- **2031. Capacitación del personal de atención:** competencias, conocimiento de ROSLYNDER, protocolos, resolución de conflictos, protección de datos, evaluación y actualización formativa.
+- **2032. Evaluación del desempeño del personal de atención:** calidad, precisión, cumplimiento de protocolos y satisfacción; no evaluar únicamente velocidad o cantidad de casos.
+- **2033. Retroalimentación del personal de atención:** canales internos, registro de problemas y propuestas, análisis, seguimiento y comunicación de decisiones; promover reportes de buena fe sin represalias.
+- **2034. Prevención del agotamiento del personal de atención:** detectar sobrecarga, equilibrar casos, prever descansos y sustituciones, ofrecer apoyo y ajustar recursos.
+- **2035. Planificación de la capacidad de atención:** estimar demanda, horarios y temporadas pico; planificar personal, recursos, automatización, respaldo y costos.
+- **2036. Automatización de la atención:** automatizar tareas repetitivas y seguimiento, con límites, trazabilidad, evaluación y transferencia humana en casos complejos.
+- **2037. Atención mediante inteligencia artificial:** delimitar consultas permitidas, usar fuentes autorizadas, reconocer incertidumbre, evitar invenciones, proteger datos y permisos, y derivar a personas. La IA no aprueba reembolsos ni decisiones sensibles por sí sola.
+- **2038. Atención multicanal:** definir canales oficiales, mantener continuidad y contexto autorizado, evitar duplicados, registrar origen y transferencias, proteger datos y medir resultados por canal.
+- **2039. Continuidad de la atención al cliente:** mantener registros y compromisos, sustituir responsables, retomar solicitudes tras interrupciones y conservar trazabilidad y procedimientos de contingencia.
+
+**Estado y límites:** requisitos aprobados conceptualmente en análisis funcional; no implican implementación ni inclusión automática en el MVP. Los tiempos de servicio, horarios, canales, dotación, métricas, umbrales, protocolos, proveedores, herramientas, permisos y criterios de derivación permanecen pendientes. La aprobación de automatización e IA no autoriza contratación de proveedores ni ejecución autónoma de operaciones sensibles.
+
+**Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-27. GitHub es la fuente documental principal; Notion conserva la copia de consulta y memoria compartida.
