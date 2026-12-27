@@ -339,3 +339,18 @@ Los siguientes puntos fueron aprobados conceptualmente por el usuario. Son requi
 - Git no sustituye los respaldos de la base de datos ni del almacenamiento de archivos. Los datos de usuarios y las operaciones comerciales se mantienen en los sistemas de producción y sus respaldos protegidos, no en el repositorio.
 
 **Fuente:** conversación y aprobaciones explícitas del usuario, 2026-12-26.
+
+
+## Consolidación de gobierno de seguridad — puntos 1797, 1798 y 1800 (2026-12-26)
+
+Los siguientes requisitos fueron aprobados conceptualmente por el usuario. No constituyen procesos implementados ni una declaración de cumplimiento legal.
+
+- **1797. Gestión de riesgos de seguridad y priorización de inversiones:** mantener un registro central de riesgos que evalúe probabilidad, impacto, exposición, criticidad, costo de tratamiento y riesgo residual. Clasificar riesgos como críticos, altos, medios o bajos; planificar inversiones por etapas y según el riesgo real. La IA podrá ayudar a identificar y evaluar, pero la aceptación de riesgos críticos requiere autorización humana y registro de la decisión. Permanecen pendientes metodología cuantitativa, apetito/tolerancia, responsables, presupuestos y periodicidad.
+- **1798. Gestión de políticas y procedimientos de seguridad:** mantener un marco documental con políticas generales, procedimientos operativos, responsabilidades, versionado, historial de cambios, revisiones periódicas y gestión de excepciones. Las excepciones deben justificarse, autorizarse, tener alcance y vencimiento y quedar registradas. Las políticas establecen qué debe cumplirse; las configuraciones y controles técnicos aplican y verifican su cumplimiento.
+- **1800. Gestión de cumplimiento y evidencias de seguridad:** mantener evidencias verificables de controles de acceso, protección de infraestructura, respaldos y restauraciones, seguridad de código, incidentes, formación, cumplimiento y auditorías. Cada evidencia tendrá origen, fecha, responsable y alcance; se protegerá contra alteración no autorizada, se minimizará la información sensible y se conservará solo durante el periodo necesario. Distinguir controles documentados, implementados, probados y verificados. La IA puede recopilar y organizar evidencias, pero no declarar por sí sola cumplimiento legal ni aprobación de auditoría.
+
+### Pendientes transversales
+
+Quedan por definir escalas y criterios cuantitativos, responsables nominales, calendario de revisión, formatos de evidencia, retención, herramientas y procedimientos. El cumplimiento legal deberá validarse con asesoría competente conforme a la normativa aplicable en Ecuador, incluida la LOPDP.
+
+**Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-26.
