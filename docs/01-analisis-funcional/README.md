@@ -385,3 +385,15 @@ Se amplía [Soporte, atención y asistentes de inteligencia artificial](./soport
 Los puntos son requisitos funcionales aprobados conceptualmente; no implican implementación ni inclusión automática en el MVP. Canales, permisos, retención, responsables, protocolos, métricas y mecanismos concretos permanecen pendientes. El punto **2052** (indicadores de comunicación con clientes) continúa fuera de esta consolidación porque aún no consta su aprobación explícita.
 
 **Fuente:** conversación y aprobaciones explícitas del usuario, 2026-12-29. GitHub es la fuente principal; Notion conserva la copia de consulta.
+
+
+## Consolidación funcional — atención, participación y confianza de clientes (puntos 2052–2089, 2026-12-29)
+
+Se incorporan 38 requisitos aprobados conceptualmente por el usuario en documentos temáticos existentes:
+
+- **2052–2062:** [Soporte, atención y asistentes de inteligencia artificial](./soporte-atencion-y-asistentes-ia.md). Indicadores e informes de comunicación; clasificación y asignación; tiempos y niveles de servicio; incidencias y escalación; cierre y reapertura; satisfacción posterior a la atención.
+- **2063–2089:** [Visibilidad, publicidad, compradores y confianza](./visibilidad-publicidad-compradores-y-confianza.md). Sistema de participación y retroalimentación; espacio personal, estados y comunicación de aportes; votaciones, consultas y comunidad; reputación comercial, respuestas y denuncias de valoraciones; moderación, apelaciones, sanciones y prevención de abusos; transparencia, beneficios, estadísticas, segmentación, canales, autenticidad, protección y confidencialidad; derechos sobre contribuciones; pruebas, programas, reconocimiento y evaluación de clientes colaboradores.
+
+El bloque completa el tramo aprobado **2040–2089** (50 puntos). Los requisitos son conceptuales: no representan funcionalidades implementadas ni compromiso automático de MVP. Permanecen pendientes parámetros, responsables, canales, métricas, políticas, herramientas, procedimientos y validaciones legales/operativas no definidos. Se mantiene la separación entre reputación comercial de compradores/vendedores, satisfacción con la atención de ROSLYNDER y reconocimiento de colaboradores.
+
+**Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-29. GitHub es la fuente documental principal; Notion conserva la copia de consulta y memoria compartida.
