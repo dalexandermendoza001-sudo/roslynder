@@ -422,3 +422,19 @@ Se incorporan diez requisitos aprobados conceptualmente en [Visibilidad, publici
 El tramo de gestión de evidencias de participación queda documentado hasta el punto **2160**. Los requisitos son conceptuales y no implican implementación ni inclusión automática en el MVP. Permanecen pendientes los plazos, excepciones, permisos, responsables, técnicas, procedimientos y mecanismos de validación no definidos.
 
 **Fuente:** conversación y aprobaciones explícitas del usuario, 2026-12-29. GitHub es la fuente documental principal; Notion conserva la copia de consulta.
+
+
+## Consolidación funcional — disponibilidad, recuperación y gestión del historial de archivos de participación (puntos 2161–2170, 2026-12-29)
+
+Se incorporan diez requisitos aprobados conceptualmente en [Visibilidad, publicidad, compradores y confianza](./visibilidad-publicidad-compradores-y-confianza.md), dentro de la subárea de gestión de evidencias de participación:
+
+- **2161–2162:** disponibilidad y recuperación del historial de archivos de participación.
+- **2163–2164:** interoperabilidad y sincronización del historial entre componentes autorizados.
+- **2165–2167:** trazabilidad de operaciones, evidencia documental y verificación del historial.
+- **2168–2170:** clasificación, consulta y notificaciones sobre eventos del historial.
+
+El tramo aprobado de gestión del historial de archivos de participación queda documentado hasta el punto **2170**. Se distinguen los alcances de disponibilidad y recuperación; intercambio y sincronización; trazabilidad, evidencia y verificación; así como clasificación, consulta y notificaciones.
+
+**Estado y límites:** requisitos funcionales aprobados conceptualmente; no implican implementación ni inclusión automática en el MVP. Permanecen pendientes parámetros de disponibilidad y recuperación, respaldos, interfaces, protocolos, frecuencias, permisos, retención, criterios de verificación, filtros, canales, responsables y mecanismos técnicos no definidos.
+
+**Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-29. GitHub es la fuente principal; Notion conserva la copia de consulta.
