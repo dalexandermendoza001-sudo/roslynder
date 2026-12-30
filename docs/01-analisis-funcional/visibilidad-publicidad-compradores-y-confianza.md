@@ -485,3 +485,22 @@ Se incorporan ocho requisitos aprobados conceptualmente por el usuario en el ár
 **Relaciones y límites:** estos requisitos complementan la carga, almacenamiento, transferencia, sincronización, seguridad y disponibilidad de evidencias (2121–2132), así como los controles transversales de seguridad, privacidad, respaldos y continuidad. Los mecanismos de análisis, formatos, umbrales, tiempos de retención, herramientas y procedimientos específicos permanecen pendientes. La aprobación conceptual no implica implementación ni inclusión automática en el MVP.
 
 **Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-29.
+
+## Consolidación funcional — revisión, liberación y trazabilidad de archivos de participación (puntos 2141–2150, 2026-12-29)
+
+Se incorporan diez requisitos aprobados conceptualmente por el usuario en el área de participación de clientes, subárea de gestión de evidencias de participación:
+
+- **2141. Gestión de la revisión de archivos en cuarentena.** Revisar los archivos aislados, registrar el motivo, el resultado, la decisión de liberarlos, mantenerlos bloqueados o eliminarlos, y conservar la trazabilidad y responsables.
+- **2142. Gestión de la liberación segura de archivos en cuarentena.** Liberar únicamente archivos que hayan superado los controles de seguridad; registrar autorización, responsable, fecha y evidencias de revisión.
+- **2143. Gestión de la notificación sobre archivos en cuarentena.** Informar al usuario del aislamiento, su motivo general, el estado de revisión y la resolución, conservando registro de las notificaciones.
+- **2144. Gestión de la notificación ante archivos rechazados.** Comunicar el rechazo definitivo, su motivo general y la posibilidad de presentar una nueva versión; impedir el uso del archivo rechazado y registrar la notificación.
+- **2145. Gestión de solicitudes de revisión de archivos rechazados.** Permitir solicitar una revisión, vincularla con la decisión original, registrar motivos, evaluación, responsables y resolución, y notificar el resultado.
+- **2146. Gestión de archivos sustituidos después de un rechazo.** Permitir presentar una nueva versión vinculada al archivo rechazado, someterla a controles, mantener separado el historial y evitar la reactivación automática del archivo anterior.
+- **2147. Gestión de la trazabilidad entre archivos originales y sustituidos.** Mantener relaciones verificables entre originales y versiones posteriores, registrando sustituciones, responsables, fechas y decisiones asociadas.
+- **2148. Gestión del estado de vigencia de los archivos de participación.** Identificar estados como vigente, pendiente de revisión, en cuarentena, rechazado o sustituido; controlar transiciones y restringir el uso según estado y permisos.
+- **2149. Gestión de la consulta del historial de archivos de participación.** Permitir consultar versiones, estados, revisiones, responsables y actuaciones, diferenciando archivos vigentes e históricos y respetando permisos.
+- **2150. Gestión de la exportación del historial de archivos de participación.** Permitir exportaciones autorizadas de registros, versiones, estados y revisiones, protegiendo la información y registrando quién exportó, cuándo y qué incluyó.
+
+**Relaciones y límites:** estos requisitos amplían la gestión de cuarentena y seguridad (2139–2140), así como las versiones, actualización, eliminación, acceso, auditoría y trazabilidad de evidencias (2121–2138). Permanecen pendientes los criterios técnicos de análisis y liberación, responsables, plazos, canales de notificación, formatos, permisos, conservación y mecanismos de revisión. Son requisitos aprobados conceptualmente; no implican implementación ni inclusión automática en el MVP.
+
+**Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-29. GitHub es la fuente documental principal; Notion conserva la copia de consulta.
