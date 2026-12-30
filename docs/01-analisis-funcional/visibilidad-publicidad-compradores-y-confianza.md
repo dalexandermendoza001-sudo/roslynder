@@ -370,36 +370,6 @@ Se incorporan ocho puntos aprobados conceptualmente por el usuario:
 **Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-27. GitHub es la fuente documental principal; Notion conserva la copia de consulta y memoria compartida.
 
 
-## Consolidación funcional — participación de clientes y gestión de evidencias (puntos 2121–2140, 2026-12-29)
-
-Se incorporan los siguientes veinte requisitos aprobados conceptualmente por el usuario en el área de participación de clientes, subárea de gestión de evidencias de participación:
-
-- **2121. Gestión del almacenamiento de evidencias de participación.** Organizar el almacenamiento de evidencias y su asociación con los registros de participación correspondientes.
-- **2122. Gestión de la carga de evidencias.** Permitir adjuntar evidencias mediante procesos controlados, validando formato, tamaño y permisos.
-- **2123. Gestión de la descarga de evidencias.** Permitir descargas únicamente a usuarios autorizados y registrar las operaciones pertinentes.
-- **2124. Gestión de la visualización de evidencias.** Facilitar la consulta de archivos compatibles sin exponerlos a usuarios no autorizados.
-- **2125. Gestión de las versiones de evidencias.** Conservar la relación entre versiones y permitir identificar cuál es la vigente, sin perder el historial necesario.
-- **2126. Gestión de la eliminación de evidencias.** Controlar la eliminación según permisos, conservación aplicable, obligaciones y trazabilidad.
-- **2127. Gestión de la actualización de evidencias.** Permitir actualizar archivos conservando la relación con el registro y el historial de cambios.
-- **2128. Gestión de la integridad de los archivos de participación.** Verificar que los archivos no hayan sido alterados o dañados de forma no autorizada.
-- **2129. Gestión de la seguridad de los archivos de participación.** Proteger archivos y metadatos mediante permisos, controles de acceso y medidas de seguridad.
-- **2130. Gestión de la disponibilidad de los archivos de participación.** Mantener los archivos accesibles durante su período de conservación; prever respaldos, recuperación, supervisión, detección de daños e información sobre interrupciones.
-- **2131. Gestión de la transferencia de archivos de participación.** Controlar el envío y recepción entre usuarios, módulos y servicios autorizados; verificar integridad, gestionar fallos y reintentos y registrar origen, destino y resultado.
-- **2132. Gestión de la sincronización de archivos de participación.** Mantener coherentes las copias autorizadas, detectar cambios, evitar duplicados, resolver conflictos de versiones y registrar resultados.
-- **2133. Gestión del acceso compartido a archivos de participación.** Permitir compartir evidencias con usuarios autorizados mediante permisos diferenciados, vigencia, revocación y registro de accesos.
-- **2134. Gestión de la caducidad de archivos de participación.** Controlar la vigencia según los períodos de conservación; alertar antes de la caducidad y bloquear eliminaciones cuando existan reclamaciones, auditorías u otras retenciones aplicables.
-- **2135. Gestión de la recuperación de archivos de participación.** Restaurar archivos perdidos o inaccesibles desde copias válidas, verificar su integridad y registrar solicitud, autorización, motivo y resultado.
-- **2136. Gestión de la migración de archivos de participación.** Trasladar evidencias entre sistemas o proveedores conservando integridad, metadatos, permisos y vínculos con los registros de participación.
-- **2137. Gestión de la compresión de archivos de participación.** Optimizar almacenamiento y transferencia sin alterar indebidamente los originales; verificar integridad y registrar las operaciones.
-- **2138. Gestión de la conversión de formatos de archivos de participación.** Generar formatos compatibles para consulta, conservando el original y registrando formato de origen y resultado.
-- **2139. Gestión de la detección de archivos maliciosos.** Analizar archivos recibidos, identificar amenazas, impedir el uso de archivos peligrosos, registrar resultados y permitir revisión controlada de falsos positivos.
-- **2140. Gestión de la cuarentena de archivos sospechosos.** Aislar archivos potencialmente peligrosos, restringir su acceso, analizarlos y registrar su liberación, conservación o eliminación.
-
-**Relaciones y límites:** estos requisitos complementan los controles transversales de seguridad, privacidad, almacenamiento, respaldos y continuidad ya documentados en los archivos correspondientes. No sustituyen esas reglas generales ni determinan por sí solos proveedores, herramientas, límites de tamaño, plazos de conservación, algoritmos, niveles de servicio o procedimientos técnicos concretos. Esos parámetros permanecen pendientes de definición y validación. La aprobación conceptual no implica implementación ni inclusión automática en el MVP.
-
-**Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-29.
-
-
 ## Consolidación funcional — participación, comunidad y confianza entre clientes (puntos 2063–2089, 2026-12-29)
 
 Se incorporan los siguientes veintisiete requisitos, aprobados conceptualmente por el usuario:
@@ -435,3 +405,65 @@ Se incorporan los siguientes veintisiete requisitos, aprobados conceptualmente p
 **Relaciones y límites:** este bloque desarrolla la voz y experiencia del cliente, CRM, confianza comercial y los programas de colaboración. La reputación comercial, la satisfacción con la atención de ROSLYNDER y el reconocimiento de colaboradores son conceptos distintos y no deben mezclarse. Criterios de votación, moderación, apelación, sanciones, anonimato, beneficios, licencias de uso, programas, métricas y plazos permanecen pendientes de definición. Son requisitos aprobados conceptualmente; no implican implementación ni inclusión automática en el MVP.
 
 **Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-29. GitHub es la fuente documental principal; Notion conserva la copia de consulta y memoria compartida.
+
+
+## Consolidación funcional — colaboración, gobierno e historial de participación (puntos 2090–2120, 2026-12-29)
+
+Se incorporan los 31 requisitos aprobados conceptualmente por el usuario en el área de participación de clientes. Se conserva el siguiente alcance por título, sin completar por inferencia detalles que no estén disponibles en el registro de decisiones:
+
+- **2090. Gestión de los niveles de colaboración de clientes.** Clasificación de niveles de colaboración.
+- **2091. Gestión de incentivos para clientes colaboradores.** Reconocimiento e incentivos por contribuciones.
+- **2092. Gestión del seguimiento de programas de colaboración.** Seguimiento de actividades y compromisos.
+- **2093. Gestión de resultados de colaboración.** Registro y evaluación de resultados.
+- **2094. Gestión de la comunicación de resultados a colaboradores.** Comunicación de resultados a participantes.
+- **2095. Gestión de la participación en decisiones de mejora.** Participación de clientes en decisiones de mejora.
+- **2096. Gestión de la representación de clientes en procesos participativos.** Representación de participantes.
+- **2097. Gestión de conflictos de intereses en procesos participativos.** Identificación y tratamiento de conflictos.
+- **2098. Gestión de la inclusión en procesos participativos.** Inclusión de distintos grupos de clientes.
+- **2099. Gestión de la accesibilidad de los mecanismos de participación.** Accesibilidad de los canales y mecanismos.
+- **2100. Gestión de la evaluación integral de la participación.** Evaluación del funcionamiento de la participación.
+- **2101. Gestión del ciclo de vida de la participación.** Control de las etapas de participación.
+- **2102. Gestión del registro de participación.** Registro de las actividades participativas.
+- **2103. Gestión de la consulta del historial de participación.** Consulta del historial por usuarios autorizados.
+- **2104. Gestión de la exportación del historial de participación.** Exportación controlada del historial.
+- **2105. Gestión de la rectificación del historial de participación.** Corrección de datos inexactos.
+- **2106. Gestión de la conservación del historial de participación.** Conservación según finalidad y plazos aplicables.
+- **2107. Gestión de la eliminación de registros de participación.** Eliminación conforme a permisos y obligaciones.
+- **2108. Gestión de la anonimización de registros de participación.** Anonimización cuando proceda.
+- **2109. Gestión de la seudonimización de registros de participación.** Seudonimización y protección de identificadores.
+- **2110. Gestión del acceso al historial de participación.** Control de acceso al historial.
+- **2111. Gestión de la auditoría del historial de participación.** Auditoría de consultas y operaciones relevantes.
+- **2112. Gestión de la seguridad del historial de participación.** Protección frente a accesos o alteraciones no autorizados.
+- **2113. Gestión de la integridad de los registros de participación.** Integridad y consistencia de los registros.
+- **2114. Gestión de la disponibilidad del historial de participación.** Disponibilidad durante el período aplicable.
+- **2115. Gestión de la interoperabilidad de los registros de participación.** Intercambio controlado entre componentes autorizados.
+- **2116. Gestión de la sincronización de los registros de participación.** Coherencia entre registros autorizados.
+- **2117. Gestión de la trazabilidad de los registros de participación.** Seguimiento de origen y cambios.
+- **2118. Gestión de la evidencia documental de participación.** Conservación de evidencias documentales.
+- **2119. Gestión de la verificación de evidencias de participación.** Comprobación de evidencias.
+- **2120. Gestión de la clasificación de evidencias de participación.** Clasificación y organización de evidencias.
+
+**Estado y límites:** los 31 puntos están aprobados conceptualmente. Este registro conserva los títulos y el alcance resumido recuperable; no se inventan criterios, parámetros ni procedimientos no confirmados. No implica implementación ni inclusión automática en el MVP. Los requisitos de privacidad, acceso, conservación, seguridad y auditoría se relacionan con las políticas transversales de ROSLYNDER.
+
+**Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-29. GitHub es la fuente principal; Notion conserva la copia de consulta.
+
+## Consolidación funcional — gestión de evidencias de participación (puntos 2121–2132, 2026-12-29)
+
+Se incorporan doce requisitos aprobados conceptualmente por el usuario en el área de participación de clientes, subárea de gestión de evidencias de participación:
+
+- **2121. Gestión del almacenamiento de evidencias de participación.** Organizar el almacenamiento de evidencias y su asociación con los registros de participación correspondientes.
+- **2122. Gestión de la carga de evidencias.** Permitir adjuntar evidencias mediante procesos controlados, validando formato, tamaño y permisos.
+- **2123. Gestión de la descarga de evidencias.** Permitir descargas únicamente a usuarios autorizados y registrar las operaciones pertinentes.
+- **2124. Gestión de la visualización de evidencias.** Facilitar la consulta de archivos compatibles sin exponerlos a usuarios no autorizados.
+- **2125. Gestión de las versiones de evidencias.** Conservar la relación entre versiones y permitir identificar cuál es la vigente, sin perder el historial necesario.
+- **2126. Gestión de la eliminación de evidencias.** Controlar la eliminación según permisos, conservación aplicable, obligaciones y trazabilidad.
+- **2127. Gestión de la actualización de evidencias.** Permitir actualizar archivos conservando la relación con el registro y el historial de cambios.
+- **2128. Gestión de la integridad de los archivos de participación.** Verificar que los archivos no hayan sido alterados o dañados de forma no autorizada.
+- **2129. Gestión de la seguridad de los archivos de participación.** Proteger archivos y metadatos mediante permisos, controles de acceso y medidas de seguridad.
+- **2130. Gestión de la disponibilidad de los archivos de participación.** Mantener los archivos accesibles durante su período de conservación; prever respaldos, recuperación, supervisión, detección de daños e información sobre interrupciones.
+- **2131. Gestión de la transferencia de archivos de participación.** Controlar el envío y recepción entre usuarios, módulos y servicios autorizados; verificar integridad, gestionar fallos y reintentos y registrar origen, destino y resultado.
+- **2132. Gestión de la sincronización de archivos de participación.** Mantener coherentes las copias autorizadas, detectar cambios, evitar duplicados, resolver conflictos de versiones y registrar resultados.
+
+**Relaciones y límites:** estos requisitos complementan los controles transversales de seguridad, privacidad, almacenamiento, respaldos y continuidad ya documentados. Los parámetros técnicos, proveedores, herramientas, plazos y procedimientos específicos permanecen pendientes. La aprobación conceptual no implica implementación ni inclusión automática en el MVP. Los puntos **2133–2140 no constan aprobados** y quedan fuera de esta consolidación; no deben tratarse como requisitos aprobados.
+
+**Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-29.
