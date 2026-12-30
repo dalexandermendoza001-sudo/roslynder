@@ -424,3 +424,14 @@ Se incorporan doce puntos aprobados conceptualmente por el usuario:
 **Estado y límites:** requisitos aprobados conceptualmente en análisis funcional; no implican implementación ni inclusión automática en el MVP. Los tiempos de servicio, horarios, canales, dotación, métricas, umbrales, protocolos, proveedores, herramientas, permisos y criterios de derivación permanecen pendientes. La aprobación de automatización e IA no autoriza contratación de proveedores ni ejecución autónoma de operaciones sensibles.
 
 **Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-27. GitHub es la fuente documental principal; Notion conserva la copia de consulta y memoria compartida.
+
+
+## Consolidación funcional — experiencia de atención al cliente (punto 2040, 2026-12-29)
+
+- **2040. Gestión de la experiencia de atención al cliente:** diseñar una experiencia de atención sencilla, coherente y satisfactoria para compradores y vendedores; reducir pasos innecesarios; facilitar el acceso al historial de atención; mantener continuidad entre canales y evitar que la persona repita información; orientar cada solicitud según su necesidad; identificar dificultades del proceso y evaluar oportunidades de mejora. El usuario debe poder consultar el estado de una solicitud o reclamación, conocer su seguimiento y revisar las respuestas y compromisos asociados.
+
+**Relación:** experiencia integral del cliente (1980), seguimiento de relaciones CRM (2024), protocolos de atención (2028), atención multicanal (2038) y continuidad de la atención (2039).
+
+**Estado y límites:** requisito aprobado conceptualmente en análisis funcional; no implica implementación ni inclusión automática en el MVP. Los flujos concretos, canales, datos visibles, permisos, responsables, tiempos, indicadores y mecanismos de evaluación permanecen pendientes. El historial debe respetar la privacidad y mostrar a cada persona únicamente la información a la que tenga derecho de acceso.
+
+**Fuente:** conversación de análisis funcional ROSLYNDER y aprobación explícita del usuario, 2026-12-29. GitHub es la fuente documental principal; Notion conserva la copia de consulta y memoria compartida.
