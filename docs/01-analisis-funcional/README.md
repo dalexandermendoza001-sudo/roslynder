@@ -403,8 +403,8 @@ Se documentan los puntos aprobados conceptualmente **2090–2132** en el documen
 
 - **2090–2100:** niveles e incentivos de colaboración, seguimiento y resultados de programas, participación en decisiones, representación, conflictos de intereses, inclusión, accesibilidad y evaluación integral.
 - **2101–2120:** ciclo de vida, registro, consulta, exportación, rectificación, conservación, eliminación, anonimización, seudonimización, acceso, auditoría, seguridad, integridad, disponibilidad, interoperabilidad, sincronización, trazabilidad, evidencia documental, verificación y clasificación.
-- **2121–2132:** almacenamiento, carga, descarga, visualización, versiones, eliminación, actualización, integridad, seguridad, disponibilidad, transferencia y sincronización de archivos de evidencias.
+- **2121–2140:** almacenamiento, carga, descarga, visualización, versiones, eliminación, actualización, integridad, seguridad, disponibilidad, transferencia, sincronización, acceso compartido, caducidad, recuperación, migración, compresión, conversión de formatos, detección de archivos maliciosos y cuarentena de archivos sospechosos.
 
-**Corrección de alcance:** únicamente 2121–2132 están aprobados en esta subárea. Los puntos 2133–2140 no constan aprobados y no se incluyen como requisitos aprobados. Los puntos son decisiones funcionales conceptuales; no implican implementación ni inclusión automática en el MVP. Los parámetros técnicos y procedimientos no definidos permanecen pendientes.
+**Corrección documental:** se confirma la aprobación conceptual de los puntos 2133–2140, que complementan la gestión de evidencias de participación. El bloque aprobado de esta subárea comprende ahora 2121–2140. Los puntos son decisiones funcionales conceptuales; no implican implementación ni inclusión automática en el MVP. Los parámetros técnicos y procedimientos no definidos permanecen pendientes.
 
 **Fuente:** conversación y aprobaciones explícitas del usuario, 2026-12-29.
