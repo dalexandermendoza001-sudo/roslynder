@@ -368,3 +368,33 @@ Se incorporan ocho puntos aprobados conceptualmente por el usuario:
 **Estado y límites:** requisitos aprobados conceptualmente en análisis funcional; no implican implementación ni inclusión automática en el MVP. Permanecen pendientes indicadores, fórmulas, líneas base, metas, periodicidad, responsables concretos, herramientas, canales, permisos, plazos y procedimientos. La coordinación no concede acceso general a datos ni amplía autoridad administrativa.
 
 **Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-27. GitHub es la fuente documental principal; Notion conserva la copia de consulta y memoria compartida.
+
+
+## Consolidación funcional — participación de clientes y gestión de evidencias (puntos 2121–2140, 2026-12-29)
+
+Se incorporan los siguientes veinte requisitos aprobados conceptualmente por el usuario en el área de participación de clientes, subárea de gestión de evidencias de participación:
+
+- **2121. Gestión del almacenamiento de evidencias de participación.** Organizar el almacenamiento de evidencias y su asociación con los registros de participación correspondientes.
+- **2122. Gestión de la carga de evidencias.** Permitir adjuntar evidencias mediante procesos controlados, validando formato, tamaño y permisos.
+- **2123. Gestión de la descarga de evidencias.** Permitir descargas únicamente a usuarios autorizados y registrar las operaciones pertinentes.
+- **2124. Gestión de la visualización de evidencias.** Facilitar la consulta de archivos compatibles sin exponerlos a usuarios no autorizados.
+- **2125. Gestión de las versiones de evidencias.** Conservar la relación entre versiones y permitir identificar cuál es la vigente, sin perder el historial necesario.
+- **2126. Gestión de la eliminación de evidencias.** Controlar la eliminación según permisos, conservación aplicable, obligaciones y trazabilidad.
+- **2127. Gestión de la actualización de evidencias.** Permitir actualizar archivos conservando la relación con el registro y el historial de cambios.
+- **2128. Gestión de la integridad de los archivos de participación.** Verificar que los archivos no hayan sido alterados o dañados de forma no autorizada.
+- **2129. Gestión de la seguridad de los archivos de participación.** Proteger archivos y metadatos mediante permisos, controles de acceso y medidas de seguridad.
+- **2130. Gestión de la disponibilidad de los archivos de participación.** Mantener los archivos accesibles durante su período de conservación; prever respaldos, recuperación, supervisión, detección de daños e información sobre interrupciones.
+- **2131. Gestión de la transferencia de archivos de participación.** Controlar el envío y recepción entre usuarios, módulos y servicios autorizados; verificar integridad, gestionar fallos y reintentos y registrar origen, destino y resultado.
+- **2132. Gestión de la sincronización de archivos de participación.** Mantener coherentes las copias autorizadas, detectar cambios, evitar duplicados, resolver conflictos de versiones y registrar resultados.
+- **2133. Gestión del acceso compartido a archivos de participación.** Permitir compartir evidencias con usuarios autorizados mediante permisos diferenciados, vigencia, revocación y registro de accesos.
+- **2134. Gestión de la caducidad de archivos de participación.** Controlar la vigencia según los períodos de conservación; alertar antes de la caducidad y bloquear eliminaciones cuando existan reclamaciones, auditorías u otras retenciones aplicables.
+- **2135. Gestión de la recuperación de archivos de participación.** Restaurar archivos perdidos o inaccesibles desde copias válidas, verificar su integridad y registrar solicitud, autorización, motivo y resultado.
+- **2136. Gestión de la migración de archivos de participación.** Trasladar evidencias entre sistemas o proveedores conservando integridad, metadatos, permisos y vínculos con los registros de participación.
+- **2137. Gestión de la compresión de archivos de participación.** Optimizar almacenamiento y transferencia sin alterar indebidamente los originales; verificar integridad y registrar las operaciones.
+- **2138. Gestión de la conversión de formatos de archivos de participación.** Generar formatos compatibles para consulta, conservando el original y registrando formato de origen y resultado.
+- **2139. Gestión de la detección de archivos maliciosos.** Analizar archivos recibidos, identificar amenazas, impedir el uso de archivos peligrosos, registrar resultados y permitir revisión controlada de falsos positivos.
+- **2140. Gestión de la cuarentena de archivos sospechosos.** Aislar archivos potencialmente peligrosos, restringir su acceso, analizarlos y registrar su liberación, conservación o eliminación.
+
+**Relaciones y límites:** estos requisitos complementan los controles transversales de seguridad, privacidad, almacenamiento, respaldos y continuidad ya documentados en los archivos correspondientes. No sustituyen esas reglas generales ni determinan por sí solos proveedores, herramientas, límites de tamaño, plazos de conservación, algoritmos, niveles de servicio o procedimientos técnicos concretos. Esos parámetros permanecen pendientes de definición y validación. La aprobación conceptual no implica implementación ni inclusión automática en el MVP.
+
+**Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-29.
