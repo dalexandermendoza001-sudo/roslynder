@@ -397,14 +397,15 @@ El bloque completa el tramo aprobado **2040–2089** (50 puntos). Los requisitos
 **Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-29. GitHub es la fuente documental principal; Notion conserva la copia de consulta y memoria compartida.
 
 
-## Consolidación funcional — participación de clientes y evidencias (puntos 2090–2140, 2026-12-29)
+## Consolidación funcional — participación de clientes y evidencias (puntos 2090–2150, 2026-12-29)
 
-Se documentan los puntos aprobados conceptualmente **2090–2140** en el documento temático [Visibilidad, publicidad, compradores y confianza](./visibilidad-publicidad-compradores-y-confianza.md):
+Se documentan los puntos aprobados conceptualmente **2090–2150** en el documento temático [Visibilidad, publicidad, compradores y confianza](./visibilidad-publicidad-compradores-y-confianza.md):
 
 - **2090–2100:** niveles e incentivos de colaboración, seguimiento y resultados de programas, participación en decisiones, representación, conflictos de intereses, inclusión, accesibilidad y evaluación integral.
 - **2101–2120:** ciclo de vida, registro, consulta, exportación, rectificación, conservación, eliminación, anonimización, seudonimización, acceso, auditoría, seguridad, integridad, disponibilidad, interoperabilidad, sincronización, trazabilidad, evidencia documental, verificación y clasificación.
 - **2121–2140:** almacenamiento, carga, descarga, visualización, versiones, eliminación, actualización, integridad, seguridad, disponibilidad, transferencia, sincronización, acceso compartido, caducidad, recuperación, migración, compresión, conversión de formatos, detección de archivos maliciosos y cuarentena de archivos sospechosos.
+- **2141–2150:** revisión y liberación segura de archivos en cuarentena; notificaciones de cuarentena y rechazo; solicitudes de revisión; sustitución y trazabilidad de versiones; vigencia, consulta y exportación del historial de archivos.
 
-**Corrección documental:** se confirma la aprobación conceptual de los puntos 2133–2140, que complementan la gestión de evidencias de participación. El bloque aprobado de esta subárea comprende ahora 2121–2140. Los puntos son decisiones funcionales conceptuales; no implican implementación ni inclusión automática en el MVP. Los parámetros técnicos y procedimientos no definidos permanecen pendientes.
+**Corrección documental:** se confirma la aprobación conceptual de los puntos 2133–2140, que complementan la gestión de evidencias de participación. El bloque aprobado de esta subárea comprende ahora 2121–2150. Los puntos son decisiones funcionales conceptuales; no implican implementación ni inclusión automática en el MVP. Los parámetros técnicos y procedimientos no definidos permanecen pendientes.
 
 **Fuente:** conversación y aprobaciones explícitas del usuario, 2026-12-29.
