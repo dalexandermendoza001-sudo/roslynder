@@ -458,3 +458,24 @@ Se incorporan los siguientes once requisitos, aprobados conceptualmente por el u
 **Relación:** continúan y detallan el punto 2040 y se vinculan con los requisitos anteriores de CRM, protocolos, niveles de servicio, atención multicanal, continuidad, seguridad, privacidad y auditoría.
 
 **Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-29. GitHub es la fuente documental principal; Notion conserva la copia de consulta y memoria compartida.
+
+
+## Consolidación funcional — medición y gestión integral de la atención (puntos 2052–2062, 2026-12-29)
+
+Se incorporan los once requisitos siguientes, aprobados conceptualmente por el usuario:
+
+- **2052. Gestión de los indicadores de comunicación con clientes:** definir y consultar indicadores sobre entrega, lectura cuando corresponda, oportunidad, respuesta, incidencias, preferencias y eficacia de los canales. Cada indicador deberá tener definición, fórmula, fuente, periodicidad, responsable y límites de interpretación; evitar métricas invasivas o que incentiven comunicaciones excesivas.
+- **2053. Gestión de los informes de comunicación con clientes:** generar informes periódicos o por consulta sobre volumen, categorías, canales, tiempos, resultados, incidencias y tendencias. Restringir el acceso, agregar o anonimizar datos cuando corresponda y distinguir hechos medidos de estimaciones.
+- **2054. Gestión de la clasificación de las comunicaciones con clientes:** clasificar comunicaciones por tipo, tema, urgencia, canal, relación con pedidos o solicitudes y necesidad de atención. Permitir corrección de clasificaciones y evitar que una clasificación automática determine por sí sola una sanción o decisión sensible.
+- **2055. Gestión de la asignación de comunicaciones:** asignar comunicaciones a responsables o equipos según tema, capacidad, permisos y reglas de atención; registrar asignaciones, transferencias, aceptación y reasignación, evitando accesos innecesarios a datos.
+- **2056. Gestión de los tiempos de atención de comunicaciones:** registrar recepción, primera respuesta, transferencias, pausas justificadas y resolución; distinguir tiempos internos y tiempos de espera del cliente o de terceros. Los objetivos y reglas de cómputo deberán definirse posteriormente.
+- **2057. Gestión de los niveles de servicio de atención al cliente:** establecer y supervisar niveles de servicio según categorías, prioridad, canal y capacidad operativa; informar incumplimientos y causas y permitir revisión. Los SLA, horarios, metas, excepciones y compromisos contractuales permanecen pendientes de definición.
+- **2058. Gestión de las incidencias en la atención al cliente:** registrar problemas que afecten la atención, su alcance, impacto, causa conocida o probable, responsable, medidas temporales y solución; relacionarlos con comunicaciones y solicitudes sin duplicar expedientes.
+- **2059. Gestión de la escalación de comunicaciones:** derivar casos que superen la autoridad, especialidad o capacidad del responsable inicial; conservar motivo, destinatario, prioridad, fechas y decisiones. La escalación no debe ampliar permisos ni autoridad por defecto.
+- **2060. Gestión del cierre de comunicaciones con clientes:** cerrar una comunicación o caso cuando se hayan registrado respuesta, resultado y compromisos pendientes; informar al cliente y conservar historial y motivo de cierre. El cierre administrativo no equivale necesariamente a aceptación del cliente ni extingue derechos de reclamación.
+- **2061. Gestión de la reapertura de comunicaciones:** permitir reabrir casos cuando exista información nueva, respuesta incompleta, incumplimiento de compromisos o desacuerdo justificado; registrar motivo, autor, fecha y nueva asignación, evitando ciclos abusivos mediante controles revisables.
+- **2062. Gestión de la satisfacción del cliente después de la atención:** permitir recoger valoraciones y comentarios posteriores a la atención, analizar resultados por tipo de caso y canal y relacionarlos con acciones de mejora. La valoración de la atención de ROSLYNDER debe mantenerse separada de la reputación comercial de compradores y vendedores.
+
+**Relaciones y límites:** estos requisitos complementan la experiencia, comunicación, trazabilidad, auditoría y mejora continua documentadas en los puntos 2040–2051, así como CRM, protocolos, niveles de servicio y analítica. Indicadores, fórmulas, umbrales, tiempos, SLA, canales, responsables, herramientas y procedimientos específicos permanecen pendientes. Son requisitos aprobados conceptualmente; no implican implementación ni inclusión automática en el MVP.
+
+**Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-29. GitHub es la fuente documental principal; Notion conserva la copia de consulta y memoria compartida.
