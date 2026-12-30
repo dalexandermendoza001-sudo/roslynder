@@ -528,3 +528,27 @@ Se incorporan diez requisitos aprobados conceptualmente por el usuario en el ár
 **Estado:** requisitos aprobados conceptualmente; no implican implementación ni inclusión automática en el MVP. Los detalles técnicos, operativos y legales no definidos permanecen pendientes.
 
 **Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-29. GitHub es la fuente documental principal; Notion conserva la copia de consulta.
+
+
+## Consolidación funcional — disponibilidad, recuperación y gestión del historial de archivos de participación (puntos 2161–2170, 2026-12-29)
+
+Se incorporan diez requisitos aprobados conceptualmente por el usuario en el área de participación de clientes, subárea de gestión de evidencias de participación:
+
+- **2161. Gestión de la disponibilidad del historial de archivos de participación.** Procurar que los usuarios autorizados puedan consultar el historial cuando el servicio esté operativo; contemplar recuperación ante interrupciones, mantener disponibles registros y referencias e informar interrupciones, verificando que la recuperación no afecte integridad ni consistencia.
+- **2162. Gestión de la recuperación del historial de archivos de participación.** Recuperar registros afectados por fallos, interrupciones o pérdidas accidentales mediante mecanismos y respaldos disponibles; conservar referencias, validar integridad y consistencia, registrar las operaciones e informar afectaciones relevantes.
+- **2163. Gestión de la interoperabilidad del historial de archivos de participación.** Facilitar el intercambio correcto de información entre módulos autorizados, conservar relaciones entre registros y archivos, evitar duplicidades e inconsistencias, respetar permisos y privacidad y registrar intercambios relevantes.
+- **2164. Gestión de la sincronización del historial de archivos de participación.** Mantener sincronizados los registros entre componentes autorizados; reflejar cambios, detectar fallos y retrasos, resolver modificaciones concurrentes, evitar pérdidas o duplicados y registrar resultados.
+- **2165. Gestión de la trazabilidad del historial de archivos de participación.** Rastrear operaciones y modificaciones, identificando actor o proceso, fecha, origen, secuencia de eventos y relación entre registros originales y cambios; permitir revisión y detección de actividades inusuales.
+- **2166. Gestión de la evidencia documental del historial de archivos de participación.** Conservar evidencias de operaciones relevantes, asociadas al registro y evento correspondiente, con origen, fecha y responsable cuando corresponda; protegerlas y permitir su consulta autorizada para revisiones y auditorías.
+- **2167. Gestión de la verificación del historial de archivos de participación.** Comprobar exactitud, integridad y coherencia del historial con sus archivos y operaciones; detectar registros incompletos, duplicados, inconsistencias o referencias inválidas y registrar resultados y seguimiento de anomalías.
+- **2168. Gestión de la clasificación del historial de archivos de participación.** Organizar registros por tipo de operación, fecha, origen, categoría y sensibilidad; facilitar búsquedas y filtros según permisos y permitir actualizar criterios sin perder trazabilidad.
+- **2169. Gestión de la consulta del historial de archivos de participación.** Facilitar la localización y revisión segura de registros mediante búsqueda, filtros y ordenamiento por criterios pertinentes; mostrar eventos y evidencias asociadas según permisos y restricciones de privacidad.
+- **2170. Gestión de las notificaciones sobre eventos del historial de archivos de participación.** Notificar a usuarios autorizados eventos relevantes, como modificaciones, recuperaciones, interrupciones y anomalías, de acuerdo con permisos y preferencias; evitar exposición de información confidencial y registrar envío y resultado.
+
+**Relaciones y límites:** estos requisitos amplían la gestión del historial documentada en 2149–2160 y complementan la disponibilidad, recuperación, interoperabilidad, sincronización, auditoría, evidencias y controles de seguridad ya definidos. Los puntos 2161 y 2162 se distinguen entre procurar disponibilidad del servicio y recuperar el historial cuando se produce una afectación; 2163 y 2164 separan intercambio entre componentes y mantenimiento de datos sincronizados; 2165–2167 distinguen rastreo de eventos, conservación de evidencias y comprobación de consistencia; 2168–2170 cubren organización, consulta y comunicación de eventos.
+
+**Pendientes:** niveles de disponibilidad, tiempos y objetivos de recuperación, frecuencia y conservación de respaldos, formatos e interfaces, protocolos y frecuencia de sincronización, resolución de conflictos, detalle y retención de trazas y evidencias, periodicidad y criterios de verificación, categorías, filtros, canales, destinatarios, prioridades y preferencias de notificación, responsables y mecanismos técnicos. No se establecen valores ni proveedores por inferencia.
+
+**Estado:** requisitos aprobados conceptualmente; no implican implementación ni inclusión automática en el MVP. Los detalles técnicos, operativos y legales no definidos permanecen pendientes.
+
+**Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-29. GitHub es la fuente principal; Notion conserva la copia de consulta.
