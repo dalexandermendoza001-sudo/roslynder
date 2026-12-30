@@ -464,6 +464,24 @@ Se incorporan doce requisitos aprobados conceptualmente por el usuario en el ár
 - **2131. Gestión de la transferencia de archivos de participación.** Controlar el envío y recepción entre usuarios, módulos y servicios autorizados; verificar integridad, gestionar fallos y reintentos y registrar origen, destino y resultado.
 - **2132. Gestión de la sincronización de archivos de participación.** Mantener coherentes las copias autorizadas, detectar cambios, evitar duplicados, resolver conflictos de versiones y registrar resultados.
 
-**Relaciones y límites:** estos requisitos complementan los controles transversales de seguridad, privacidad, almacenamiento, respaldos y continuidad ya documentados. Los parámetros técnicos, proveedores, herramientas, plazos y procedimientos específicos permanecen pendientes. La aprobación conceptual no implica implementación ni inclusión automática en el MVP. Los puntos **2133–2140 no constan aprobados** y quedan fuera de esta consolidación; no deben tratarse como requisitos aprobados.
+**Relaciones y límites:** estos requisitos complementan los controles transversales de seguridad, privacidad, almacenamiento, respaldos y continuidad ya documentados. Los parámetros técnicos, proveedores, herramientas, plazos y procedimientos específicos permanecen pendientes. La aprobación conceptual no implica implementación ni inclusión automática en el MVP.
+
+**Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-29.
+
+
+## Consolidación funcional — gestión de acceso y ciclo de vida de archivos de participación (puntos 2133–2140, 2026-12-29)
+
+Se incorporan ocho requisitos aprobados conceptualmente por el usuario en el área de participación de clientes, subárea de gestión de evidencias de participación:
+
+- **2133. Gestión del acceso compartido a archivos de participación.** Permitir compartir archivos únicamente con personas, roles o componentes autorizados, respetando permisos y trazabilidad.
+- **2134. Gestión de la caducidad de archivos de participación.** Controlar la vigencia y caducidad de archivos conforme a su finalidad, permisos y reglas de conservación aplicables.
+- **2135. Gestión de la recuperación de archivos de participación.** Permitir recuperar archivos cuando corresponda, considerando respaldos, integridad, autorización y registro de la operación.
+- **2136. Gestión de la migración de archivos de participación.** Controlar el traslado de archivos entre ubicaciones o sistemas, verificando integridad, permisos y continuidad de acceso.
+- **2137. Gestión de la compresión de archivos de participación.** Reducir el tamaño de archivos cuando proceda, preservando su integridad y posibilidad de uso.
+- **2138. Gestión de la conversión de formatos de archivos de participación.** Permitir conversiones controladas entre formatos compatibles, conservando el original cuando sea necesario y verificando el resultado.
+- **2139. Gestión de la detección de archivos maliciosos.** Analizar archivos recibidos para identificar amenazas antes de permitir su disponibilidad o uso.
+- **2140. Gestión de la cuarentena de archivos sospechosos.** Aislar archivos sospechosos o detectados como potencialmente maliciosos, restringir su acceso y registrar revisión y resolución.
+
+**Relaciones y límites:** estos requisitos complementan la carga, almacenamiento, transferencia, sincronización, seguridad y disponibilidad de evidencias (2121–2132), así como los controles transversales de seguridad, privacidad, respaldos y continuidad. Los mecanismos de análisis, formatos, umbrales, tiempos de retención, herramientas y procedimientos específicos permanecen pendientes. La aprobación conceptual no implica implementación ni inclusión automática en el MVP.
 
 **Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-29.
