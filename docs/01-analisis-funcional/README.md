@@ -364,3 +364,10 @@ Se incorporan 20 puntos aprobados conceptualmente por el usuario en documentos t
 Se incorporan veinte requisitos aprobados conceptualmente sobre almacenamiento, carga, descarga, visualización, versiones, actualización, eliminación, integridad, seguridad, disponibilidad, transferencia, sincronización, acceso compartido, caducidad, recuperación, migración, compresión, conversión de formatos, detección de archivos maliciosos y cuarentena de evidencias. Se documentan en [Visibilidad, publicidad, compradores y confianza](./visibilidad-publicidad-compradores-y-confianza.md), como parte de la subárea de gestión de evidencias de participación.
 
 **Estado y límites:** requisitos aprobados conceptualmente; no implican implementación ni inclusión automática en el MVP. Los parámetros técnicos, proveedores, herramientas, plazos y procedimientos específicos permanecen pendientes. Se relacionan con los controles transversales de seguridad, privacidad e infraestructura ya documentados.
+
+
+## Actualización del índice — experiencia de atención al cliente (punto 2040, 2026-12-29)
+
+Se incorpora el **2040. Gestión de la experiencia de atención al cliente**, aprobado conceptualmente por el usuario, en [Soporte, atención y asistentes de inteligencia artificial](./soporte-atencion-y-asistentes-ia.md). El requisito contempla una atención sencilla y coherente para compradores y vendedores, reducción de pasos innecesarios, consulta del historial y seguimiento, continuidad entre canales, prevención de solicitudes repetidas, orientación según necesidad e identificación de dificultades para la mejora continua.
+
+**Estado y límites:** requisito aprobado conceptualmente; no implica implementación ni inclusión automática en el MVP. Permanecen pendientes flujos, canales, permisos, responsables, tiempos, indicadores y mecanismos de evaluación. Fuente: conversación de análisis funcional ROSLYNDER y aprobación explícita del usuario, 2026-12-29.
