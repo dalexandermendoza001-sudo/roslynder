@@ -371,3 +371,17 @@ Se incorporan veinte requisitos aprobados conceptualmente sobre almacenamiento, 
 Se incorpora el **2040. Gestión de la experiencia de atención al cliente**, aprobado conceptualmente por el usuario, en [Soporte, atención y asistentes de inteligencia artificial](./soporte-atencion-y-asistentes-ia.md). El requisito contempla una atención sencilla y coherente para compradores y vendedores, reducción de pasos innecesarios, consulta del historial y seguimiento, continuidad entre canales, prevención de solicitudes repetidas, orientación según necesidad e identificación de dificultades para la mejora continua.
 
 **Estado y límites:** requisito aprobado conceptualmente; no implica implementación ni inclusión automática en el MVP. Permanecen pendientes flujos, canales, permisos, responsables, tiempos, indicadores y mecanismos de evaluación. Fuente: conversación de análisis funcional ROSLYNDER y aprobación explícita del usuario, 2026-12-29.
+
+
+## Consolidación funcional — experiencia, comunicación y mejora de la atención (puntos 2040–2051, 2026-12-29)
+
+Se amplía [Soporte, atención y asistentes de inteligencia artificial](./soporte-atencion-y-asistentes-ia.md) con los puntos aprobados conceptualmente:
+
+- **2040–2042:** experiencia de atención, personalización y accesibilidad.
+- **2043–2045:** comunicación proactiva, preferencias e historial de comunicaciones.
+- **2046–2049:** privacidad, seguridad, trazabilidad y evidencias de comunicación.
+- **2050–2051:** auditoría y mejora continua de las comunicaciones.
+
+Los puntos son requisitos funcionales aprobados conceptualmente; no implican implementación ni inclusión automática en el MVP. Canales, permisos, retención, responsables, protocolos, métricas y mecanismos concretos permanecen pendientes. El punto **2052** (indicadores de comunicación con clientes) continúa fuera de esta consolidación porque aún no consta su aprobación explícita.
+
+**Fuente:** conversación y aprobaciones explícitas del usuario, 2026-12-29. GitHub es la fuente principal; Notion conserva la copia de consulta.
