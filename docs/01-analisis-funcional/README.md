@@ -409,3 +409,16 @@ Se documentan los puntos aprobados conceptualmente **2090–2150** en el documen
 **Corrección documental:** se confirma la aprobación conceptual de los puntos 2133–2140, que complementan la gestión de evidencias de participación. El bloque aprobado de esta subárea comprende ahora 2121–2150. Los puntos son decisiones funcionales conceptuales; no implican implementación ni inclusión automática en el MVP. Los parámetros técnicos y procedimientos no definidos permanecen pendientes.
 
 **Fuente:** conversación y aprobaciones explícitas del usuario, 2026-12-29.
+
+
+## Consolidación funcional — gestión del historial de archivos de participación (puntos 2151–2160, 2026-12-29)
+
+Se incorporan diez requisitos aprobados conceptualmente en [Visibilidad, publicidad, compradores y confianza](./visibilidad-publicidad-compradores-y-confianza.md), dentro de la subárea de gestión de evidencias de participación:
+
+- **2151–2153:** rectificación de información del historial; auditoría de rectificaciones y revisión/supervisión de esa auditoría.
+- **2154–2157:** conservación, eliminación, anonimización y seudonimización del historial.
+- **2158–2160:** control de acceso, integridad y consistencia entre el historial y los archivos de participación.
+
+El tramo de gestión de evidencias de participación queda documentado hasta el punto **2160**. Los requisitos son conceptuales y no implican implementación ni inclusión automática en el MVP. Permanecen pendientes los plazos, excepciones, permisos, responsables, técnicas, procedimientos y mecanismos de validación no definidos.
+
+**Fuente:** conversación y aprobaciones explícitas del usuario, 2026-12-29. GitHub es la fuente documental principal; Notion conserva la copia de consulta.
