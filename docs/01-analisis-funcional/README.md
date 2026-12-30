@@ -359,8 +359,6 @@ Se incorporan 20 puntos aprobados conceptualmente por el usuario en documentos t
 **Fuente:** conversación y aprobaciones explícitas del usuario, 2026-12-27. GitHub es la fuente documental principal; Notion conserva la copia de consulta y memoria compartida.
 
 
-## Consolidación funcional — participación de clientes y evidencias (puntos 2121–2140, 2026-12-29)
-
 Se incorporan veinte requisitos aprobados conceptualmente sobre almacenamiento, carga, descarga, visualización, versiones, actualización, eliminación, integridad, seguridad, disponibilidad, transferencia, sincronización, acceso compartido, caducidad, recuperación, migración, compresión, conversión de formatos, detección de archivos maliciosos y cuarentena de evidencias. Se documentan en [Visibilidad, publicidad, compradores y confianza](./visibilidad-publicidad-compradores-y-confianza.md), como parte de la subárea de gestión de evidencias de participación.
 
 **Estado y límites:** requisitos aprobados conceptualmente; no implican implementación ni inclusión automática en el MVP. Los parámetros técnicos, proveedores, herramientas, plazos y procedimientos específicos permanecen pendientes. Se relacionan con los controles transversales de seguridad, privacidad e infraestructura ya documentados.
@@ -397,3 +395,16 @@ Se incorporan 38 requisitos aprobados conceptualmente por el usuario en document
 El bloque completa el tramo aprobado **2040–2089** (50 puntos). Los requisitos son conceptuales: no representan funcionalidades implementadas ni compromiso automático de MVP. Permanecen pendientes parámetros, responsables, canales, métricas, políticas, herramientas, procedimientos y validaciones legales/operativas no definidos. Se mantiene la separación entre reputación comercial de compradores/vendedores, satisfacción con la atención de ROSLYNDER y reconocimiento de colaboradores.
 
 **Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-29. GitHub es la fuente documental principal; Notion conserva la copia de consulta y memoria compartida.
+
+
+## Consolidación funcional — participación de clientes y evidencias (puntos 2090–2132, 2026-12-29)
+
+Se documentan los puntos aprobados conceptualmente **2090–2132** en el documento temático [Visibilidad, publicidad, compradores y confianza](./visibilidad-publicidad-compradores-y-confianza.md):
+
+- **2090–2100:** niveles e incentivos de colaboración, seguimiento y resultados de programas, participación en decisiones, representación, conflictos de intereses, inclusión, accesibilidad y evaluación integral.
+- **2101–2120:** ciclo de vida, registro, consulta, exportación, rectificación, conservación, eliminación, anonimización, seudonimización, acceso, auditoría, seguridad, integridad, disponibilidad, interoperabilidad, sincronización, trazabilidad, evidencia documental, verificación y clasificación.
+- **2121–2132:** almacenamiento, carga, descarga, visualización, versiones, eliminación, actualización, integridad, seguridad, disponibilidad, transferencia y sincronización de archivos de evidencias.
+
+**Corrección de alcance:** únicamente 2121–2132 están aprobados en esta subárea. Los puntos 2133–2140 no constan aprobados y no se incluyen como requisitos aprobados. Los puntos son decisiones funcionales conceptuales; no implican implementación ni inclusión automática en el MVP. Los parámetros técnicos y procedimientos no definidos permanecen pendientes.
+
+**Fuente:** conversación y aprobaciones explícitas del usuario, 2026-12-29.
