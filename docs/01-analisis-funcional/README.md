@@ -397,9 +397,9 @@ El bloque completa el tramo aprobado **2040–2089** (50 puntos). Los requisitos
 **Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-29. GitHub es la fuente documental principal; Notion conserva la copia de consulta y memoria compartida.
 
 
-## Consolidación funcional — participación de clientes y evidencias (puntos 2090–2132, 2026-12-29)
+## Consolidación funcional — participación de clientes y evidencias (puntos 2090–2140, 2026-12-29)
 
-Se documentan los puntos aprobados conceptualmente **2090–2132** en el documento temático [Visibilidad, publicidad, compradores y confianza](./visibilidad-publicidad-compradores-y-confianza.md):
+Se documentan los puntos aprobados conceptualmente **2090–2140** en el documento temático [Visibilidad, publicidad, compradores y confianza](./visibilidad-publicidad-compradores-y-confianza.md):
 
 - **2090–2100:** niveles e incentivos de colaboración, seguimiento y resultados de programas, participación en decisiones, representación, conflictos de intereses, inclusión, accesibilidad y evaluación integral.
 - **2101–2120:** ciclo de vida, registro, consulta, exportación, rectificación, conservación, eliminación, anonimización, seudonimización, acceso, auditoría, seguridad, integridad, disponibilidad, interoperabilidad, sincronización, trazabilidad, evidencia documental, verificación y clasificación.
