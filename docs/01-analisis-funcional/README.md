@@ -357,3 +357,10 @@ Se incorporan 20 puntos aprobados conceptualmente por el usuario en documentos t
 **Estado y límites:** requisitos aprobados conceptualmente en análisis funcional; no implican implementación ni inclusión automática en el MVP. Permanecen pendientes métricas, fórmulas, líneas base, metas, tiempos y horarios, canales, responsables, recursos, permisos, protocolos, proveedores y criterios operativos. La aprobación de automatización e IA no autoriza contratación de proveedores ni ejecución autónoma de operaciones sensibles.
 
 **Fuente:** conversación y aprobaciones explícitas del usuario, 2026-12-27. GitHub es la fuente documental principal; Notion conserva la copia de consulta y memoria compartida.
+
+
+## Consolidación funcional — participación de clientes y evidencias (puntos 2121–2140, 2026-12-29)
+
+Se incorporan veinte requisitos aprobados conceptualmente sobre almacenamiento, carga, descarga, visualización, versiones, actualización, eliminación, integridad, seguridad, disponibilidad, transferencia, sincronización, acceso compartido, caducidad, recuperación, migración, compresión, conversión de formatos, detección de archivos maliciosos y cuarentena de evidencias. Se documentan en [Visibilidad, publicidad, compradores y confianza](./visibilidad-publicidad-compradores-y-confianza.md), como parte de la subárea de gestión de evidencias de participación.
+
+**Estado y límites:** requisitos aprobados conceptualmente; no implican implementación ni inclusión automática en el MVP. Los parámetros técnicos, proveedores, herramientas, plazos y procedimientos específicos permanecen pendientes. Se relacionan con los controles transversales de seguridad, privacidad e infraestructura ya documentados.
