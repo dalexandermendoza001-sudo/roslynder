@@ -931,3 +931,37 @@ Los puntos 1382–1400 fueron aprobados conceptualmente por el usuario durante e
 ### Alcance y pendientes comunes (1401–1488)
 
 Estos puntos son decisiones funcionales aprobadas conceptualmente; no representan funcionalidades implementadas ni compromiso automático de MVP. Los criterios probatorios, formatos, estados, responsables, permisos, plazos, conservación, reglas de sucesión y mecanismos técnicos permanecen pendientes cuando no fueron definidos. Los aspectos legales y el tratamiento de datos deberán validarse conforme a la normativa aplicable, incluida la LOPDP de Ecuador. Los puntos 1416–1458 cuentan con consolidación documental en las secciones correspondientes; los puntos 1452–1458 incluyen revisión y revocación de excepciones, imparcialidad, separación de funciones, acceso y auditoría de expedientes y detección de accesos anómalos. El punto 1463, “Historial de incidencias por actividad económica”, también está recuperado y documentado en su sección. No quedan pendientes de recuperación esos tramos; los criterios operativos y técnicos que se señalan en cada punto permanecen abiertos.
+
+
+## Consolidación funcional — evidencias, reclamos y reportes (puntos 2197–2214; renumeración del bloque conversado como 2133–2150, 2026-12-31)
+
+Este bloque conserva los requisitos nuevos sobre evidencias y atención de reclamos/reportes sin reutilizar identificadores históricos. Los puntos originales 2133–2170 relativos a archivos de participación se mantienen intactos en su documentación anterior.
+
+### Evidencias de reclamos y reportes
+
+- **2197. Gestión del acceso compartido a evidencias de reclamos y reportes.** Asociar evidencias a casos y permitir su consulta solo a personas o roles autorizados, con permisos, trazabilidad y revocación.
+- **2198. Gestión del período de conservación de evidencias.** Definir y controlar la conservación según finalidad, estado del caso y obligaciones aplicables; los plazos concretos quedan pendientes.
+- **2199. Gestión de la integridad de las evidencias.** Proteger originales, registrar recepción y cambios y permitir verificar que no hayan sido alterados.
+- **2200. Gestión de la confidencialidad de las evidencias.** Restringir exposición y descarga, proteger datos personales y aplicar controles según sensibilidad.
+- **2201. Gestión de la autenticidad de las evidencias.** Registrar procedencia y contexto, diferenciar originales y copias y valorar señales de manipulación.
+- **2202. Gestión de evidencias contradictorias.** Identificar versiones o pruebas incompatibles, relacionarlas y permitir su evaluación sin descartar información automáticamente.
+- **2203. Gestión de evidencias insuficientes.** Identificar vacíos probatorios, solicitar información adicional cuando corresponda y evitar conclusiones no sustentadas.
+- **2204. Gestión de evidencias falsas o fraudulentas.** Registrar indicios, revisar su autenticidad y tratar posibles manipulaciones mediante un procedimiento trazable y proporcional.
+
+### Resolución y evaluación de reclamos/reportes
+
+- **2205. Gestión de resoluciones de reclamos y reportes.** Registrar decisiones, fundamentos, responsables, evidencias consideradas y medidas resultantes.
+- **2206. Gestión de notificaciones sobre resoluciones.** Comunicar decisiones a las partes autorizadas, protegiendo información confidencial y registrando la entrega.
+- **2207. Gestión de solicitudes de revisión de resoluciones.** Permitir solicitar revisión, asociar motivos y nueva evidencia y conservar la relación con la decisión original.
+- **2208. Gestión del cumplimiento de las resoluciones.** Dar seguimiento a las medidas ordenadas, verificar evidencias de cumplimiento y escalar incumplimientos.
+- **2209. Gestión del cierre definitivo de reclamos y reportes.** Cerrar casos cuando se cumplan las condiciones, conservar su historial y definir cuándo procede una reapertura.
+- **2210. Gestión de estadísticas de reclamos y reportes.** Medir volumen, categorías, estados, resultados y evolución, con agregación y acceso según permisos.
+- **2211. Gestión de indicadores de desempeño de atención.** Medir tiempos de respuesta y resolución, acumulación, cumplimiento y calidad del servicio.
+- **2212. Gestión de tendencias y patrones de reclamos.** Identificar recurrencias y temas emergentes para orientar prevención y mejora.
+- **2213. Gestión de alertas por comportamientos anómalos.** Detectar patrones inusuales de reclamos o reportes sin tratar una alerta como prueba automática de infracción.
+- **2214. Gestión de informes de reclamos y reportes.** Generar informes consultables sobre actividad, desempeño, resultados y tendencias, con filtros y controles de acceso.
+
+**Pendientes:** plazos de conservación, criterios de autenticidad y suficiencia, umbrales, responsables, tiempos de atención, reglas de revisión y reapertura, canales de notificación y retención. Se requiere validar los procedimientos y el tratamiento de datos conforme a la normativa aplicable, incluida la LOPDP.
+
+**Estado:** puntos 2197–2214 aprobados conceptualmente por el usuario. Son requisitos funcionales, no funciones implementadas ni compromiso automático de MVP.  
+**Fuente:** conversación de análisis funcional ROSLYNDER, 2026-12-31. Los identificadores 2133–2150 usados durante esa conversación se reasignan aquí para evitar colisión con el historial documental.
