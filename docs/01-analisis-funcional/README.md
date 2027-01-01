@@ -438,3 +438,26 @@ El tramo aprobado de gestión del historial de archivos de participación queda 
 **Estado y límites:** requisitos funcionales aprobados conceptualmente; no implican implementación ni inclusión automática en el MVP. Permanecen pendientes parámetros de disponibilidad y recuperación, respaldos, interfaces, protocolos, frecuencias, permisos, retención, criterios de verificación, filtros, canales, responsables y mecanismos técnicos no definidos.
 
 **Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-29. GitHub es la fuente principal; Notion conserva la copia de consulta.
+
+
+## Conciliación de numeración y consolidación funcional — hasta el punto 2234 (2026-12-31)
+
+Se preservan sin alteración los requisitos históricos ya documentados con identificadores 2133–2170 sobre gestión de archivos de participación. Para evitar colisiones, los requisitos aprobados en una conversación posterior que reutilizaron esos números se reasignan al siguiente tramo libre.
+
+- **2171–2196 — Procesos automáticos:** incorporados en [Infraestructura, arquitectura y operación tecnológica](./infraestructura-arquitectura-y-operacion-tecnologica.md).
+- **2197–2214 — Evidencias, reclamos, resoluciones y reportes:** incorporados en [Denuncias, reclamaciones y medidas de confianza](./denuncias-reclamaciones-y-medidas-de-confianza.md). Corresponden a los números conversacionales 2133–2150.
+- **2215–2234 — Gestión de informes administrativos:** incorporados en [Analítica, estadísticas e informes](./analitica-estadisticas-e-informes.md). Corresponden a los números conversacionales 2151–2170.
+
+La secuencia conversacional 2171–2196 sobre procesos automáticos conserva sus identificadores actuales porque no colisiona con los documentos históricos. Se señalan para auditoría posibles solapamientos entre 2171/2177 (supervisión), 2172/2178 (recuperación), 2175/2181 (dependencias) y 2174/2186 (recursos y límites).
+
+### Mapa funcional preliminar de ROSLYNDER
+
+Se propone organizar el análisis mediante dominios funcionales, categorías y requisitos relacionados. Esta clasificación es una propuesta de trabajo pendiente de auditoría; no constituye una arquitectura definitiva ni crea módulos técnicos por sí sola.
+
+**Dominios funcionales propuestos:** Administración; Usuarios y cuentas; Comercial; Operaciones comerciales; Documentación; Atención y confianza; Datos e información; Comunicación; Seguridad y privacidad; Infraestructura y tecnología.
+
+**Categorías transversales propuestas:** creación y registro; consulta y visualización; modificación y actualización; acceso y permisos; validación; historial y trazabilidad; auditoría; notificaciones; conservación y eliminación; recuperación y continuidad; rendimiento y disponibilidad.
+
+Un requisito puede pertenecer a un dominio principal y relacionarse con categorías o controles transversales de otros dominios. La matriz de relaciones, la detección de duplicaciones, las dependencias y la delimitación MVP/futuro quedan pendientes de auditoría funcional.
+
+**Criterio de estado:** todos los puntos indicados como aprobados son decisiones de análisis funcional. No significan que estén implementados ni que formen parte automáticamente del MVP. Los parámetros técnicos, legales, operativos y cuantitativos no definidos permanecen pendientes.
