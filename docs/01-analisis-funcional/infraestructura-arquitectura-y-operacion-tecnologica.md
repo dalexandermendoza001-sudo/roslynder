@@ -286,3 +286,52 @@ Se mantienen pendientes proveedores, herramientas, presupuestos, umbrales, respo
 
 **Estado:** aprobado conceptualmente por el usuario; no implica contratación ni implementación.  
 **Fuente:** conversación de análisis funcional ROSLYNDER y aprobación explícita del usuario, 2026-12-26.
+
+
+## Consolidación funcional — procesos automáticos (puntos 2171–2196, 2026-12-31)
+
+Se incorporan los requisitos aprobados conceptualmente sobre supervisión, continuidad, control y gobierno de procesos automáticos. Son requisitos funcionales; no representan mecanismos implementados ni obligan a incorporar toda la capacidad al MVP.
+
+### Supervisión, seguridad y recursos
+
+- **2171. Gestión de supervisión de procesos automáticos.** Supervisar las ejecuciones, sus estados, tiempos, resultados e incidencias; detectar anomalías y facilitar intervención autorizada.
+- **2172. Gestión de recuperación de procesos automáticos.** Recuperar ejecuciones interrumpidas desde un estado válido, evitando duplicaciones y verificando integridad, autorización, notificación e historial.
+- **2173. Gestión de seguridad de procesos automáticos.** Proteger la ejecución y configuración de procesos, sus datos y resultados frente a accesos, modificaciones o usos no autorizados.
+- **2174. Gestión de recursos de procesos automáticos.** Administrar los recursos asignados a las ejecuciones y supervisar su utilización para evitar interferencias con otras operaciones.
+- **2175. Gestión de dependencias entre procesos automáticos.** Controlar el orden y las condiciones de ejecución de procesos que dependen de resultados previos.
+- **2176. Gestión de conflictos entre procesos automáticos.** Detectar competencia por recursos u operaciones incompatibles; priorizar o aplazar tareas, registrar incidentes y verificar integridad.
+- **2177. Gestión de supervisión del estado de los procesos automáticos.** Controlar estados, demoras, fallos de inicio y resultados; generar alertas y conservar el historial.
+
+### Recuperación, reintentos y ejecución
+
+- **2178. Gestión de recuperación de procesos automáticos.** Reanudar procesos desde el último estado válido, evitando duplicaciones y registrando reintentos, avisos e integridad. Se marca para auditoría por posible solapamiento con 2172.
+- **2179. Gestión de reintentos de procesos automáticos.** Definir errores reintentables, límites e intervalos; impedir reintentos simultáneos incompatibles y registrar resultados.
+- **2180. Gestión de cancelación segura de procesos automáticos.** Detener procesos de forma controlada, completar o revertir operaciones pendientes cuando corresponda y registrar solicitante, motivo y resultado.
+- **2181. Gestión de dependencias entre procesos automáticos.** Verificar predecesores, ordenar ejecuciones y gestionar fallos y reprogramaciones. Se marca para auditoría por posible solapamiento con 2175.
+- **2182. Gestión de ejecución única de procesos automáticos.** Evitar ejecuciones equivalentes duplicadas o simultáneas, diferenciando reintentos autorizados y conservando identificadores y trazabilidad.
+- **2183. Gestión de ventanas de ejecución de procesos automáticos.** Definir horarios, ventanas de mantenimiento y excepciones críticas; reprogramar tareas fuera de ventana y registrar incumplimientos.
+- **2184. Gestión de prioridades de procesos automáticos.** Ordenar tareas por importancia, proteger procesos críticos y evitar que tareas de baja prioridad bloqueen operaciones esenciales.
+
+### Aislamiento, mantenimiento y control
+
+- **2185. Gestión de aislamiento de procesos automáticos.** Aislar procesos defectuosos, limitar sus efectos y recursos, mantener activos procesos independientes cuando sea seguro y registrar la intervención.
+- **2186. Gestión de límites de consumo de recursos por procesos automáticos.** Controlar CPU, memoria y almacenamiento temporal; detectar excesos, reducir o suspender ejecuciones y registrar ajustes autorizados.
+- **2187. Gestión de mantenimiento de procesos automáticos.** Planificar intervenciones, suspender procesos cuando sea necesario y verificar su funcionamiento antes de reanudarlos.
+- **2188. Gestión de pruebas de procesos automáticos.** Verificar procesos con datos controlados y registrar evidencias antes de habilitarlos o después de modificarlos.
+- **2189. Gestión de versiones de procesos automáticos.** Identificar versiones, registrar cambios, asociar pruebas y permitir recuperación de versiones anteriores autorizadas.
+- **2190. Gestión de auditoría de procesos automáticos.** Registrar ejecuciones, versiones, resultados, errores, reintentos, cambios de configuración y acciones administrativas.
+- **2191. Gestión de permisos de ejecución de procesos automáticos.** Separar permisos de consulta, ejecución, modificación y cancelación; verificar autorizaciones y auditar cambios.
+- **2192. Gestión de ejecución manual de procesos automáticos.** Permitir ejecuciones manuales autorizadas, comprobar incompatibilidades y duplicaciones y registrar justificación, responsable y resultado.
+- **2193. Gestión de resultados de procesos automáticos.** Validar resultados, asociarlos a su ejecución de origen y evitar que datos incompletos o inconsistentes alimenten otros procesos.
+- **2194. Gestión de notificaciones de procesos automáticos.** Notificar ejecuciones e incidencias relevantes a responsables definidos, evitando avisos repetidos y conservando su estado.
+- **2195. Gestión de métricas de procesos automáticos.** Medir duración, éxito, fallos, reintentos y consumo; comparar períodos e identificar comportamientos anormales.
+- **2196. Gestión de capacidad de ejecución de procesos automáticos.** Controlar concurrencia, colas y capacidad disponible; distribuir tareas y alertar ante saturación.
+
+### Observaciones para auditoría
+
+Se identifican posibles solapamientos que deben revisarse sin eliminar requisitos aprobados: 2171/2177 (supervisión general y supervisión de estado); 2172/2178 (recuperación); 2175/2181 (dependencias); 2174/2186 (recursos y límites de consumo). La auditoría determinará si son requisitos distintos, subrequisitos o duplicaciones.
+
+**Pendientes:** reglas de reintento, límites, prioridades, ventanas, recursos, métricas, permisos, criterios de aislamiento, retención de registros y objetivos de rendimiento. Los valores y mecanismos técnicos concretos no se fijan por inferencia.
+
+**Estado:** puntos 2171–2196 aprobados conceptualmente por el usuario; no implican implementación ni inclusión automática en el MVP.  
+**Fuente:** conversación de análisis funcional ROSLYNDER, 2026-12-31.
