@@ -461,3 +461,61 @@ Se propone organizar el análisis mediante dominios funcionales, categorías y r
 Un requisito puede pertenecer a un dominio principal y relacionarse con categorías o controles transversales de otros dominios. La matriz de relaciones, la detección de duplicaciones, las dependencias y la delimitación MVP/futuro quedan pendientes de auditoría funcional.
 
 **Criterio de estado:** todos los puntos indicados como aprobados son decisiones de análisis funcional. No significan que estén implementados ni que formen parte automáticamente del MVP. Los parámetros técnicos, legales, operativos y cuantitativos no definidos permanecen pendientes.
+
+
+## Auditoría del mapa funcional — diez dominios y primeras relaciones (2026-12-31)
+
+Se revisó conceptualmente el mapa funcional preliminar y el usuario validó individualmente los diez dominios. Esta clasificación organiza responsabilidades funcionales; no equivale a diez módulos técnicos definitivos ni a una arquitectura física.
+
+### Dominios funcionales validados conceptualmente
+
+| N.º | Dominio | Responsabilidad principal | Categorías principales |
+|---:|---|---|---|
+| 1 | Administración | Gobernar y supervisar la plataforma | Administración general; roles y permisos; gobernanza y auditoría; riesgos; continuidad operativa; proveedores |
+| 2 | Usuarios y cuentas | Gestionar identidades, cuentas y relaciones entre usuarios | Registro y verificación; autenticación; gestión y recuperación de cuenta; roles y perfiles; preferencias; relaciones entre cuentas; derechos del usuario |
+| 3 | Comercial | Gestionar la oferta económica publicada en la plataforma | Perfiles comerciales; actividades económicas; productos y servicios; publicaciones; precios y condiciones; inventario comercial; visibilidad; suscripciones y planes |
+| 4 | Operaciones comerciales | Gestionar las transacciones y su ciclo de vida | Carrito y reservas; pedidos; confirmaciones; preparación y entrega; cancelaciones y devoluciones; pagos y liquidaciones; comprobantes; conciliación |
+| 5 | Documentación | Gestionar documentos, evidencias y su conservación | Documentos de usuarios, comerciales, operativos y administrativos; plantillas; gestión documental; conservación y eliminación; integridad y autenticidad |
+| 6 | Atención y confianza | Atender problemas, conflictos y conductas que afectan la confianza | Atención; denuncias; reclamaciones; mediación y resolución; moderación; medidas de confianza; reputación; prevención del fraude |
+| 7 | Datos e información | Estructurar, consultar y analizar la información | Gestión y modelado de datos; calidad; consultas y búsquedas; indicadores; analítica; informes; intercambio de información |
+| 8 | Comunicación | Transmitir información entre la plataforma, usuarios y servicios externos | Notificaciones; mensajería; comunicaciones administrativas; correo; automatización; preferencias; plantillas; historial |
+| 9 | Seguridad y privacidad | Proteger cuentas, datos, operaciones y recursos | Control de acceso; protección de cuentas y datos; privacidad; incidentes; amenazas; auditoría de seguridad; sesiones; cumplimiento normativo |
+| 10 | Infraestructura y tecnología | Proporcionar y mantener los recursos tecnológicos | Arquitectura; infraestructura; bases de datos; despliegues y versiones; integraciones; rendimiento y escalabilidad; disponibilidad y recuperación técnica; mantenimiento; automatización; observabilidad |
+
+### Distinciones funcionales importantes
+
+- Una cuenta representa a una persona; un perfil comercial representa una actividad económica. Una persona puede administrar varios perfiles comerciales sin crear varias cuentas.
+- Los roles describen capacidades de una cuenta; la titularidad y la colaboración describen relaciones con un perfil comercial. Un colaborador no se convierte por ello en titular.
+- Comercial administra la oferta; Operaciones comerciales administra las transacciones que se originan en esa oferta.
+- Documentación administra documentos y conservación; los demás dominios determinan los eventos que generan documentos y la información que contienen.
+- Atención y confianza gestiona la atención y resolución; Administración conserva las facultades de gobierno que correspondan.
+- Datos e información organiza y analiza datos; Seguridad y privacidad establece controles transversales sobre su tratamiento y acceso.
+- Comunicación transmite mensajes; el dominio que origina un evento determina cuándo corresponde comunicarlo.
+- Continuidad operativa y recuperación tecnológica están relacionadas, pero no son equivalentes.
+
+### Primeras relaciones entre dominios aprobadas
+
+**Relación 1 — Usuarios y cuentas ↔ Seguridad y privacidad**
+
+- Usuarios y cuentas administra identidad, registro, estado de cuenta y recuperación.
+- Seguridad y privacidad controla autenticación, autorización, sesiones y protecciones.
+- Administración define políticas y autoriza las acciones que correspondan.
+- Comunicación transmite avisos; los registros de auditoría conservan evidencia.
+- Ejemplo: el bloqueo por intentos fallidos responde a una regla definida, un control de seguridad y un registro del evento.
+
+**Relación 2 — Usuarios y cuentas ↔ Comercial**
+
+- Una cuenta puede actuar como comprador y gestionar uno o varios perfiles comerciales.
+- Comercial administra los perfiles, sus actividades, productos y publicaciones.
+- Una cuenta puede tener relación de titularidad con un perfil y colaborar en otro mediante permisos específicos.
+- La cuenta identifica a la persona; el perfil identifica al negocio o actividad económica.
+- Ejemplo: una persona puede administrar una tienda de calzado y un restaurante con una sola cuenta, y autorizar a otra cuenta como colaboradora de uno de esos perfiles.
+
+### Estado de la auditoría
+
+- **Validado conceptualmente:** los diez dominios y las dos relaciones descritas.
+- **Preliminar:** el mapa general de interacciones entre los diez dominios.
+- **Pendiente:** revisar las demás relaciones una por una; definir dependencias, entradas y salidas de información, responsabilidades compartidas, requisitos transversales y posibles duplicaciones.
+- **No implica:** implementación, creación automática de módulos técnicos ni inclusión automática en el MVP.
+
+**Fuente:** conversación de análisis funcional ROSLYNDER y aprobaciones explícitas del usuario, 2026-12-31. GitHub es la fuente documental principal; Notion conserva la copia de consulta y memoria compartida.
