@@ -137,3 +137,32 @@ Los puntos 555–586 fueron aprobados conceptualmente por el usuario el 2026-12-
 **786. Recomendaciones comerciales.** Sugerencias de productos complementarios, tendencias y oportunidades mediante reglas iniciales y posible IA futura; respetar privacidad y separar anuncios pagados.
 
 Aprobados conceptualmente; fórmulas, umbrales y métricas definitivas quedan pendientes.
+
+
+## Consolidación funcional — gestión de informes administrativos (puntos 2215–2234; renumeración del bloque conversado como 2151–2170, 2026-12-31)
+
+- **2215. Gestión de exportación de informes.** Exportar informes en formatos autorizados, respetando filtros, permisos y protección de información.
+- **2216. Gestión del historial de informes.** Conservar versiones, fechas, criterios y resultados de informes generados.
+- **2217. Gestión de acceso a informes administrativos.** Restringir consulta y descarga según rol, responsabilidad y necesidad de acceso.
+- **2218. Gestión de actualización de informes.** Actualizar informes cuando cambien los datos de origen, conservando la referencia a resultados anteriores.
+- **2219. Gestión de validación de informes.** Comprobar integridad, consistencia, período, filtros y procedencia antes de publicar o utilizar resultados.
+- **2220. Gestión de distribución de informes.** Entregar informes a destinatarios autorizados por canales definidos y registrar la distribución.
+- **2221. Gestión de restricciones de información en informes.** Ocultar, agregar o limitar datos sensibles según finalidad y permisos.
+- **2222. Gestión de auditoría de informes.** Registrar generación, consulta, exportación, distribución, actualización y acciones relevantes.
+- **2223. Gestión de eliminación de informes.** Controlar eliminación conforme a permisos y políticas de conservación, evitando borrar evidencias sujetas a retención.
+- **2224. Gestión de recuperación de informes.** Recuperar informes cuando proceda, verificando integridad, autorización y trazabilidad.
+- **2225. Gestión de disponibilidad de informes.** Mantener accesibles los informes autorizados y detectar indisponibilidad o pérdida de acceso.
+- **2226. Gestión de tiempos de respuesta de informes.** Supervisar y mejorar el tiempo requerido para consultar o generar informes.
+- **2227. Gestión de fallos en la generación de informes.** Detectar ejecuciones fallidas o incompletas y conservar información suficiente para investigar y corregir.
+- **2228. Gestión de notificaciones sobre fallos de informes.** Informar a responsables autorizados de fallos y resultados incompletos, evitando duplicación de avisos.
+- **2229. Gestión de prioridades en la generación de informes.** Ordenar solicitudes según criticidad y evitar que informes no urgentes bloqueen procesos esenciales.
+- **2230. Gestión de programación de informes.** Definir frecuencia, período, filtros, destinatarios y condiciones de generación programada.
+- **2231. Gestión de ejecución automática de informes.** Ejecutar programaciones, validar datos, registrar inicio y fin, detectar fallos y evitar duplicaciones.
+- **2232. Gestión de cancelación de informes programados.** Permitir cancelar programaciones o ejecuciones con autorización, motivo, registro y notificación.
+- **2233. Gestión de reprogramación de informes.** Modificar fechas, frecuencia o condiciones con autorización, conservando historial y evitando duplicaciones.
+- **2234. Gestión de historial de programaciones y ejecuciones.** Conservar cambios, cancelaciones, horarios, estados, resultados e informes asociados con consulta protegida.
+
+**Pendientes:** formatos, filtros, destinatarios, canales, permisos, periodicidades, umbrales de rendimiento, reglas de conservación, recuperación y reejecución. No se fijan valores ni herramientas por inferencia.
+
+**Estado:** puntos 2215–2234 aprobados conceptualmente por el usuario; no implican implementación ni inclusión automática en el MVP.  
+**Fuente:** conversación de análisis funcional ROSLYNDER, 2026-12-31. Los identificadores 2151–2170 usados durante esa conversación se reasignan aquí para evitar colisión con el historial documental.
